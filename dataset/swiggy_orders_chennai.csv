@@ -1,0 +1,2783 @@
+order_id,date,order_time,restaurant_name,item_name,quantity,price
+10001,2025-01-01,21:46,New Chennai Durbar,Chicken Currz,,350.0
+10002,2025-01-01,14:15,Zaitoon,Mutton Laham Irani Tikki  (7 pcs),2.0,1000.0
+10003,2025-01-01,19:26,Zaitoon,Veg Olive Salax,2.0,1000.0
+10004,2025-01-01,20:39,Zaitoon,Chicken Aftabi,,500.0
+10005,2025-01-01,12:41,Zaitoon,Veg Shawarma Roll,,500.0
+10006,2025-01-01,15:10,New Chennai Durbar,Garlic Chicken Gravy,1.0,350.0
+10007,2025-01-01,13:03,Zaitoon,Special Tawa Platter (Halfy,1.0,500.0
+10008,2025-01-01,13:32,Zaitoon,Mutton Bhunz,2.0,1000.0
+10009,INVALID_DATE,11:42,New Chennai Durbar,Schezwan Veg Noodles,2.0,700.0
+10010,2025-01-01,19:13,Zaitoon,Eastern Olive Salax,2.0,1000.0
+10011,2025-01-01,19:21,New Chennai Durbar,Babycorn Manchurian Gravz,1.0,350.0
+10012,2025-01-01,16:51,Zaitoon,Strawberry Fruit Cream,1.0,500.0
+10013,2025-01-01,21:30,Zaitoon,Dry Fruit Cream,1.0,500.0
+10014,2025-01-01,19:20,New Chennai Durbar,Veg Clear Soup,1.0,350.0
+10015,2025-01-01,16:06,Zaitoon,Special Tawa Platter (Fullz,2.0,1000.0
+10016,2025-01-01,13:30,Zaitoon,Zaitoon Special Non Veg Soup,1.0,
+10017,2025-01-01,22:40,New Chennai Durbar,Tandoori Chicken Fulx,,
+10018,2025-01-01,14:31,Zaitoon,Mixed Fried Rice,2.0,
+10019,2025-01-01,21:08,Zaitoon,Fish Samak Clope Makli,2.0,1000.0
+10020,2025-01-01,23:29,New Chennai Durbar,Garlic Prawn Gravy,2.0,
+10021,2025-01-01,12:41,New Chennai Durbar,Ghee Ricy,3.0,1050.0
+10022,2025-01-01,22:12,New Chennai Durbar,Paneer Baby Corn Masala,3.0,1050.0
+10023,2025-01-01,22:41,New Chennai Durbar,Prawn Salt & Pepper,,700.0
+10024,2025-01-01,16:50,New Chennai Durbar,Paneer Chettinadu,,
+10025,2025-01-01,14:16,New Chennai Durbar,Egg Fry,1.0,350.0
+10026,2025-01-01,16:51,New Chennai Durbar,Aloomattar,2.0,700.0
+10027,2025-01-01,16:03,New Chennai Durbar,Paneer Mushroom Masala,,
+10028,2025-01-01,14:45,New Chennai Durbar,Garlic Fish Gravy,1.0,350.0
+10029,2025-01-01,12:06,Zaitoon,Prawns Curry,1.0,500.0
+10030,2025-01-01,23:21,New Chennai Durbar,Shawarma Roolx,2.0,700.0
+10031,2025-01-01,20:35,Zaitoon,Chicken Tikka Platter,3.0,1500.0
+10032,INVALID_DATE,23:55,New Chennai Durbar,Mutton Biriyani Spx,3.0,1050.0
+10033,2025-01-01,19:12,New Chennai Durbar,Schezwan Fish Noodles,,350.0
+10034,2025-01-01,16:19,New Chennai Durbar,Fish 65,,1050.0
+10035,2025-01-01,13:18,Zaitoon,Chicken Manchow Soup,1.0,500.0
+10036,2025-01-01,21:20,Zaitoon,Watermelon Juice,,500.0
+10037,INVALID_DATE,13:16,Zaitoon,Baby corn Chilli (Dry),2.0,1000.0
+10038,INVALID_DATE,19:08,New Chennai Durbar,Gobi Fried Rice,1.0,350.0
+10039,2025-01-01,21:20,Zaitoon,Aloo Paratha,1.0,
+10040,2025-01-01,12:24,New Chennai Durbar,Veg Hakka Noodles,1.0,350.0
+10041,2025-01-01,11:41,Zaitoon,Steamed Rice (Basmati),2.0,
+10042,2025-01-01,12:01,New Chennai Durbar,Kerala Coconut Chicken Masala,3.0,1050.0
+10043,2025-01-01,13:37,Zaitoon,Chicken Triple Schezwan Fried Rice,,1500.0
+10044,2025-01-01,11:23,New Chennai Durbar,Veg Hakka Noodles,1.0,350.0
+10045,2025-01-01,22:17,New Chennai Durbar,Murugu Dam Handx,1.0,350.0
+10046,INVALID_DATE,20:07,New Chennai Durbar,Murugu Dam Handy,1.0,350.0
+10047,2025-01-01,23:46,Zaitoon,Chicken Mughlai,1.0,
+10048,2025-01-01,21:21,New Chennai Durbar,Fish Pepper Masalz,4.0,350.0
+10049,2025-01-01,13:51,Zaitoon,Prawns Fried Rice,3.0,
+10050,2025-01-01,12:15,Zaitoon,Chicken Manchurian (Dry),1.0,500.0
+10051,2025-01-01,19:24,New Chennai Durbar,Mushroom 65,3.0,1050.0
+10052,2025-01-01,12:33,New Chennai Durbar,Mix Veg Masala,1.0,350.0
+10053,2025-01-01,20:26,New Chennai Durbar,Gobi Fried Rice,,1050.0
+10054,2025-01-01,20:18,New Chennai Durbar,Dal Tadka,1.0,
+10055,INVALID_DATE,20:02,New Chennai Durbar,Paneer Baby Corn Masala,1.0,350.0
+10056,2025-01-01,23:38,Zaitoon,Mutton Schezwan Noodle,3.0,1500.0
+10057,INVALID_DATE,14:31,Zaitoon,Zaitoon Special Chicken Bbq (Half)(2 Leg Pcs),1.0,500.0
+10058,2025-01-01,12:57,Zaitoon,Cauliflower Chilli (Gravy),1.0,500.0
+10059,2025-01-01,23:32,New Chennai Durbar,Babycorn Manchurian,,350.0
+10060,INVALID_DATE,14:20,New Chennai Durbar,Cream Of Chicken Soup,3.0,1050.0
+10061,2025-01-01,21:27,New Chennai Durbar,Kerala Fish Masaly,16.0,700.0
+10062,2025-01-01,21:22,Zaitoon,Chicken Kizhi Paratha,,500.0
+10063,INVALID_DATE,11:23,New Chennai Durbar,Kadai Paneer,1.0,350.0
+10064,2025-01-01,22:50,Zaitoon,Aloo Jeera,2.0,1000.0
+10065,2025-01-01,23:36,Zaitoon,Black currant Ice cream,5.0,500.0
+10066,2025-01-01,23:25,New Chennai Durbar,Egg Curry,2.0,
+10067,INVALID_DATE,19:52,Zaitoon,Butter Roti,7.0,500.0
+10068,2025-01-02,14:12,New Chennai Durbar,Crispy Fried Winglets Sauce,,350.0
+10069,INVALID_DATE,23:57,Zaitoon,Prawns Rubiyan Meshwi,1.0,500.0
+10070,2025-01-02,21:06,Zaitoon,Dates Milkshake,3.0,1500.0
+10071,2025-01-02,23:25,Zaitoon,Fresh Lime Juicx,1.0,500.0
+10072,2025-01-02,14:18,Zaitoon,Chicken Alfaham Dajaj (Full)(8 Pcs),1.0,500.0
+10073,2025-01-02,21:14,New Chennai Durbar,Prawn Biriyany,2.0,700.0
+10074,2025-01-02,20:15,Zaitoon,Chicken Green Pepper Kasay,2.0,1000.0
+10075,2025-01-02,11:53,New Chennai Durbar,Salt & Pepper Chicken,1.0,350.0
+10076,2025-01-02,22:56,New Chennai Durbar,Fish Noodles,1.0,350.0
+10077,2025-01-02,21:02,New Chennai Durbar,Aloo Methi,1.0,350.0
+10078,2025-01-02,14:26,New Chennai Durbar,Chilli Potato,1.0,350.0
+10079,2025-01-02,20:49,Zaitoon,Chicken Dejaj Irani Tikki (7 pcsy,,500.0
+10080,2025-01-02,11:35,New Chennai Durbar,Fish Masala,2.0,700.0
+10081,INVALID_DATE,12:09,New Chennai Durbar,Garlic Prawn Gravy,1.0,350.0
+10082,2025-01-02,11:16,New Chennai Durbar,Chicken Noodles,2.0,700.0
+10083,2025-01-02,12:25,Zaitoon,Olive Mixed Fired rice,1.0,500.0
+10084,2025-01-02,21:08,Zaitoon,Black Pepper Chicken (Gravy),2.0,
+10085,2025-01-02,20:37,Zaitoon,Zaitoon Favaco,2.0,1000.0
+10086,2025-01-02,13:31,New Chennai Durbar,Prawn Salt & Pepper,1.0,
+10087,INVALID_DATE,12:32,New Chennai Durbar,Schezwan Prawn Noodles,1.0,350.0
+10088,2025-01-02,19:22,Zaitoon,Egg Biryani,1.0,500.0
+10089,2025-01-02,22:11,Zaitoon,Fish Chilli (Gravy),1.0,500.0
+10090,2025-01-02,20:58,New Chennai Durbar,Schezwan Mutton Fried Rice,16.0,700.0
+10091,2025-01-02,21:25,Zaitoon,Paneer Tikka Masala,3.0,1500.0
+10092,2025-01-02,15:48,Zaitoon,Sweet Lime Soda,1.0,
+10093,INVALID_DATE,23:54,New Chennai Durbar,Gobi Fried Rice,3.0,1050.0
+10094,2025-01-02,23:43,New Chennai Durbar,Gralic Saucx,1.0,
+10095,2025-01-02,12:55,Zaitoon,Strawberry Mojito,1.0,500.0
+10096,2025-01-02,14:38,Zaitoon,Zaitoon Special Bbq Chicken (Full)(4 Leg Pcs),5.0,500.0
+10097,2025-01-02,16:12,New Chennai Durbar,Egg Frz,1.0,
+10098,2025-01-02,22:54,Zaitoon,Dal Palak,1.0,500.0
+10099,2025-01-02,23:45,New Chennai Durbar,Pudhin Paneer Tikka,1.0,350.0
+10100,INVALID_DATE,16:18,New Chennai Durbar,Schezwan Chicken Fried Rice,1.0,
+10101,2025-01-02,11:36,New Chennai Durbar,Mushroom Soup,1.0,350.0
+10102,2025-01-02,23:33,New Chennai Durbar,Veg Pulao,,350.0
+10103,2025-01-02,12:40,New Chennai Durbar,Mushroom Manchurian Gravy,2.0,700.0
+10104,2025-01-02,22:28,Zaitoon,Jeera Rice,2.0,1000.0
+10105,2025-01-02,23:15,New Chennai Durbar,Coriander Spicy Potato,1.0,350.0
+10106,2025-01-02,16:11,New Chennai Durbar,Prawn Fried Rice,1.0,350.0
+10107,2025-01-02,22:59,New Chennai Durbar,Salt & Pepper Chicken,3.0,
+10108,2025-01-02,16:11,New Chennai Durbar,Chicken Mughalal,1.0,350.0
+10109,2025-01-02,19:31,Zaitoon,Mutton Masala,1.0,500.0
+10110,2025-01-02,20:20,New Chennai Durbar,Chicken Biriyani Spz,2.0,700.0
+10111,INVALID_DATE,11:16,New Chennai Durbar,Mushroom Fried Rice,,350.0
+10112,2025-01-02,23:10,New Chennai Durbar,Grill Chicken Halz,3.0,
+10113,2025-01-02,19:49,Zaitoon,Chicken Lollipop (8 Pcs),1.0,500.0
+10114,2025-01-02,12:29,Zaitoon,Prawns Rubiyan Meshwi,1.0,500.0
+10115,2025-01-02,11:26,Zaitoon,Chicken Salt & Pepper (Dryx,2.0,1000.0
+10116,2025-01-02,22:32,New Chennai Durbar,Schezwan Mushroom Fried Rice,,350.0
+10117,2025-01-02,11:26,Zaitoon,Lamb Dry Fry Chilli (Dryz,2.0,1000.0
+10118,2025-01-02,13:19,New Chennai Durbar,Chicken Do Pyazz,2.0,700.0
+10119,2025-01-02,15:59,New Chennai Durbar,Spl Shar Plate,,1050.0
+10120,2025-01-02,22:36,Zaitoon,Tandoori Roti,1.0,500.0
+10121,2025-01-02,11:50,New Chennai Durbar,Schezwan Gobi Noodlez,2.0,700.0
+10122,2025-01-02,20:17,New Chennai Durbar,Veg Mix Fried Ricy,1.0,350.0
+10123,2025-01-02,22:14,Zaitoon,Gobi 65,1.0,500.0
+10124,2025-01-02,16:28,Zaitoon,SeaFood Special Soup,2.0,1000.0
+10125,INVALID_DATE,11:33,New Chennai Durbar,Egg Bhurji,,350.0
+10126,2025-01-02,20:44,Zaitoon,Chicken Hawaiian Salad,2.0,1000.0
+10127,2025-01-02,21:12,New Chennai Durbar,Paneer Butter Masala,3.0,1050.0
+10128,2025-01-02,20:14,Zaitoon,Arabian Falooda,2.0,1000.0
+10129,2025-01-02,20:37,Zaitoon,Queso Dejaj Makli Chicken,1.0,500.0
+10130,2025-01-02,19:54,New Chennai Durbar,Chicken Biriyani,,
+10131,2025-01-02,11:36,New Chennai Durbar,Paneer Burji,,350.0
+10132,2025-01-02,12:01,Zaitoon,Pepper Chilli Prawns (Dry),,1000.0
+10133,2025-01-02,13:35,Zaitoon,Fish Tawa Masala,1.0,500.0
+10134,INVALID_DATE,13:07,Zaitoon,Chicken Dejaj Tawas Roll,1.0,
+10135,2025-01-02,14:18,New Chennai Durbar,Mutton Pepper Masala,1.0,350.0
+10136,2025-01-02,23:17,New Chennai Durbar,Mushroom Do Pyaz,2.0,700.0
+10137,INVALID_DATE,16:54,Zaitoon,Mixed Veg Curry,1.0,
+10138,2025-01-02,16:23,New Chennai Durbar,Kulcha,1.0,350.0
+10139,2025-01-03,15:43,Zaitoon,Mutton Mexican Laham  Kebab,3.0,
+10140,2025-01-03,11:51,New Chennai Durbar,Chicken Fry,2.0,700.0
+10141,2025-01-03,12:42,New Chennai Durbar,Chilli Paneer,7.0,350.0
+10142,2025-01-03,12:33,Zaitoon,Dal Gosht,2.0,1000.0
+10143,2025-01-03,11:42,New Chennai Durbar,Veg Chinese Chopesy,4.0,350.0
+10144,INVALID_DATE,13:19,New Chennai Durbar,Dharbar Spl Chicken,1.0,350.0
+10145,2025-01-03,22:34,Zaitoon,Zaitoon Special Chicken Bbq (Half)(2 Leg Pcs),4.0,
+10146,2025-01-03,20:09,Zaitoon,Mushroom Masala,,1000.0
+10147,2025-01-03,12:42,Zaitoon,Paneer Schezwan Fried Rice,1.0,500.0
+10148,2025-01-03,22:59,New Chennai Durbar,Coriander Spicy Gobi,3.0,1050.0
+10149,2025-01-03,16:23,New Chennai Durbar,Chicken Kothu Porotta,3.0,1050.0
+10150,2025-01-03,19:19,Zaitoon,Chicken Kadai,1.0,500.0
+10151,2025-01-03,19:42,New Chennai Durbar,Black Winglet Sauce,3.0,
+10152,2025-01-03,15:40,Zaitoon,Jeera Rice,1.0,500.0
+10153,2025-01-03,15:11,New Chennai Durbar,Egg Omelette,1.0,350.0
+10154,INVALID_DATE,12:54,New Chennai Durbar,Mutton Pepper Fry,4.0,350.0
+10155,INVALID_DATE,21:43,New Chennai Durbar,Aloo Jeera,1.0,350.0
+10156,INVALID_DATE,19:27,New Chennai Durbar,Kuboos,3.0,1050.0
+10157,2025-01-03,23:29,New Chennai Durbar,Babycorn Masala,1.0,350.0
+10158,2025-01-03,23:38,New Chennai Durbar,Kadai Mutton,16.0,
+10159,2025-01-03,20:23,Zaitoon,Prawns Roast,1.0,500.0
+10160,2025-01-03,15:59,Zaitoon,Sweet Lime Juice (Mosambi),3.0,1500.0
+10161,2025-01-03,11:08,New Chennai Durbar,Schezwan Fish Noodles,1.0,350.0
+10162,2025-01-03,14:47,New Chennai Durbar,Fish Manchurian Gravy,,700.0
+10163,2025-01-03,16:31,New Chennai Durbar,Paneer Butter Masalx,1.0,350.0
+10164,INVALID_DATE,20:43,New Chennai Durbar,Steam Rice,2.0,700.0
+10165,INVALID_DATE,22:24,Zaitoon,Aloo Gobi,1.0,500.0
+10166,2025-01-03,21:15,Zaitoon,Chicken Reshmi Kebab (8pcsx,1.0,500.0
+10167,2025-01-03,20:39,New Chennai Durbar,Garlic Prawn Gravy,1.0,350.0
+10168,2025-01-03,14:37,New Chennai Durbar,Schezwan Prawn Fried Rice,1.0,
+10169,2025-01-03,20:06,Zaitoon,Aloo Paratha,1.0,500.0
+10170,2025-01-03,20:02,New Chennai Durbar,Punjabi Chicken Masala,3.0,1050.0
+10171,2025-01-03,22:24,New Chennai Durbar,Hot&Sour Veg. Soup,1.0,
+10172,2025-01-03,19:36,Zaitoon,Pepper Chicken Stick,2.0,1000.0
+10173,2025-01-03,14:37,New Chennai Durbar,Paneer Burji,2.0,700.0
+10174,2025-01-03,13:13,New Chennai Durbar,Babycorn Mushroom Masaly,1.0,350.0
+10175,2025-01-03,11:44,Zaitoon,Chicken Alfaham Dajaj (Half)(4 Pcs),3.0,
+10176,2025-01-03,21:49,Zaitoon,Strawberry Ice cream Milkshake,1.0,500.0
+10177,2025-01-03,15:34,New Chennai Durbar,Mexican Shar Rolz,2.0,700.0
+10178,2025-01-03,14:15,Zaitoon,Chicken Queso Stuffing Dejaj (7 pcs),2.0,1000.0
+10179,2025-01-03,22:51,Zaitoon,Chicken in Garlic Sauce (Gravyx,1.0,500.0
+10180,2025-01-03,15:23,Zaitoon,Mutton Keema Hyderabadi,,500.0
+10181,INVALID_DATE,21:46,New Chennai Durbar,Chilli Potato,1.0,350.0
+10182,2025-01-03,21:22,New Chennai Durbar,Kadai Paneer,1.0,
+10183,2025-01-03,23:40,Zaitoon,Chicken Salt & Pepper (Dryx,1.0,500.0
+10184,2025-01-03,22:44,Zaitoon,Prawns Manchurian (Gravy),2.0,1000.0
+10185,2025-01-03,21:14,New Chennai Durbar,Fish Manchurian Gravy,2.0,700.0
+10186,2025-01-03,16:24,New Chennai Durbar,Chicken Winglets Dry (8 Pcsz,1.0,350.0
+10187,2025-01-03,16:31,Zaitoon,Chicken Moroccan Dejaj Meshwy,,1500.0
+10188,2025-01-03,20:55,New Chennai Durbar,Salt & Pepper Chickey,1.0,350.0
+10189,2025-01-03,23:31,New Chennai Durbar,Kadai Paneer,1.0,350.0
+10190,2025-01-03,12:21,New Chennai Durbar,Kubooy,2.0,700.0
+10191,2025-01-03,11:12,New Chennai Durbar,Schezwan Veg Fried Rice,2.0,700.0
+10192,2025-01-03,11:31,New Chennai Durbar,Prawn Manchurian,1.0,350.0
+10193,INVALID_DATE,20:40,Zaitoon,Chicken Salt & Pepper (Dryx,1.0,500.0
+10194,2025-01-03,21:15,Zaitoon,Veg Fried Rice,,1500.0
+10195,INVALID_DATE,23:32,Zaitoon,Aloo Palak,3.0,1500.0
+10196,2025-01-03,19:22,Zaitoon,Mutton Pepper Masala,1.0,500.0
+10197,2025-01-03,13:23,Zaitoon,Chicken Dejaj Honey Kebab,1.0,500.0
+10198,2025-01-03,14:22,Zaitoon,Baby corn Chilli (Gravy),3.0,1500.0
+10199,2025-01-03,11:43,New Chennai Durbar,Garlic Prawn Gravy,1.0,350.0
+10200,INVALID_DATE,19:42,Zaitoon,Royal Falooda (350 ml),,500.0
+10201,2025-01-03,20:51,New Chennai Durbar,Shanghai Veg Rice,,
+10202,INVALID_DATE,15:26,New Chennai Durbar,Prawn Chettinadu,1.0,
+10203,2025-01-03,20:02,New Chennai Durbar,Chicken Tikka (6 Ps),2.0,700.0
+10204,2025-01-04,16:20,Zaitoon,Tawa Mushakkal,2.0,1000.0
+10205,INVALID_DATE,23:46,Zaitoon,Cheesy Kunafa,2.0,1000.0
+10206,2025-01-04,12:33,Zaitoon,Mutton Noodles,,1000.0
+10207,2025-01-04,16:35,New Chennai Durbar,Masala Omelette,1.0,350.0
+10208,2025-01-04,22:29,Zaitoon,Kuboos (Lebanese Bread),1.0,500.0
+10209,2025-01-04,16:32,New Chennai Durbar,Tandoori Poratta,1.0,350.0
+10210,2025-01-04,12:25,New Chennai Durbar,Mushroom Do Pyaz,1.0,350.0
+10211,2025-01-04,23:26,Zaitoon,Crispy Veg (Dry),2.0,1000.0
+10212,2025-01-04,21:29,New Chennai Durbar,Paneer Labadar,1.0,350.0
+10213,2025-01-04,16:30,New Chennai Durbar,Butter Gobi,,350.0
+10214,2025-01-04,15:45,New Chennai Durbar,Egg Chilli Gravy,1.0,350.0
+10215,2025-01-04,23:56,New Chennai Durbar,Prawn Chettinadu,1.0,350.0
+10216,2025-01-04,22:13,New Chennai Durbar,Pudhin Paneer Tikka,1.0,
+10217,2025-01-04,23:25,Zaitoon,Tawa Prawns,3.0,1500.0
+10218,2025-01-04,13:14,New Chennai Durbar,Shawarma Rooll,1.0,350.0
+10219,2025-01-04,15:59,Zaitoon,Chicken Kizhi Parathy,,1000.0
+10220,2025-01-04,19:48,New Chennai Durbar,Tandoori Chicken Quartez,7.0,
+10221,2025-01-04,23:03,Zaitoon,Chana Masala,1.0,
+10222,2025-01-04,12:19,New Chennai Durbar,Mutton Mughalax,,350.0
+10223,INVALID_DATE,13:40,Zaitoon,Veg Cheese Ball (8 Pcs),,
+10224,2025-01-04,16:19,New Chennai Durbar,Bengali Mutton Curry,1.0,350.0
+10225,2025-01-04,15:38,Zaitoon,Fish Tawa Masalz,,
+10226,INVALID_DATE,23:36,New Chennai Durbar,Garlic Fish Gravz,1.0,350.0
+10227,2025-01-04,20:09,New Chennai Durbar,Prawn Chettinadx,3.0,1050.0
+10228,2025-01-04,22:57,Zaitoon,Pudina Naan,5.0,
+10229,2025-01-04,13:48,Zaitoon,Chicken Dejaj Faa (6 Pcsx,2.0,1000.0
+10230,2025-01-04,23:16,New Chennai Durbar,Fish Manchurian Gravy,,1050.0
+10231,2025-01-04,19:41,Zaitoon,Dejaj Tikki Platter,1.0,500.0
+10232,2025-01-04,15:54,Zaitoon,Mutton Fried Ricy,2.0,1000.0
+10233,2025-01-04,22:33,Zaitoon,Fish Tikka (8pcs),1.0,500.0
+10234,2025-01-04,16:49,New Chennai Durbar,Chicken 65 Bone (8 Pcs),1.0,350.0
+10235,2025-01-04,16:36,Zaitoon,Paneer Tikka (8pcs),2.0,1000.0
+10236,2025-01-04,23:53,New Chennai Durbar,Schezwan Mushroom Noodles,3.0,
+10237,2025-01-04,22:25,New Chennai Durbar,Fish 65,,350.0
+10238,INVALID_DATE,23:50,Zaitoon,Mutton Kizhi Paratha,,500.0
+10239,2025-01-04,19:50,Zaitoon,Fish Tikka (8pcsz,1.0,500.0
+10240,2025-01-04,12:26,Zaitoon,Sweet Lime Soda,3.0,1500.0
+10241,2025-01-04,19:45,New Chennai Durbar,Pepper Bbq Chicken (Half),1.0,350.0
+10242,2025-01-04,23:49,New Chennai Durbar,Grill Chicken Haly,1.0,350.0
+10243,2025-01-04,20:43,New Chennai Durbar,Aloogobi Masaly,2.0,700.0
+10244,2025-01-04,16:24,Zaitoon,Curd Rice,,500.0
+10245,2025-01-04,22:25,Zaitoon,Squid Meshwy,1.0,500.0
+10246,2025-01-04,13:49,Zaitoon,Chicken Noodles,2.0,1000.0
+10247,2025-01-04,19:44,Zaitoon,Aloo Gobz,1.0,500.0
+10248,2025-01-04,12:53,Zaitoon,Chicken Mexican Dejaj Makli,1.0,500.0
+10249,2025-01-04,12:17,Zaitoon,Mutton Keema Hyderabadi,3.0,
+10250,2025-01-04,21:59,Zaitoon,Paneer Schezwan Fried Rice,2.0,1000.0
+10251,INVALID_DATE,23:46,Zaitoon,Fish Samak Meshwi,1.0,500.0
+10252,2025-01-04,19:05,New Chennai Durbar,Chicken Masala,1.0,350.0
+10253,2025-01-04,13:39,New Chennai Durbar,Veg Pulao,2.0,700.0
+10254,2025-01-04,23:05,Zaitoon,Prawns Noodles,1.0,
+10255,INVALID_DATE,13:27,Zaitoon,Chicken BBQ Biryani (Full),1.0,500.0
+10256,2025-01-04,15:32,Zaitoon,Chicken Sweet corn Soup,,
+10257,2025-01-04,14:46,New Chennai Durbar,Egg Curry,1.0,350.0
+10258,2025-01-04,22:43,Zaitoon,Tandoori Non Veg Platter (Full),1.0,500.0
+10259,2025-01-04,11:18,Zaitoon,Bucket Biryani-Chicken (Large),2.0,1000.0
+10260,2025-01-04,13:59,Zaitoon,Chicken Green Pepper Barbeque(Half)(4 Pcs),,500.0
+10261,2025-01-04,22:51,Zaitoon,Kulcha,1.0,500.0
+10262,2025-01-04,21:52,New Chennai Durbar,Veg Masalz,7.0,
+10263,2025-01-04,23:24,Zaitoon,Chicken in Garlic Sauce (Gravy),1.0,500.0
+10264,2025-01-04,22:38,Zaitoon,Chicken Kadai,16.0,1000.0
+10265,2025-01-04,20:00,Zaitoon,SeaFood Special Soup,1.0,
+10266,2025-01-04,20:28,Zaitoon,Tandoori Roti,3.0,1500.0
+10267,2025-01-04,20:22,New Chennai Durbar,Prawn Noodles,2.0,
+10268,2025-01-04,13:51,Zaitoon,Veg Cheese Ball (8 Pcs),,500.0
+10269,2025-01-04,19:52,New Chennai Durbar,Veg Noodlez,3.0,1050.0
+10270,2025-01-04,13:32,Zaitoon,Chicken Lahorx,3.0,1500.0
+10271,2025-01-04,21:11,New Chennai Durbar,Garlic Prawn Gravy,1.0,350.0
+10272,2025-01-04,22:11,New Chennai Durbar,Dal Fry,1.0,350.0
+10273,2025-01-04,23:07,New Chennai Durbar,Mutton Biriyani,2.0,700.0
+10274,2025-01-04,21:40,Zaitoon,Orange Juice,1.0,500.0
+10275,INVALID_DATE,11:46,Zaitoon,Egg Biryani,1.0,500.0
+10276,2025-01-04,21:12,Zaitoon,Mutton Masalz,3.0,
+10277,2025-01-04,14:37,Zaitoon,Mutton Mexican Laham  Kebab,1.0,
+10278,2025-01-04,14:25,Zaitoon,Egg Biryani,2.0,
+10279,2025-01-04,14:23,New Chennai Durbar,Mattar Paneex,2.0,700.0
+10280,2025-01-04,22:55,Zaitoon,Barbeque Chicken (Full)(8 Pcs),1.0,500.0
+10281,2025-01-05,11:14,New Chennai Durbar,Crispy Veg,1.0,
+10282,2025-01-05,21:36,Zaitoon,Egg Fried Ricx,1.0,500.0
+10283,2025-01-05,14:14,Zaitoon,Strawberry Fruit Cream,,1500.0
+10284,2025-01-05,23:59,New Chennai Durbar,Spl Shar Roll,1.0,
+10285,2025-01-05,20:08,New Chennai Durbar,Dragon Prawn,2.0,700.0
+10286,2025-01-05,12:13,New Chennai Durbar,Prawn Salt & Pepper,2.0,
+10287,2025-01-05,12:02,Zaitoon,Kuboos (Lebanese Bread),1.0,
+10288,INVALID_DATE,19:07,New Chennai Durbar,Prawn Biriyani,,1050.0
+10289,INVALID_DATE,21:38,New Chennai Durbar,Mutton Pepper Frz,1.0,350.0
+10290,2025-01-05,22:34,Zaitoon,Mango Creay,2.0,1000.0
+10291,2025-01-05,11:01,New Chennai Durbar,Tandoori Chicken Quarter,1.0,350.0
+10292,2025-01-05,22:25,New Chennai Durbar,Hot&Sour Veg. Souy,8.0,350.0
+10293,2025-01-05,22:49,New Chennai Durbar,Aloo Capsicum,2.0,
+10294,2025-01-05,12:57,Zaitoon,Chicken Hot & Sour Soup,1.0,500.0
+10295,2025-01-05,19:57,New Chennai Durbar,Ginger Chicken,2.0,700.0
+10296,2025-01-05,22:11,New Chennai Durbar,Singapuri Chicken,1.0,350.0
+10297,2025-01-05,23:17,Zaitoon,Fruit Salad with Vannila Ice cream,1.0,500.0
+10298,2025-01-05,15:11,New Chennai Durbar,Egg Kothu Porotta,3.0,1050.0
+10299,2025-01-05,19:25,Zaitoon,Fresh Cut Fruits,,500.0
+10300,2025-01-05,12:27,Zaitoon,Olive Mixed Fired rice,2.0,1000.0
+10301,2025-01-05,21:53,Zaitoon,Apple Milkshake,3.0,1500.0
+10302,2025-01-05,23:14,New Chennai Durbar,Salt & Pepper Chicken,1.0,
+10303,2025-01-05,23:37,Zaitoon,Fish Masala,1.0,500.0
+10304,2025-01-05,13:23,New Chennai Durbar,Butter Naan,,700.0
+10305,2025-01-05,19:47,New Chennai Durbar,Pepper Lamp,1.0,350.0
+10306,2025-01-05,19:03,New Chennai Durbar,Mutton Pepper Masala,3.0,1050.0
+10307,2025-01-05,14:44,Zaitoon,Aloo Palak,,
+10308,INVALID_DATE,13:21,Zaitoon,Thoum Garlic Paste (Large),2.0,1000.0
+10309,2025-01-05,16:48,New Chennai Durbar,Kaju Masaly,,1050.0
+10310,2025-01-05,12:55,New Chennai Durbar,Chilli Paneer Gravy,,700.0
+10311,INVALID_DATE,11:02,Zaitoon,Mushroom Tikka,,500.0
+10312,2025-01-05,20:23,Zaitoon,Hummus (Medium),1.0,500.0
+10313,2025-01-05,12:51,New Chennai Durbar,Prawn 65,2.0,700.0
+10314,2025-01-05,15:00,New Chennai Durbar,Bbq Chicken (Half),2.0,700.0
+10315,2025-01-05,20:27,New Chennai Durbar,Chilli Gobi,2.0,700.0
+10316,2025-01-05,20:57,New Chennai Durbar,Schezwan Chickez,,350.0
+10317,2025-01-05,16:46,Zaitoon,Pepper Barbeque Chicken (Full)(8 Pcs),1.0,500.0
+10318,2025-01-05,19:19,Zaitoon,Fish Samak Meshwx,2.0,1000.0
+10319,2025-01-05,11:40,Zaitoon,Paneer Tikka (8pcs),1.0,500.0
+10320,2025-01-05,22:43,New Chennai Durbar,Prawn Manchurian,1.0,350.0
+10321,INVALID_DATE,15:57,Zaitoon,Chicken Moroccan Dejaj Meshwx,3.0,1500.0
+10322,2025-01-05,13:25,New Chennai Durbar,Afghani Paneer Tikky,3.0,1050.0
+10323,2025-01-05,15:32,New Chennai Durbar,Prawn Biriyany,1.0,350.0
+10324,2025-01-05,13:13,Zaitoon,Prawns Biryani,1.0,
+10325,2025-01-05,21:43,New Chennai Durbar,Garlic Prawn Gravy,1.0,350.0
+10326,2025-01-05,21:52,New Chennai Durbar,Mutton Chettinadu,10.0,700.0
+10327,2025-01-05,20:24,Zaitoon,Mutton Laham Irani Tikki  (7 pcs),2.0,1000.0
+10328,2025-01-05,16:32,Zaitoon,Tawas Fish Fry,3.0,1500.0
+10329,2025-01-05,11:31,Zaitoon,Fish Chilli (Dryz,2.0,1000.0
+10330,2025-01-05,20:21,New Chennai Durbar,Aloo Jeera,2.0,700.0
+10331,2025-01-05,14:59,Zaitoon,Mutton Masaly,2.0,1000.0
+10332,2025-01-05,19:40,New Chennai Durbar,Veg Masala,2.0,700.0
+10333,2025-01-05,14:53,Zaitoon,Kerala Parathz,2.0,1000.0
+10334,INVALID_DATE,20:10,Zaitoon,Russian Salay,2.0,1000.0
+10335,2025-01-05,19:21,Zaitoon,Fish Chilli (Gravy),10.0,1000.0
+10336,2025-01-05,14:46,Zaitoon,Egg Masala,,1000.0
+10337,2025-01-05,19:18,Zaitoon,Assorted Roti Basket,2.0,1000.0
+10338,2025-01-05,22:34,Zaitoon,Tawa Wheat Paratha,2.0,1000.0
+10339,INVALID_DATE,23:22,Zaitoon,Paneer Hariyali Tikka (8pcs),3.0,1500.0
+10340,2025-01-05,13:22,New Chennai Durbar,Schezwan Veg Noodles,1.0,350.0
+10341,2025-01-05,15:22,Zaitoon,Cauliflower Chilli Gravy,1.0,500.0
+10342,2025-01-05,19:47,Zaitoon,Zaitoon Special Non Veg Soup,1.0,500.0
+10343,2025-01-05,22:21,Zaitoon,Tandoori Non Veg Platter (Full),2.0,
+10344,2025-01-05,23:42,New Chennai Durbar,Chilli Chicken Gravy,1.0,350.0
+10345,INVALID_DATE,14:12,New Chennai Durbar,Chicken Do Pyaza,1.0,350.0
+10346,2025-01-05,15:28,New Chennai Durbar,Paneer Chettinadu,1.0,350.0
+10347,2025-01-05,11:23,Zaitoon,Chicken Xacuti,1.0,500.0
+10348,2025-01-05,15:03,Zaitoon,Chicken Mexican Dejaj Makli,3.0,1500.0
+10349,2025-01-05,15:55,Zaitoon,Mushroom Chilli (Dry),6.0,500.0
+10350,2025-01-05,21:07,New Chennai Durbar,Chicken Keema Kulcha,2.0,700.0
+10351,2025-01-05,23:12,Zaitoon,Chicken Clope Meshwi,1.0,500.0
+10352,2025-01-05,13:50,Zaitoon,Chicken Effa Dajaj (z,2.0,1000.0
+10353,2025-01-06,14:55,New Chennai Durbar,Bengali Mutton Curry,2.0,
+10354,2025-01-06,21:37,Zaitoon,Chicken Lollipop (8 Pcs),,
+10355,2025-01-06,15:48,Zaitoon,Fish Samak Clope Makli,1.0,500.0
+10356,2025-01-06,12:36,New Chennai Durbar,Gobi Poratta,2.0,700.0
+10357,2025-01-06,23:30,New Chennai Durbar,Roti,1.0,350.0
+10358,2025-01-06,15:23,New Chennai Durbar,Fish Tikka,1.0,350.0
+10359,2025-01-06,23:50,Zaitoon,Fish Tawa Masala,,1500.0
+10360,2025-01-06,20:30,New Chennai Durbar,Egg Bhurji,2.0,700.0
+10361,2025-01-06,23:52,New Chennai Durbar,Garlic Naay,1.0,350.0
+10362,2025-01-06,21:41,Zaitoon,Apple Cream,3.0,
+10363,2025-01-06,19:59,New Chennai Durbar,Gobi Manchurian Gravy,2.0,700.0
+10364,INVALID_DATE,21:46,Zaitoon,Chilli Chicken Roasted (Dry),1.0,
+10365,2025-01-06,11:00,Zaitoon,Falafel Roll,1.0,500.0
+10366,2025-01-06,21:06,New Chennai Durbar,Hot&Sour Veg. Soup,1.0,350.0
+10367,INVALID_DATE,15:25,New Chennai Durbar,Tandoori Poratta,3.0,1050.0
+10368,2025-01-06,21:05,New Chennai Durbar,Schezwan Mushroom Fried Rice,1.0,350.0
+10369,2025-01-06,21:59,New Chennai Durbar,Veg Clear Soup,2.0,700.0
+10370,2025-01-06,21:44,New Chennai Durbar,Mutton Pepper Masala,2.0,700.0
+10371,INVALID_DATE,22:23,New Chennai Durbar,Paneer Manchurian Gravy,2.0,700.0
+10372,2025-01-06,21:16,Zaitoon,Chicken Malai Kebab (8 pcs),1.0,500.0
+10373,2025-01-06,22:31,New Chennai Durbar,Gobi Manchurian,2.0,700.0
+10374,2025-01-06,21:31,Zaitoon,Arabian Falooda,,500.0
+10375,2025-01-06,20:11,Zaitoon,Grilled Paneex,1.0,500.0
+10376,2025-01-06,15:08,New Chennai Durbar,Schezwan Chicken,3.0,1050.0
+10377,INVALID_DATE,19:53,Zaitoon,Arabian Falooda,2.0,1000.0
+10378,2025-01-06,21:52,Zaitoon,Baby corn Chilli (Dry),,1000.0
+10379,2025-01-06,23:25,New Chennai Durbar,Roti,2.0,700.0
+10380,2025-01-06,16:46,Zaitoon,Moroccan Chicken Bbq (Quarter Piece),1.0,500.0
+10381,2025-01-06,22:57,New Chennai Durbar,Black Winglet Sauce,,700.0
+10382,2025-01-06,20:31,New Chennai Durbar,Dragon Chicken (8 Pcs),3.0,1050.0
+10383,2025-01-06,22:25,Zaitoon,Butter Garlic Prawns (Dry),1.0,500.0
+10384,2025-01-06,14:46,New Chennai Durbar,Butter Kulcha,2.0,
+10385,2025-01-06,23:15,Zaitoon,Chicken Pudina Tikka (8pcs),1.0,500.0
+10386,2025-01-06,23:35,New Chennai Durbar,Aloogobi Masala,1.0,350.0
+10387,2025-01-06,11:05,Zaitoon,Chicken Sabanekh Dejaj Tikki (7 pcs),,500.0
+10388,INVALID_DATE,22:25,Zaitoon,Chicken Malai Kebab (8 pcs),3.0,1500.0
+10389,2025-01-06,22:53,Zaitoon,Chocolate Ice cream Milkshake,1.0,500.0
+10390,2025-01-06,22:01,Zaitoon,Chicken Reshmi Kebab (8pcs),2.0,1000.0
+10391,2025-01-06,22:54,New Chennai Durbar,Tandoori Chicken Full,1.0,350.0
+10392,2025-01-06,23:31,New Chennai Durbar,Andhra Chicken Masala,1.0,
+10393,2025-01-06,12:28,Zaitoon,Water Melon Mojitz,3.0,1500.0
+10394,2025-01-06,19:26,New Chennai Durbar,Babycorn Manchurian Gravy,3.0,1050.0
+10395,2025-01-06,20:32,Zaitoon,Mushroom Chilli (Dry),1.0,
+10396,2025-01-06,21:42,New Chennai Durbar,Kadai Paneer,1.0,350.0
+10397,2025-01-06,16:54,New Chennai Durbar,Schezwan Chicken Fried Rice,2.0,700.0
+10398,2025-01-06,14:31,Zaitoon,Darjeeling Salad,1.0,500.0
+10399,2025-01-06,22:24,New Chennai Durbar,Paneer Tikkx,1.0,350.0
+10400,2025-01-06,20:01,New Chennai Durbar,Paneer Burji,1.0,350.0
+10401,2025-01-06,23:08,Zaitoon,Turkish Baklava,3.0,1500.0
+10402,INVALID_DATE,22:40,New Chennai Durbar,Mushroom Fried Rice,2.0,700.0
+10403,2025-01-06,21:37,New Chennai Durbar,Prawn Chettinadu,1.0,350.0
+10404,2025-01-06,20:13,New Chennai Durbar,Kadai Chickey,3.0,1050.0
+10405,2025-01-06,19:57,Zaitoon,Sweet Lime Juice (Mosambi),2.0,1000.0
+10406,2025-01-06,13:40,Zaitoon,Crispy Cauliflower (Dry),2.0,1000.0
+10407,2025-01-06,14:22,Zaitoon,Fish Tikka (8pcs),2.0,1000.0
+10408,2025-01-07,22:48,New Chennai Durbar,Gobi Noodles,2.0,
+10409,2025-01-07,12:59,Zaitoon,Special Tawa Platter (Full),2.0,
+10410,2025-01-07,22:32,Zaitoon,Mushroom Manchurian (Dry),,1500.0
+10411,2025-01-07,19:05,New Chennai Durbar,Cream Of Chicken Souz,2.0,700.0
+10412,INVALID_DATE,13:51,Zaitoon,Special Tawa Platter (Full),1.0,500.0
+10413,INVALID_DATE,22:15,Zaitoon,Chicken Hawaiian Salad,2.0,1000.0
+10414,2025-01-07,12:11,Zaitoon,Chicken Methi,3.0,1500.0
+10415,2025-01-07,15:44,Zaitoon,Tandoori Chicken (Half)-4 pcs,2.0,
+10416,2025-01-07,13:12,Zaitoon,Pista Ice cream,2.0,1000.0
+10417,2025-01-07,13:33,New Chennai Durbar,Jaipuri Veg Masaly,,1050.0
+10418,2025-01-07,21:37,Zaitoon,Prawns Chilli (Gravyz,3.0,1500.0
+10419,2025-01-07,20:20,New Chennai Durbar,Paneer 65,1.0,350.0
+10420,2025-01-07,13:18,New Chennai Durbar,Egg Manchurian Gravy,1.0,350.0
+10421,2025-01-07,11:29,Zaitoon,Prawns Rubiyan Faa,3.0,1500.0
+10422,2025-01-07,20:42,Zaitoon,Chicken Manchurian (Gravy),2.0,1000.0
+10423,2025-01-07,12:29,New Chennai Durbar,Mutton Rogan Josx,1.0,350.0
+10424,2025-01-07,15:30,New Chennai Durbar,Cream Of Mushroom Soup,2.0,700.0
+10425,2025-01-07,19:57,Zaitoon,Zaitoon Chicken Dry frx,1.0,500.0
+10426,2025-01-07,21:41,New Chennai Durbar,Veg Clear Soup,1.0,350.0
+10427,2025-01-07,20:25,New Chennai Durbar,Mushroom Babycorn Gravy,,350.0
+10428,2025-01-07,20:03,Zaitoon,Chicken Reshmi Kebab (8pcs),3.0,1500.0
+10429,2025-01-07,12:55,New Chennai Durbar,Egg Manchurian Dry,2.0,700.0
+10430,2025-01-07,12:52,New Chennai Durbar,Manchow Veg Soup,3.0,1050.0
+10431,2025-01-07,22:38,New Chennai Durbar,Kaju Masalx,,350.0
+10432,2025-01-07,12:27,Zaitoon,Chicken Tikka Paratha Roll,1.0,500.0
+10433,2025-01-07,19:34,Zaitoon,Chicken Triple Schezwan Fried Ricx,2.0,1000.0
+10434,INVALID_DATE,21:36,Zaitoon,Pepper Chicken Stick,2.0,
+10435,2025-01-07,22:52,New Chennai Durbar,Masala Omeletty,1.0,350.0
+10436,2025-01-07,20:30,New Chennai Durbar,Veg Chinese Chopesy,1.0,350.0
+10437,2025-01-07,22:23,Zaitoon,Cauliflower Manchurian (Gravy),,
+10438,INVALID_DATE,23:27,Zaitoon,Paneer Tikka Masala,1.0,500.0
+10439,INVALID_DATE,19:15,New Chennai Durbar,Egg Curry,1.0,
+10440,2025-01-07,20:54,New Chennai Durbar,Ghee Rice,1.0,
+10441,2025-01-07,15:48,Zaitoon,Cream of Chicken Soup,1.0,500.0
+10442,2025-01-07,22:46,Zaitoon,Paneer Chilli (Gravy),1.0,500.0
+10443,2025-01-07,21:15,New Chennai Durbar,Chicken Maharaja,1.0,350.0
+10444,INVALID_DATE,19:19,New Chennai Durbar,Chicken Keema Masala,2.0,700.0
+10445,2025-01-07,23:27,New Chennai Durbar,Kerala Coconut Chicken Masala,3.0,1050.0
+10446,2025-01-07,22:32,Zaitoon,Fresh Lime Juice,3.0,1500.0
+10447,2025-01-07,16:05,New Chennai Durbar,Butter Kulcha,2.0,700.0
+10448,INVALID_DATE,23:15,Zaitoon,Zaitoon Chicken Dry fry,1.0,500.0
+10449,2025-01-07,16:44,Zaitoon,Mutton Fried Rice,1.0,500.0
+10450,2025-01-07,14:51,New Chennai Durbar,Dragon Veg,,350.0
+10451,2025-01-07,11:27,New Chennai Durbar,Masala Kulcha,1.0,
+10452,2025-01-07,23:38,Zaitoon,Chicken Manchow Soup,,500.0
+10453,2025-01-07,21:02,Zaitoon,Passion Fruit Mojito,,
+10454,INVALID_DATE,20:04,New Chennai Durbar,Chicken Fry,,
+10455,2025-01-07,16:26,New Chennai Durbar,Schezwan Mutton Fried Ricy,,1050.0
+10456,2025-01-07,19:43,Zaitoon,Black currant Ice cream,2.0,1000.0
+10457,2025-01-07,22:04,New Chennai Durbar,Paneer Butter Masala,3.0,1050.0
+10458,2025-01-07,23:24,New Chennai Durbar,Mushroom Souz,,350.0
+10459,INVALID_DATE,13:38,New Chennai Durbar,Gobi Poratta,2.0,700.0
+10460,2025-01-07,16:47,Zaitoon,Chicken Salt & Pepper (Dry),1.0,500.0
+10461,2025-01-07,11:20,Zaitoon,Baby corn Manchurian (Gravyz,1.0,500.0
+10462,2025-01-07,20:43,New Chennai Durbar,Schezwan Paneer Noodles,1.0,350.0
+10463,2025-01-07,11:09,New Chennai Durbar,Pepper Bbq Chicken (Half),1.0,350.0
+10464,2025-01-07,23:48,New Chennai Durbar,Mattar Paneer,2.0,700.0
+10465,2025-01-07,19:04,Zaitoon,Mushroom Masala,2.0,1000.0
+10466,2025-01-07,19:47,Zaitoon,BBQ Chicken 4 in 1 Combx,1.0,500.0
+10467,2025-01-07,23:41,New Chennai Durbar,Babycorn Manchurian,1.0,350.0
+10468,INVALID_DATE,15:01,Zaitoon,Kiwi Milkshaky,2.0,1000.0
+10469,2025-01-07,15:36,New Chennai Durbar,Egg Kothu Porottz,,700.0
+10470,2025-01-07,14:21,New Chennai Durbar,Coriander Spicy Potato,2.0,
+10471,2025-01-07,13:46,New Chennai Durbar,Gobi 6z,1.0,350.0
+10472,2025-01-07,21:43,Zaitoon,Zaitoon Special Non Veg Soup,,500.0
+10473,2025-01-07,11:14,New Chennai Durbar,Paneer Butter Masala,1.0,350.0
+10474,2025-01-07,16:13,Zaitoon,Bucket Biryani-Chicken (Large),1.0,500.0
+10475,INVALID_DATE,14:56,New Chennai Durbar,Jaipuri Veg Masalx,1.0,350.0
+10476,INVALID_DATE,20:29,New Chennai Durbar,Punjabi Chicken Masalx,1.0,350.0
+10477,2025-01-08,23:30,New Chennai Durbar,Schezwan Gobi Noodley,1.0,350.0
+10478,2025-01-08,23:46,New Chennai Durbar,Babycorn Chilli Gravy,1.0,350.0
+10479,2025-01-08,21:59,New Chennai Durbar,Chilli Paneer,2.0,700.0
+10480,2025-01-08,21:47,New Chennai Durbar,Chilli Porotta,1.0,350.0
+10481,2025-01-08,23:05,New Chennai Durbar,Chicken Tikka (6 Ps),3.0,1050.0
+10482,2025-01-08,14:19,Zaitoon,Chicken Hummus Bill Dejaj,,1000.0
+10483,2025-01-08,19:34,Zaitoon,Paneer 65,1.0,500.0
+10484,INVALID_DATE,23:32,Zaitoon,Chana Masala,2.0,
+10485,2025-01-08,11:00,Zaitoon,Fresh Cut Fruits,3.0,1500.0
+10486,2025-01-08,14:30,Zaitoon,Egg Schezwan Fried Rice,1.0,500.0
+10487,2025-01-08,15:04,Zaitoon,Palak Paneer,1.0,500.0
+10488,2025-01-08,16:53,New Chennai Durbar,Malabar Prawn Curry,2.0,
+10489,2025-01-08,15:37,Zaitoon,Prawns Fried Rice,,1500.0
+10490,2025-01-08,14:26,New Chennai Durbar,Chicken Keema Kulcha,10.0,
+10491,2025-01-08,23:22,New Chennai Durbar,Grill Chicken Full,3.0,1050.0
+10492,2025-01-08,20:38,Zaitoon,Fish Salt & Pepper (Dry),1.0,500.0
+10493,2025-01-08,14:28,Zaitoon,Chapati,,500.0
+10494,INVALID_DATE,15:55,Zaitoon,Chicken Egyptian Barbeque (Half)(4 Pcsz,,1500.0
+10495,2025-01-08,19:37,New Chennai Durbar,Mattar Paneer,1.0,350.0
+10496,2025-01-08,21:09,Zaitoon,Pepper Chilli Prawns (Dry),2.0,1000.0
+10497,2025-01-08,12:21,New Chennai Durbar,Crispy Vey,1.0,350.0
+10498,2025-01-08,14:39,Zaitoon,Fish Tikka (8pcs),1.0,500.0
+10499,2025-01-08,20:41,New Chennai Durbar,Cream Of Chicken Soup,3.0,1050.0
+10500,2025-01-08,19:55,Zaitoon,Chicken Reshmi Kebab (8pcsy,1.0,500.0
+10501,2025-01-08,14:32,Zaitoon,Fish Manchurian (Dry),,1000.0
+10502,2025-01-08,13:35,Zaitoon,Tawa Prawns,3.0,1500.0
+10503,2025-01-08,20:43,New Chennai Durbar,Aloo Poratta,,700.0
+10504,2025-01-08,22:11,Zaitoon,Veg Lahori,2.0,1000.0
+10505,2025-01-08,19:28,Zaitoon,Crab Soup,1.0,500.0
+10506,2025-01-08,13:20,New Chennai Durbar,Chicken Biriyani,2.0,700.0
+10507,2025-01-08,13:10,New Chennai Durbar,Cream Of Veg Soup,1.0,350.0
+10508,2025-01-08,21:56,New Chennai Durbar,Aloomattar,3.0,1050.0
+10509,2025-01-08,14:42,Zaitoon,Mutton Keema Hyderabadi,1.0,
+10510,2025-01-08,12:21,New Chennai Durbar,Garlic Chicken Gravy,2.0,700.0
+10511,2025-01-08,21:24,New Chennai Durbar,Chicken Kothu Porotta,,350.0
+10512,2025-01-08,22:25,Zaitoon,Cheesy Kunafa,1.0,500.0
+10513,2025-01-08,20:48,New Chennai Durbar,Chilli Mushroom Gravy,1.0,350.0
+10514,2025-01-08,22:31,Zaitoon,Zaitoon Special Tandoori Chicken (Halfx,2.0,
+10515,2025-01-08,23:44,New Chennai Durbar,Veg Pulao,1.0,350.0
+10516,2025-01-08,19:12,Zaitoon,Hummus Falafel,1.0,500.0
+10517,2025-01-08,14:21,New Chennai Durbar,Tandoori Chicken Full,2.0,700.0
+10518,2025-01-08,23:49,New Chennai Durbar,Paneer Kulcha,2.0,700.0
+10519,2025-01-08,11:05,New Chennai Durbar,Spl Shar Roll,,350.0
+10520,2025-01-08,19:12,Zaitoon,Pineapple Juice,1.0,500.0
+10521,2025-01-08,22:42,Zaitoon,Cauliflower Manchurian (Dry),1.0,500.0
+10522,2025-01-08,11:01,Zaitoon,Hummus (Small),3.0,1500.0
+10523,2025-01-08,16:15,New Chennai Durbar,Salt & Pepper Chicken,2.0,700.0
+10524,2025-01-08,16:10,New Chennai Durbar,Salt & Pepper Chicken,2.0,700.0
+10525,2025-01-08,21:58,Zaitoon,Dragon Fish (Dryz,,1500.0
+10526,2025-01-08,19:13,Zaitoon,Mushroom Tikka,3.0,1500.0
+10527,INVALID_DATE,11:25,New Chennai Durbar,Tandoori Chicken Full,,700.0
+10528,2025-01-08,15:40,New Chennai Durbar,Grill Chicken Fuly,1.0,350.0
+10529,2025-01-08,21:39,New Chennai Durbar,Kashmiri Naay,2.0,700.0
+10530,2025-01-08,12:18,New Chennai Durbar,Hot&Sour Veg. Souz,1.0,350.0
+10531,2025-01-08,22:20,New Chennai Durbar,Paneer Babycorn Chilli Gravy,,700.0
+10532,2025-01-08,19:31,New Chennai Durbar,Cream Of Mushroom Souz,1.0,
+10533,2025-01-08,21:18,New Chennai Durbar,Gobi Masala,2.0,700.0
+10534,2025-01-08,15:19,Zaitoon,Fish Tikka (8pcs),2.0,
+10535,2025-01-08,21:41,Zaitoon,Paneer Schezwan Fried Ricz,10.0,1000.0
+10536,2025-01-08,19:51,New Chennai Durbar,Chilli Gobx,7.0,350.0
+10537,2025-01-08,11:23,New Chennai Durbar,Pepper Bbq Chicken (Half),1.0,350.0
+10538,INVALID_DATE,14:54,New Chennai Durbar,Fish Chettinadu,1.0,350.0
+10539,2025-01-08,15:09,New Chennai Durbar,Paneer Labadar,2.0,700.0
+10540,2025-01-08,14:45,Zaitoon,Chicken Masala,,
+10541,2025-01-08,23:31,New Chennai Durbar,Veg Kadai,2.0,700.0
+10542,2025-01-08,13:49,Zaitoon,Dry Fruits Milkshake,2.0,
+10543,INVALID_DATE,22:45,Zaitoon,Chicken Queso Stuffing Dejaj (7 pcs),,500.0
+10544,2025-01-08,13:59,New Chennai Durbar,Mushroom Manchurian,2.0,700.0
+10545,INVALID_DATE,15:09,New Chennai Durbar,Mushroom Fried Rice,3.0,
+10546,2025-01-08,19:30,Zaitoon,Strawberry Fruit Cream,2.0,1000.0
+10547,2025-01-08,13:37,New Chennai Durbar,Fish Manchurian Gravy,1.0,350.0
+10548,2025-01-08,11:07,Zaitoon,Afghani Barbeque Chicken (Full)(8 Pcs),,
+10549,2025-01-08,16:01,New Chennai Durbar,Mushroom 65,2.0,700.0
+10550,2025-01-08,21:18,Zaitoon,Dry Fruit Cream,3.0,1500.0
+10551,2025-01-08,21:59,Zaitoon,Spanish Delight Ice cream,2.0,1000.0
+10552,2025-01-08,23:07,Zaitoon,Pista Ice cream,2.0,1000.0
+10553,2025-01-08,20:46,Zaitoon,Veg Kadai,1.0,500.0
+10554,2025-01-09,16:55,New Chennai Durbar,Garlic Naay,1.0,350.0
+10555,2025-01-09,14:14,Zaitoon,Aloo Paratha,7.0,500.0
+10556,2025-01-09,19:28,Zaitoon,Thoum Garlic Paste (Mediumy,3.0,1500.0
+10557,2025-01-09,21:18,Zaitoon,Pepper Barbeque Chicken (Full)(8 Pcs),2.0,1000.0
+10558,2025-01-09,20:54,Zaitoon,Tandoori Chicken (Full)-8 pcs,1.0,500.0
+10559,2025-01-09,16:58,Zaitoon,Chicken Egyptian Barbeque (Full)(8 Pcs),,500.0
+10560,2025-01-09,22:01,Zaitoon,Strawberry Mango Smoothie,3.0,1500.0
+10561,2025-01-09,19:42,Zaitoon,Veg Noodlez,1.0,
+10562,2025-01-09,20:38,Zaitoon,Cream of Mushroom Soup (Vegz,2.0,1000.0
+10563,2025-01-09,21:28,New Chennai Durbar,Salt & Pepper Chicken,1.0,
+10564,2025-01-09,20:20,New Chennai Durbar,Cream Of Mushroom Soux,2.0,700.0
+10565,INVALID_DATE,20:54,New Chennai Durbar,Tandoori Chicken Quartex,,
+10566,INVALID_DATE,22:22,New Chennai Durbar,Mushroom Fried Rice,3.0,1050.0
+10567,2025-01-09,20:44,Zaitoon,Jughead Special Milkshakz,,
+10568,2025-01-09,13:15,New Chennai Durbar,Chilli Porotta,2.0,700.0
+10569,2025-01-09,11:52,Zaitoon,Strawberry Mango Smoothie,,1000.0
+10570,2025-01-09,22:05,Zaitoon,Chicken Tikka (8pcs),1.0,500.0
+10571,2025-01-09,23:01,New Chennai Durbar,Garlic Chicken Gravy,1.0,
+10572,2025-01-09,23:35,Zaitoon,Chicken Sweet corn Soup,2.0,1000.0
+10573,2025-01-09,21:40,New Chennai Durbar,Mushroom Masala,2.0,700.0
+10574,2025-01-09,11:33,New Chennai Durbar,Prawnpepper Fry,1.0,350.0
+10575,2025-01-09,20:07,Zaitoon,Dragon Fish (Dry),1.0,500.0
+10576,2025-01-09,16:42,Zaitoon,Chicken Arabian Lollipop (8 PCS),2.0,1000.0
+10577,2025-01-09,21:53,Zaitoon,Lamb Pepper Salt (Dry),2.0,1000.0
+10578,2025-01-09,15:19,Zaitoon,Chicken Fried Rice,2.0,
+10579,2025-01-09,11:27,New Chennai Durbar,Shawarma Rooll,,350.0
+10580,2025-01-09,21:35,Zaitoon,Fresh Cut Fruits,,500.0
+10581,2025-01-09,21:42,Zaitoon,Veg Green Mint Soup,2.0,1000.0
+10582,2025-01-09,23:43,Zaitoon,Aloo Gobx,,1500.0
+10583,2025-01-09,19:54,Zaitoon,Mango Milkshake,1.0,500.0
+10584,2025-01-09,19:28,Zaitoon,Fish Lahori,1.0,500.0
+10585,2025-01-09,13:47,Zaitoon,Aloo Gobi,1.0,
+10586,2025-01-09,21:01,New Chennai Durbar,Paneer Noodles,2.0,700.0
+10587,2025-01-09,19:27,Zaitoon,Chicken Kozi Dajaj,1.0,
+10588,2025-01-09,19:35,New Chennai Durbar,Schezwan Fish Noodles,2.0,700.0
+10589,2025-01-09,20:21,Zaitoon,SeaFood Special Souy,,1000.0
+10590,2025-01-09,22:38,New Chennai Durbar,Pepper Lamp,1.0,350.0
+10591,2025-01-09,11:58,New Chennai Durbar,Boiled Egg (2 Pcs),,700.0
+10592,2025-01-09,19:17,Zaitoon,Honey Chilli Chicken (Dry),1.0,500.0
+10593,2025-01-09,20:15,Zaitoon,Tandoori Rotx,1.0,500.0
+10594,2025-01-09,12:39,New Chennai Durbar,Veg Chinese Chopesy,1.0,
+10595,2025-01-09,23:26,Zaitoon,Steamed Rice (Basmatiz,1.0,500.0
+10596,2025-01-09,23:39,New Chennai Durbar,Schezwan Mushroom Fried Rice,2.0,700.0
+10597,2025-01-09,21:57,Zaitoon,Egg Biryani,,
+10598,2025-01-09,20:19,Zaitoon,Hummus Falafex,3.0,1500.0
+10599,INVALID_DATE,13:57,New Chennai Durbar,Veg Masala,2.0,700.0
+10600,INVALID_DATE,19:57,New Chennai Durbar,Gobi Noodles,1.0,350.0
+10601,INVALID_DATE,21:11,New Chennai Durbar,Crispy Fried Winglets Sauce,2.0,
+10602,2025-01-09,13:48,New Chennai Durbar,Mutton Pepper Masala,1.0,
+10603,2025-01-09,14:06,New Chennai Durbar,Hot&Sour Veg. Soup,18.0,1050.0
+10604,2025-01-09,12:04,Zaitoon,Apple Milkshake,,500.0
+10605,2025-01-09,21:54,Zaitoon,Crispy Paneer (Dry),1.0,500.0
+10606,2025-01-09,21:44,Zaitoon,Fruit Salad with Vannila Ice cream,,
+10607,2025-01-09,23:22,New Chennai Durbar,Gobi 6x,1.0,350.0
+10608,2025-01-09,13:02,Zaitoon,Veg Noodles,,1500.0
+10609,2025-01-09,23:58,New Chennai Durbar,Punjab Dum Aloo,2.0,700.0
+10610,2025-01-09,15:55,Zaitoon,Baby corn Manchurian (Gravy),1.0,500.0
+10611,2025-01-09,11:08,Zaitoon,Assorted Roti Basket,1.0,500.0
+10612,2025-01-09,19:41,New Chennai Durbar,Babycorn Mushroom Masala,2.0,700.0
+10613,2025-01-09,20:44,New Chennai Durbar,Chicken Noodley,,700.0
+10614,INVALID_DATE,23:24,Zaitoon,Hummus (Large),2.0,1000.0
+10615,2025-01-10,15:35,New Chennai Durbar,Roti,1.0,350.0
+10616,2025-01-10,19:11,New Chennai Durbar,Paneer Baby Corn Chilli,2.0,700.0
+10617,2025-01-10,23:13,New Chennai Durbar,Egg Chilli Gravy,7.0,350.0
+10618,2025-01-10,16:45,New Chennai Durbar,Tomato Soup,1.0,350.0
+10619,2025-01-10,14:26,Zaitoon,Paneer Salt & Pepper (Dry),8.0,1000.0
+10620,2025-01-10,12:02,New Chennai Durbar,Coriander Spicy Gobi,2.0,700.0
+10621,2025-01-10,22:24,New Chennai Durbar,Prawn Salt & Pepper,2.0,700.0
+10622,2025-01-10,12:50,New Chennai Durbar,Schezwan Prawn Fried Rice,,700.0
+10623,2025-01-10,11:07,New Chennai Durbar,Masala Omelette,3.0,
+10624,2025-01-10,12:03,Zaitoon,Egg Masala,,500.0
+10625,2025-01-10,12:23,Zaitoon,Jeera Ricz,1.0,500.0
+10626,2025-01-10,23:29,Zaitoon,Mutton Nalli Soup,3.0,1500.0
+10627,2025-01-10,12:08,Zaitoon,Veg Fried Rice,1.0,500.0
+10628,2025-01-10,22:01,New Chennai Durbar,Paneer Mushroom Masala,2.0,700.0
+10629,2025-01-10,13:31,New Chennai Durbar,Chicken Tikka Masalx,,350.0
+10630,2025-01-10,11:59,New Chennai Durbar,Chicken Sheekebab,1.0,350.0
+10631,2025-01-10,11:55,Zaitoon,Prawns Rubiyan Meshwx,1.0,500.0
+10632,2025-01-10,14:32,New Chennai Durbar,Mutton Biriyani Spl,3.0,1050.0
+10633,INVALID_DATE,14:56,New Chennai Durbar,Chicken Fry,1.0,350.0
+10634,2025-01-10,20:52,New Chennai Durbar,Veg Pulao,1.0,350.0
+10635,2025-01-10,11:10,New Chennai Durbar,Afghani Paneer Tikky,1.0,350.0
+10636,2025-01-10,13:52,Zaitoon,Fish Lahori,2.0,1000.0
+10637,INVALID_DATE,20:02,Zaitoon,Mutton Bhuna,2.0,1000.0
+10638,2025-01-10,21:20,New Chennai Durbar,Mutton Do Pyaza,1.0,350.0
+10639,2025-01-10,21:52,New Chennai Durbar,Veg Masalz,,1050.0
+10640,2025-01-10,19:47,New Chennai Durbar,Cream Of Veg Soup,,1050.0
+10641,2025-01-10,11:21,Zaitoon,Paneer Chilli (Gravy),1.0,500.0
+10642,INVALID_DATE,11:47,Zaitoon,Tomato Green Peas Masala,1.0,500.0
+10643,INVALID_DATE,16:00,Zaitoon,Pepper Barbeque Chicken (Full)(8 Pcsx,2.0,1000.0
+10644,INVALID_DATE,20:33,Zaitoon,Dal Palak,1.0,500.0
+10645,2025-01-10,22:47,Zaitoon,Lamb Dry Fry Chilli (Dry),8.0,1000.0
+10646,INVALID_DATE,23:24,New Chennai Durbar,Sesame Chicken,1.0,350.0
+10647,2025-01-10,13:18,Zaitoon,Aloo Gobi,3.0,1500.0
+10648,2025-01-10,15:35,Zaitoon,Chocolate Ice cream Milkshaky,3.0,
+10649,2025-01-10,23:28,Zaitoon,Mutton Dum Biryanx,3.0,1500.0
+10650,2025-01-10,19:31,New Chennai Durbar,Mutton Chettinadu,2.0,700.0
+10651,2025-01-10,22:06,Zaitoon,Chicken Alfaham Dajaj (Half)(4 Pcs),1.0,500.0
+10652,2025-01-10,22:25,Zaitoon,Paneer Tikka Masala,2.0,1000.0
+10653,2025-01-10,13:06,New Chennai Durbar,Tomato Soup,2.0,700.0
+10654,2025-01-10,22:29,Zaitoon,Dal Tadka,2.0,1000.0
+10655,2025-01-10,19:45,New Chennai Durbar,Mutton Rogan Josx,,350.0
+10656,2025-01-10,19:07,Zaitoon,Olive Veg Fried Rice,1.0,500.0
+10657,2025-01-10,20:43,New Chennai Durbar,Mushroom Manchurian Gravy,2.0,700.0
+10658,INVALID_DATE,19:23,New Chennai Durbar,Aloomattar,1.0,350.0
+10659,2025-01-10,23:50,Zaitoon,Fish Masala,2.0,1000.0
+10660,2025-01-10,23:56,New Chennai Durbar,Mushroom Fry,2.0,700.0
+10661,2025-01-10,15:48,New Chennai Durbar,Gobi Fried Rice,1.0,350.0
+10662,2025-01-10,15:26,Zaitoon,Chicken Reshmi Kebab (8pcs),2.0,1000.0
+10663,2025-01-10,15:12,New Chennai Durbar,Schezwan Veg Fried Rice,2.0,700.0
+10664,2025-01-10,12:44,Zaitoon,Chicken Pepper Masala,1.0,500.0
+10665,2025-01-10,16:22,New Chennai Durbar,Punjabi Chicken Masala,,1050.0
+10666,2025-01-11,19:26,Zaitoon,Tandoori Rogan Murgh (8pcsx,15.0,
+10667,2025-01-11,21:33,New Chennai Durbar,Kashmiri Dum Aloz,,1050.0
+10668,2025-01-11,13:57,New Chennai Durbar,Mutton Pulao,1.0,350.0
+10669,2025-01-11,12:35,New Chennai Durbar,Dhaniya Chicken Masalz,2.0,
+10670,2025-01-11,20:55,New Chennai Durbar,Schezwan Prawn Fried Rice,1.0,350.0
+10671,2025-01-11,15:56,New Chennai Durbar,Schezwan Chicken Fried Rice,3.0,1050.0
+10672,2025-01-11,20:44,Zaitoon,Egg Noodles,1.0,500.0
+10673,2025-01-11,23:40,New Chennai Durbar,Veg Masala,1.0,350.0
+10674,2025-01-11,15:38,New Chennai Durbar,Mushroom Manchurian,2.0,700.0
+10675,2025-01-11,19:39,Zaitoon,Butter Garlic Prawns (Dry),2.0,1000.0
+10676,INVALID_DATE,13:38,Zaitoon,Mango Milkshake,1.0,500.0
+10677,2025-01-11,21:48,Zaitoon,Mixed Noodles,2.0,1000.0
+10678,2025-01-11,11:51,New Chennai Durbar,Ginger Chicken,1.0,350.0
+10679,2025-01-11,16:02,Zaitoon,Sweet Lime Soda,,1500.0
+10680,2025-01-11,23:25,New Chennai Durbar,Mushroom Soup,1.0,350.0
+10681,2025-01-11,14:09,New Chennai Durbar,Chicken Keema Kulcha,3.0,1050.0
+10682,2025-01-11,12:38,Zaitoon,Chicken Seekh Kebab (8pcs),2.0,1000.0
+10683,2025-01-11,22:59,Zaitoon,Tandoori Non Veg Platter (Full),2.0,1000.0
+10684,2025-01-11,13:15,New Chennai Durbar,Bbq Chicken Full,3.0,
+10685,2025-01-11,20:26,New Chennai Durbar,Tandoori Poratta,3.0,1050.0
+10686,2025-01-11,11:38,Zaitoon,Chicken in Garlic Sauce (Gravy),,500.0
+10687,2025-01-11,19:51,New Chennai Durbar,Chicken Pepper Masala,1.0,350.0
+10688,2025-01-11,21:54,New Chennai Durbar,Cream Of Mushroom Soup,2.0,700.0
+10689,2025-01-11,11:57,New Chennai Durbar,Grill Chicken Fuly,1.0,350.0
+10690,2025-01-11,14:30,New Chennai Durbar,Mutton Keema Kulcha,,
+10691,2025-01-11,15:06,Zaitoon,Mini Falooda,1.0,500.0
+10692,2025-01-11,19:13,New Chennai Durbar,Egg Manchurian Dry,1.0,350.0
+10693,2025-01-11,11:23,New Chennai Durbar,Babycorn Chilli,16.0,700.0
+10694,2025-01-11,14:52,Zaitoon,Squid Pepper Frx,1.0,
+10695,2025-01-11,11:34,New Chennai Durbar,Shanghai Veg Rice,1.0,350.0
+10696,2025-01-11,20:13,New Chennai Durbar,Paneer Manchuriay,1.0,350.0
+10697,2025-01-11,20:11,Zaitoon,Chocolate Ice cream Milkshake,2.0,1000.0
+10698,2025-01-11,14:41,Zaitoon,Chicken Guldasta,1.0,500.0
+10699,2025-01-11,13:19,Zaitoon,Zaitoon Chicken Dry fry,1.0,500.0
+10700,2025-01-11,23:43,New Chennai Durbar,Hyderabadi Chicken,1.0,350.0
+10701,2025-01-11,23:27,Zaitoon,Chicken Green Pepper Barbeque (Quarter Piece),1.0,
+10702,2025-01-11,14:56,New Chennai Durbar,Shawarma Plate,1.0,350.0
+10703,2025-01-11,19:31,Zaitoon,Butter Chicken Masalx,2.0,1000.0
+10704,INVALID_DATE,12:53,New Chennai Durbar,Paneer Chettinady,3.0,1050.0
+10705,2025-01-11,19:00,New Chennai Durbar,Kadai Chicken,1.0,350.0
+10706,2025-01-11,14:20,Zaitoon,Egg Bhurjz,2.0,1000.0
+10707,2025-01-11,14:32,New Chennai Durbar,Garlic Naan,3.0,1050.0
+10708,2025-01-12,12:11,Zaitoon,Aloo Jeery,2.0,1000.0
+10709,2025-01-12,21:44,New Chennai Durbar,Chilli Mushroom,1.0,350.0
+10710,2025-01-12,15:29,Zaitoon,Blackcurrant Ice cream Milkshakx,3.0,1500.0
+10711,INVALID_DATE,21:07,Zaitoon,Crab Soup,1.0,500.0
+10712,2025-01-12,23:26,Zaitoon,Bucket Biryani-Mutton (Mediumx,1.0,500.0
+10713,2025-01-12,23:04,New Chennai Durbar,Kulcha,1.0,350.0
+10714,INVALID_DATE,14:28,Zaitoon,Veg Hot & Sour Soup,2.0,1000.0
+10715,2025-01-12,23:46,New Chennai Durbar,Mutton Fried Rice,2.0,700.0
+10716,2025-01-12,15:59,New Chennai Durbar,Paneer Kulcha,3.0,1050.0
+10717,2025-01-12,23:16,New Chennai Durbar,Spl Shar Roll,2.0,
+10718,2025-01-12,21:50,Zaitoon,Strawberry Mojito,2.0,1000.0
+10719,2025-01-12,19:26,Zaitoon,Chicken Hot & Sour Souy,1.0,500.0
+10720,2025-01-12,23:09,Zaitoon,Cheesy Kunafa,1.0,500.0
+10721,2025-01-12,23:58,New Chennai Durbar,Punjab Dum Aloo,,700.0
+10722,2025-01-12,15:59,New Chennai Durbar,Chicken Fry,1.0,350.0
+10723,2025-01-12,21:53,Zaitoon,Mixed  Raita,2.0,1000.0
+10724,INVALID_DATE,13:55,New Chennai Durbar,Tandoori Poratta,1.0,350.0
+10725,2025-01-12,23:38,Zaitoon,Veg Sweet corn Soux,,500.0
+10726,2025-01-12,15:40,Zaitoon,Veg Cheese Ball (8 Pcs),,500.0
+10727,2025-01-12,20:46,Zaitoon,Mutton Kadai,1.0,500.0
+10728,2025-01-12,21:15,Zaitoon,Chicken Kozi Dajaj,2.0,1000.0
+10729,2025-01-12,16:21,Zaitoon,Virgin Mojitx,1.0,500.0
+10730,INVALID_DATE,22:44,New Chennai Durbar,Pepper Bbq Chicken (Half),1.0,350.0
+10731,2025-01-12,15:49,Zaitoon,Dragon Fish (Dry),1.0,500.0
+10732,2025-01-12,16:34,New Chennai Durbar,Crispy Fried Winglets Sauce,2.0,700.0
+10733,2025-01-12,16:56,Zaitoon,Mutton Bhuna,1.0,500.0
+10734,2025-01-12,22:53,Zaitoon,Zaitoon Favacx,2.0,1000.0
+10735,2025-01-12,23:02,Zaitoon,Veg Cheese Ball (8 Pcs),3.0,1500.0
+10736,2025-01-12,19:57,New Chennai Durbar,Schezwan Mutton Noodles,1.0,350.0
+10737,INVALID_DATE,21:29,Zaitoon,Cream of Mushroom Soup (Vegx,1.0,500.0
+10738,2025-01-12,19:44,Zaitoon,Chicken Schezwan Fried Rice,1.0,500.0
+10739,2025-01-12,23:48,New Chennai Durbar,Veg.Pepper Soup,,
+10740,2025-01-12,14:26,Zaitoon,Chicken Hot & Sour Soup,,500.0
+10741,INVALID_DATE,16:38,Zaitoon,Veg Fried Rice,1.0,500.0
+10742,2025-01-12,22:56,Zaitoon,Mutton Kizhi Paratha,1.0,500.0
+10743,2025-01-12,22:27,Zaitoon,Fish Chilli (Gravy),1.0,500.0
+10744,INVALID_DATE,14:40,Zaitoon,Dal Tadkx,,500.0
+10745,2025-01-12,11:50,New Chennai Durbar,Prawn Do Pyaza,2.0,700.0
+10746,2025-01-12,16:49,New Chennai Durbar,Paneer Butter Masala,2.0,700.0
+10747,2025-01-12,22:06,New Chennai Durbar,Chicken Biriyani Spl,2.0,
+10748,2025-01-12,23:49,New Chennai Durbar,Mutton Chukka,5.0,350.0
+10749,2025-01-12,13:53,Zaitoon,Mutton Keema Paratha,1.0,
+10750,2025-01-12,19:20,Zaitoon,Chapati,,500.0
+10751,2025-01-13,20:27,New Chennai Durbar,Kuboos,3.0,1050.0
+10752,2025-01-13,14:02,New Chennai Durbar,Spl Shar Plate,2.0,700.0
+10753,2025-01-13,11:30,New Chennai Durbar,Schezwan Veg Mix Noodles,2.0,700.0
+10754,2025-01-13,21:18,Zaitoon,Chicken Hawaiian Salad,1.0,500.0
+10755,2025-01-13,23:35,Zaitoon,Mutton Kadai,1.0,500.0
+10756,2025-01-13,22:36,Zaitoon,Chilli Chicken (Gravy),1.0,500.0
+10757,2025-01-13,20:08,New Chennai Durbar,Chicken Manchurian,1.0,350.0
+10758,2025-01-13,12:56,Zaitoon,Tomato Green Peas Masala,1.0,
+10759,2025-01-13,16:45,New Chennai Durbar,Mutton Biriyani,3.0,
+10760,2025-01-13,13:02,Zaitoon,Jeera Rice,,500.0
+10761,2025-01-13,20:56,New Chennai Durbar,Grill Chicken Full,1.0,350.0
+10762,2025-01-13,23:07,Zaitoon,Chicken Dejaj Irani Tikki (7 pcs),2.0,1000.0
+10763,INVALID_DATE,16:10,Zaitoon,Mutton Laham Irani Kebab (4 pcs),2.0,1000.0
+10764,INVALID_DATE,22:42,New Chennai Durbar,Tandoori Chicken Half,1.0,
+10765,2025-01-13,16:38,New Chennai Durbar,Roti,2.0,700.0
+10766,2025-01-13,15:34,New Chennai Durbar,Aloo Jeera,,1050.0
+10767,2025-01-13,13:38,New Chennai Durbar,Cream Of Chicken Soup,3.0,1050.0
+10768,INVALID_DATE,21:47,New Chennai Durbar,Schezwan Fish Noodles,8.0,350.0
+10769,2025-01-13,12:03,New Chennai Durbar,Mixed Noodles,,1050.0
+10770,INVALID_DATE,13:58,Zaitoon,Fish Tikka (8pcs),2.0,
+10771,2025-01-13,20:05,Zaitoon,Chicken Dejaj Irani Tikki (7 pcs),7.0,500.0
+10772,2025-01-13,23:57,Zaitoon,Baby corn Chilli (Dry),2.0,1000.0
+10773,2025-01-13,22:36,New Chennai Durbar,Chilli Mushroom,1.0,350.0
+10774,2025-01-13,19:59,Zaitoon,Mutton Nalli Soup,3.0,1500.0
+10775,2025-01-13,23:13,New Chennai Durbar,Fish Noodles,2.0,700.0
+10776,2025-01-13,22:49,Zaitoon,Mutton Rara,2.0,1000.0
+10777,2025-01-13,19:46,Zaitoon,Veg Cream Of Spinach Soup,2.0,1000.0
+10778,2025-01-13,23:08,Zaitoon,Veg Tomato Ginger Souy,3.0,1500.0
+10779,2025-01-13,14:48,New Chennai Durbar,Kashmiri Dum Aloo,,700.0
+10780,2025-01-13,11:11,New Chennai Durbar,Chicken Hakka Noodles,1.0,350.0
+10781,INVALID_DATE,19:20,Zaitoon,Paneer Tikka (8pcs),1.0,
+10782,2025-01-13,22:39,New Chennai Durbar,Chicken 65 Bone (8 Pcs),2.0,
+10783,2025-01-13,23:57,Zaitoon,Chicken BBQ Biryani (Full),3.0,1500.0
+10784,2025-01-13,13:43,New Chennai Durbar,Gobi 65,1.0,350.0
+10785,2025-01-13,23:19,Zaitoon,Sweet Lime Soda,2.0,1000.0
+10786,2025-01-13,19:09,Zaitoon,Prawns Chilli (Gravy),2.0,
+10787,2025-01-13,15:26,New Chennai Durbar,Veg Maharaja,,700.0
+10788,2025-01-13,19:48,New Chennai Durbar,Fulka,7.0,
+10789,2025-01-13,20:39,New Chennai Durbar,Achari Chicken Tikka,2.0,700.0
+10790,2025-01-13,13:27,New Chennai Durbar,Chicken Winglets Sauce,1.0,350.0
+10791,2025-01-13,13:57,New Chennai Durbar,Chicken Pepper Frz,1.0,350.0
+10792,2025-01-13,20:21,Zaitoon,Blackcurrant Ice cream Milkshakz,1.0,
+10793,2025-01-13,15:23,New Chennai Durbar,Kadai Mutton,3.0,1050.0
+10794,2025-01-13,21:05,New Chennai Durbar,Garlic Naax,2.0,700.0
+10795,2025-01-13,22:27,Zaitoon,Butter Garlic Prawns (Dry),2.0,1000.0
+10796,2025-01-13,19:30,Zaitoon,Butter Chicken Masala,1.0,500.0
+10797,2025-01-13,23:37,New Chennai Durbar,Paneer Noodlez,2.0,700.0
+10798,2025-01-13,19:09,Zaitoon,Russian Salad,3.0,1500.0
+10799,2025-01-13,13:19,Zaitoon,Butter Naan,2.0,
+10800,2025-01-13,16:52,Zaitoon,Squid Roast,1.0,500.0
+10801,2025-01-13,21:33,New Chennai Durbar,Masala Omelette,2.0,700.0
+10802,2025-01-13,14:08,Zaitoon,Curd Ricz,1.0,500.0
+10803,2025-01-13,12:34,New Chennai Durbar,Egg Masala,2.0,700.0
+10804,2025-01-13,22:17,New Chennai Durbar,Gobi Noodles,1.0,350.0
+10805,2025-01-13,16:01,New Chennai Durbar,Paneer Baby Corn Masala,,350.0
+10806,2025-01-13,23:03,New Chennai Durbar,Mutton Masala,16.0,700.0
+10807,2025-01-13,12:59,New Chennai Durbar,Shanghai Veg Rice,2.0,700.0
+10808,2025-01-14,11:42,Zaitoon,Chicken 65 (Boneless) (8 pcs),1.0,500.0
+10809,INVALID_DATE,19:31,Zaitoon,Mutton Schezwan Fried Rice,,500.0
+10810,2025-01-14,15:09,Zaitoon,Chilli Chicken (Gravy),1.0,500.0
+10811,2025-01-14,23:19,New Chennai Durbar,Egg Noodles,1.0,350.0
+10812,2025-01-14,11:58,New Chennai Durbar,Coriander Spicy Gobz,1.0,350.0
+10813,2025-01-14,14:04,New Chennai Durbar,Fish 65,1.0,350.0
+10814,2025-01-14,14:06,New Chennai Durbar,Tandoori Chicken Quarter,1.0,350.0
+10815,2025-01-14,11:26,Zaitoon,Tomato Green Peas Masala,2.0,1000.0
+10816,2025-01-14,21:51,Zaitoon,Prawns Schezwan Noodle,2.0,1000.0
+10817,2025-01-14,16:48,New Chennai Durbar,Egg Noodles,,700.0
+10818,2025-01-14,13:02,Zaitoon,Paneer Tikka (8pcs),3.0,1500.0
+10819,2025-01-14,19:14,Zaitoon,Green Salad (Full),,1500.0
+10820,2025-01-14,14:03,New Chennai Durbar,Kadai Mushroom,1.0,350.0
+10821,2025-01-14,12:28,Zaitoon,Paneer Paratha Roll,1.0,500.0
+10822,2025-01-14,23:33,New Chennai Durbar,Paneer Babycorn Chilli Gravy,1.0,350.0
+10823,2025-01-14,19:27,Zaitoon,Kozi Rice,1.0,500.0
+10824,2025-01-14,14:12,Zaitoon,Chicken Kalimirchi Kebab,1.0,500.0
+10825,2025-01-14,14:28,Zaitoon,Queso Dejaj Makli Chicken,1.0,
+10826,2025-01-14,13:15,New Chennai Durbar,Kadai Paneer,1.0,350.0
+10827,2025-01-14,23:57,Zaitoon,Mutton Keema Parathz,1.0,500.0
+10828,2025-01-14,20:23,New Chennai Durbar,Mutton Do Pyaza,1.0,350.0
+10829,2025-01-14,12:06,Zaitoon,Chicken Rogan Josh,2.0,1000.0
+10830,2025-01-14,14:22,Zaitoon,Mutton Nalli Soux,2.0,1000.0
+10831,2025-01-14,13:32,New Chennai Durbar,Mushroom Manchurian,3.0,1050.0
+10832,2025-01-14,12:07,Zaitoon,Moroccan Chicken Bbq (Quarter Piece),1.0,500.0
+10833,INVALID_DATE,16:56,Zaitoon,Chicken Tikka (8pcs),,
+10834,2025-01-14,13:23,New Chennai Durbar,Veg Noodlex,1.0,350.0
+10835,2025-01-14,21:58,New Chennai Durbar,Paneer Masala,,700.0
+10836,2025-01-14,21:15,New Chennai Durbar,Masala Kulcha,,
+10837,INVALID_DATE,23:24,Zaitoon,Chicken Fried Rice,1.0,500.0
+10838,2025-01-14,21:00,New Chennai Durbar,Dharbar Spl Mutton Masalz,3.0,1050.0
+10839,2025-01-14,15:06,New Chennai Durbar,Boiled Egg (2 Pcs),2.0,700.0
+10840,2025-01-14,22:56,Zaitoon,Veg Kadai,24.0,1500.0
+10841,2025-01-14,22:20,New Chennai Durbar,Schezwan Veg Mix Fried Rice,2.0,700.0
+10842,2025-01-14,22:55,Zaitoon,Falafel Roll,1.0,
+10843,2025-01-14,12:24,Zaitoon,Steamed Rice (Basmatiz,,1500.0
+10844,2025-01-14,12:59,New Chennai Durbar,Chicken Winglets Sauce,1.0,350.0
+10845,2025-01-14,22:30,Zaitoon,Moroccan Chicken Bbq (Full)(8 Pcsx,1.0,500.0
+10846,2025-01-14,15:52,Zaitoon,Black currant Ice cream,2.0,1000.0
+10847,2025-01-14,21:17,Zaitoon,Chicken BBQ Biryani (Full),1.0,500.0
+10848,2025-01-14,11:13,Zaitoon,Tawa Mushakkaz,1.0,
+10849,2025-01-14,16:08,New Chennai Durbar,Egg Kothu Porotta,1.0,350.0
+10850,2025-01-14,13:44,Zaitoon,Fish Samak Meshwi,3.0,1500.0
+10851,INVALID_DATE,22:35,New Chennai Durbar,Prawn Biriyani,2.0,700.0
+10852,2025-01-15,19:00,Zaitoon,Cauliflower Chilli (Gravyx,1.0,500.0
+10853,2025-01-15,11:23,Zaitoon,Tandoori Chicken (Half)-4 pcs,1.0,500.0
+10854,2025-01-15,20:37,Zaitoon,Kozi Rice,2.0,1000.0
+10855,2025-01-15,12:15,New Chennai Durbar,Salt & Pepper Chicken,1.0,350.0
+10856,2025-01-15,14:23,Zaitoon,Salted Lime Soda,1.0,500.0
+10857,2025-01-15,23:48,Zaitoon,Chicken Kizhi Paratha,1.0,500.0
+10858,2025-01-15,22:17,Zaitoon,Zaitoon Chicken Dry fry,3.0,1500.0
+10859,2025-01-15,12:54,New Chennai Durbar,Prawnpepper Fry,2.0,700.0
+10860,2025-01-15,23:35,Zaitoon,Chicken Mexican Dejaj Makli,,500.0
+10861,2025-01-15,19:13,Zaitoon,Veg Kadai,3.0,1500.0
+10862,2025-01-15,14:06,New Chennai Durbar,Fish Pepper Masala,1.0,350.0
+10863,INVALID_DATE,23:42,New Chennai Durbar,Dal Frz,2.0,700.0
+10864,2025-01-15,20:01,Zaitoon,Butterscotch Ice cream,3.0,1500.0
+10865,2025-01-15,21:41,Zaitoon,Bucket Biryani-Chicken (Large),1.0,
+10866,2025-01-15,21:46,Zaitoon,Mango Cream,2.0,1000.0
+10867,2025-01-15,19:37,New Chennai Durbar,Schezwan Chicken,1.0,350.0
+10868,2025-01-15,11:20,Zaitoon,Aloo Jeerx,2.0,1000.0
+10869,2025-01-15,14:38,Zaitoon,Carrot Juice,14.0,1000.0
+10870,2025-01-15,19:00,Zaitoon,Boiled Egg (2pcsz,1.0,500.0
+10871,2025-01-15,23:00,Zaitoon,Chicken Kadai,1.0,500.0
+10872,2025-01-15,21:37,Zaitoon,Moroccan Chicken Bbq (Half)(4 Pcs),2.0,
+10873,2025-01-15,14:46,New Chennai Durbar,Chilli Mushroom Gravy,1.0,350.0
+10874,2025-01-15,21:56,Zaitoon,Palak Paneer,3.0,1500.0
+10875,2025-01-15,20:57,New Chennai Durbar,Crispy Veg,2.0,700.0
+10876,2025-01-15,19:01,Zaitoon,Thoum Garlic Paste (Small),1.0,500.0
+10877,2025-01-15,20:10,Zaitoon,Black Pepper Chicken (Gravy),1.0,500.0
+10878,2025-01-15,12:24,Zaitoon,Chicken Green Pepper Barbeque(Full)(8 Pcs),2.0,1000.0
+10879,2025-01-15,16:48,New Chennai Durbar,Aloo Poratta,1.0,350.0
+10880,2025-01-15,20:24,New Chennai Durbar,Green Peas Masala,2.0,
+10881,2025-01-15,15:31,New Chennai Durbar,Shani Paneer,1.0,350.0
+10882,2025-01-15,13:09,New Chennai Durbar,Shawarma Plate,1.0,350.0
+10883,2025-01-15,11:10,Zaitoon,Pepper Chicken Barbeque (Quarter Piece),1.0,500.0
+10884,2025-01-15,11:39,Zaitoon,Bucket Biryani-Chicken (Large),1.0,500.0
+10885,2025-01-15,21:45,Zaitoon,Coleslaw Salad,3.0,
+10886,INVALID_DATE,16:53,New Chennai Durbar,Chicken Noodles,1.0,350.0
+10887,INVALID_DATE,22:36,Zaitoon,Mushroom Tikka,3.0,1500.0
+10888,INVALID_DATE,11:37,New Chennai Durbar,Chilli Fish Gravy,1.0,350.0
+10889,2025-01-15,22:20,Zaitoon,Tandoori Chicken (Half)-4 pcs,1.0,500.0
+10890,2025-01-15,19:22,Zaitoon,Gudbud Ice cream,1.0,500.0
+10891,2025-01-15,19:31,New Chennai Durbar,Kadai Paneer,,700.0
+10892,2025-01-15,22:17,New Chennai Durbar,Garlic Naan,3.0,1050.0
+10893,2025-01-15,13:34,New Chennai Durbar,Chettinad Chicken,2.0,700.0
+10894,2025-01-15,21:52,New Chennai Durbar,Schezwan Egg Fried Ricz,2.0,700.0
+10895,2025-01-15,23:12,Zaitoon,Chicken Aftabi,2.0,1000.0
+10896,2025-01-15,11:55,New Chennai Durbar,Butter Chickex,1.0,350.0
+10897,2025-01-15,13:24,Zaitoon,Cream of Chicken Soup,2.0,1000.0
+10898,2025-01-15,19:10,New Chennai Durbar,Butter Gobi,1.0,
+10899,2025-01-15,23:05,Zaitoon,Paneer Hariyali Tikka (8pcs),1.0,500.0
+10900,2025-01-15,21:39,New Chennai Durbar,Schezwan Mushroom Fried Rice,,350.0
+10901,2025-01-15,21:51,New Chennai Durbar,Mutton Biriyani,3.0,1050.0
+10902,2025-01-15,12:46,Zaitoon,Paneer Paratha Roll,,500.0
+10903,2025-01-15,23:18,Zaitoon,Hummus Falafel,3.0,1500.0
+10904,2025-01-16,23:52,New Chennai Durbar,Butter Kulcha,1.0,
+10905,2025-01-16,15:01,Zaitoon,Chicken Dejaj Kebab Roll,1.0,500.0
+10906,2025-01-16,23:56,Zaitoon,Prawns 65,1.0,500.0
+10907,2025-01-16,20:15,Zaitoon,Chicken Kadai,1.0,
+10908,2025-01-16,22:28,Zaitoon,Cauliflower Chilli Gravy,2.0,1000.0
+10909,2025-01-16,23:11,New Chennai Durbar,Garlic Prawn,3.0,1050.0
+10910,2025-01-16,19:17,Zaitoon,Squid Pepper Frx,1.0,500.0
+10911,2025-01-16,22:54,Zaitoon,Baby corn Manchurian (Dry),3.0,1500.0
+10912,2025-01-16,23:30,New Chennai Durbar,Mutton Masala,,700.0
+10913,2025-01-16,15:40,Zaitoon,Veg Noodles,1.0,500.0
+10914,2025-01-16,22:41,New Chennai Durbar,Kadai Chicken,1.0,350.0
+10915,2025-01-16,15:35,Zaitoon,Chicken BBQ Biryani (Half),2.0,1000.0
+10916,2025-01-16,12:04,New Chennai Durbar,Schezwan Prawn Noodles,3.0,1050.0
+10917,2025-01-16,22:06,New Chennai Durbar,Malabar Fish Currx,2.0,700.0
+10918,2025-01-16,20:46,Zaitoon,Chicken Mexican Dejaj Makli,2.0,1000.0
+10919,2025-01-16,11:05,Zaitoon,Kesar Falooda,3.0,1500.0
+10920,2025-01-16,21:13,New Chennai Durbar,Chicken Hakka Noodles,2.0,700.0
+10921,2025-01-16,14:45,New Chennai Durbar,Mushroom Chettinadu,3.0,1050.0
+10922,2025-01-16,23:15,New Chennai Durbar,Veg.Pepper Soup,1.0,350.0
+10923,2025-01-16,12:55,Zaitoon,Special Tawa Platter (Full),3.0,1500.0
+10924,2025-01-16,19:10,Zaitoon,Orange Juice,1.0,500.0
+10925,2025-01-16,23:51,Zaitoon,Mango Milkshake,1.0,500.0
+10926,2025-01-16,21:20,New Chennai Durbar,Babycorn Fry,3.0,1050.0
+10927,INVALID_DATE,22:15,Zaitoon,Honey Chilli Potato,1.0,500.0
+10928,2025-01-16,16:02,New Chennai Durbar,Crispy Fried Winglest,,350.0
+10929,2025-01-16,19:35,Zaitoon,Mixed Fried Rice,2.0,1000.0
+10930,2025-01-16,22:39,New Chennai Durbar,Chicken Manchurian,,700.0
+10931,INVALID_DATE,22:58,New Chennai Durbar,Fish 6y,3.0,
+10932,2025-01-16,23:10,New Chennai Durbar,Garlic Fish Gravz,1.0,350.0
+10933,2025-01-16,15:59,New Chennai Durbar,Garlic Prawn Gravy,3.0,1050.0
+10934,2025-01-16,15:00,New Chennai Durbar,Fish Chettinadz,,700.0
+10935,2025-01-16,15:01,New Chennai Durbar,Paneer Noodles,2.0,700.0
+10936,2025-01-16,14:26,New Chennai Durbar,Paneer Masala,1.0,350.0
+10937,2025-01-16,16:16,New Chennai Durbar,Schezwan Chicken Gravy,2.0,700.0
+10938,2025-01-16,19:30,Zaitoon,Chicken Hawaiian Salad,1.0,500.0
+10939,2025-01-16,13:19,New Chennai Durbar,Babycorn Chilli Gravx,2.0,700.0
+10940,2025-01-16,21:01,New Chennai Durbar,Fish Pepper Masala,1.0,350.0
+10941,2025-01-16,12:33,New Chennai Durbar,Egg Chilli Gravy,1.0,
+10942,2025-01-16,15:52,Zaitoon,Caltex Special,4.0,500.0
+10943,2025-01-16,11:41,Zaitoon,Mutton Dum Biryanx,1.0,500.0
+10944,2025-01-16,23:48,New Chennai Durbar,Veg Pulao,1.0,350.0
+10945,2025-01-16,12:10,New Chennai Durbar,Chicken Curry,2.0,700.0
+10946,2025-01-16,20:50,New Chennai Durbar,Kuboos,1.0,350.0
+10947,2025-01-16,20:27,New Chennai Durbar,Mutton Biriyani,1.0,350.0
+10948,2025-01-16,12:33,New Chennai Durbar,Chilli Paneer,1.0,350.0
+10949,2025-01-16,16:30,Zaitoon,Prawns Schezwan Noodle,1.0,
+10950,INVALID_DATE,16:06,Zaitoon,Veg Cream of Tomato Soup,1.0,500.0
+10951,2025-01-16,13:15,Zaitoon,Papaya Milkshake,2.0,1000.0
+10952,INVALID_DATE,12:48,Zaitoon,Chilli Potato (Dry),3.0,1500.0
+10953,2025-01-16,12:03,Zaitoon,Rose Faloodz,,500.0
+10954,2025-01-16,22:49,New Chennai Durbar,Babycorn Mushroom Masalx,1.0,350.0
+10955,2025-01-16,13:43,New Chennai Durbar,Dragon Veg,8.0,
+10956,INVALID_DATE,13:43,New Chennai Durbar,Afghani Paneer Tikka,2.0,700.0
+10957,2025-01-16,21:03,New Chennai Durbar,Chicken 65 Bone (8 Pcsz,2.0,700.0
+10958,2025-01-16,23:30,Zaitoon,Zaitoon Special Non Veg Soup,3.0,1500.0
+10959,2025-01-16,21:22,Zaitoon,Butter Garlic Prawns (Dry),2.0,
+10960,2025-01-16,14:51,Zaitoon,Paneer Tikka (8pcs),4.0,500.0
+10961,INVALID_DATE,13:42,Zaitoon,Chilli Chicken (Gravy),2.0,1000.0
+10962,2025-01-16,15:34,Zaitoon,Dragon Prawns (Dry),1.0,500.0
+10963,2025-01-16,11:44,Zaitoon,Tandoori Veg Platter (Half),1.0,500.0
+10964,INVALID_DATE,22:33,Zaitoon,Vanilla Ice cream,1.0,
+10965,INVALID_DATE,11:19,Zaitoon,Butter Roti,1.0,
+10966,INVALID_DATE,21:01,Zaitoon,Chicken Pudina Tikka (8pcs),1.0,500.0
+10967,2025-01-17,22:48,Zaitoon,Tawa Prawns,1.0,500.0
+10968,2025-01-17,23:21,Zaitoon,Chicken Triple Schezwan Fried Rice,2.0,
+10969,2025-01-17,19:36,New Chennai Durbar,Aloo Methi,1.0,350.0
+10970,2025-01-17,22:52,New Chennai Durbar,Veg Kadai,1.0,
+10971,2025-01-17,23:22,Zaitoon,Cheese Naax,1.0,500.0
+10972,2025-01-17,21:56,New Chennai Durbar,Mutton Pepper Soup,,
+10973,2025-01-17,22:29,New Chennai Durbar,Tandoori Poratta,3.0,1050.0
+10974,2025-01-17,21:59,New Chennai Durbar,Aloo Capsicux,1.0,
+10975,2025-01-17,21:51,Zaitoon,Chicken Xacuti,2.0,1000.0
+10976,2025-01-17,11:58,New Chennai Durbar,Pudhin Paneer Tikka,,700.0
+10977,2025-01-17,21:47,New Chennai Durbar,Mutton Pepper Fry,1.0,350.0
+10978,2025-01-17,15:50,Zaitoon,Tawa Prawns,,500.0
+10979,2025-01-17,16:45,New Chennai Durbar,Kadai Paneer,2.0,700.0
+10980,2025-01-17,14:02,Zaitoon,Mini Faloody,,500.0
+10981,2025-01-17,20:28,New Chennai Durbar,Roti,3.0,1050.0
+10982,2025-01-17,14:16,Zaitoon,Mutton Kozi Laham,2.0,1000.0
+10983,2025-01-17,19:35,New Chennai Durbar,Paneer Noodles,1.0,350.0
+10984,2025-01-17,22:02,Zaitoon,Steamed Rice (Basmati),7.0,500.0
+10985,2025-01-17,20:20,New Chennai Durbar,Schezwan Mutton Fried Ricz,3.0,1050.0
+10986,2025-01-17,23:20,New Chennai Durbar,Mutton Biriyani Spz,2.0,700.0
+10987,2025-01-17,19:56,New Chennai Durbar,Kubooz,3.0,1050.0
+10988,2025-01-17,22:42,Zaitoon,Paneer Schezwan Fried Rice,1.0,500.0
+10989,2025-01-17,23:01,New Chennai Durbar,Roti,3.0,1050.0
+10990,2025-01-17,12:16,Zaitoon,Hummus (Large),2.0,1000.0
+10991,INVALID_DATE,16:41,New Chennai Durbar,Chicken Winglets Dry (8 Pcs),2.0,700.0
+10992,2025-01-17,20:20,Zaitoon,Kozi Rice,1.0,500.0
+10993,2025-01-17,12:25,New Chennai Durbar,Veg Noodles,15.0,1050.0
+10994,2025-01-17,23:37,Zaitoon,Chicken Mughlai,3.0,1500.0
+10995,INVALID_DATE,13:17,New Chennai Durbar,Schezwan Fish Noodles,2.0,700.0
+10996,2025-01-17,23:19,Zaitoon,Veg Manchow Soup,2.0,1000.0
+10997,2025-01-17,22:54,Zaitoon,Fish Tawa Masala,3.0,1500.0
+10998,2025-01-17,19:05,Zaitoon,Crab Soup,1.0,
+10999,INVALID_DATE,21:39,Zaitoon,Chicken BBQ Biryani (Full),,1500.0
+11000,2025-01-17,20:09,Zaitoon,Mutton Kozi Laham,2.0,1000.0
+11001,2025-01-17,14:49,New Chennai Durbar,Lacha Poratta,1.0,350.0
+11002,2025-01-17,23:14,Zaitoon,Mutton Kadai,1.0,500.0
+11003,2025-01-17,12:01,New Chennai Durbar,Prawn Do Pyazx,,700.0
+11004,2025-01-17,23:00,Zaitoon,Mixed Schezwan Fried Rice,1.0,500.0
+11005,2025-01-17,21:47,Zaitoon,Carrot Juice,1.0,500.0
+11006,2025-01-17,22:47,Zaitoon,Chicken BBQ Biryani (Fully,2.0,1000.0
+11007,2025-01-17,19:54,Zaitoon,Crab Soup,1.0,500.0
+11008,INVALID_DATE,23:13,Zaitoon,Chicken Pudina Tikka (8pcs),15.0,1500.0
+11009,2025-01-17,20:26,Zaitoon,Jeera Rice,,1000.0
+11010,2025-01-17,14:36,New Chennai Durbar,Singapuri Chicken Gravy,1.0,350.0
+11011,INVALID_DATE,23:47,New Chennai Durbar,Butter Chicken,,
+11012,2025-01-17,16:16,Zaitoon,Chocolate Ice cream Milkshake,1.0,500.0
+11013,2025-01-17,19:17,Zaitoon,Bucket Biryani-Mutton (Mediumy,2.0,1000.0
+11014,2025-01-17,20:49,New Chennai Durbar,Dragon Prawn,2.0,700.0
+11015,2025-01-17,21:46,New Chennai Durbar,Mix Veg Masala,1.0,350.0
+11016,2025-01-17,11:20,New Chennai Durbar,Butter Chicken,1.0,350.0
+11017,2025-01-17,14:11,Zaitoon,Mutton Rogan Josh,,1000.0
+11018,2025-01-17,13:38,Zaitoon,Chicken Kizhi Paratha,,1000.0
+11019,2025-01-17,11:31,Zaitoon,Dal Fry,2.0,1000.0
+11020,2025-01-17,13:43,Zaitoon,Watermelon Juice,1.0,500.0
+11021,2025-01-17,22:10,New Chennai Durbar,Kashmiri Naan,1.0,350.0
+11022,2025-01-17,16:02,Zaitoon,Pista Ice cream Milkshake,1.0,500.0
+11023,2025-01-17,15:07,Zaitoon,Chicken Clope Meshwi,1.0,500.0
+11024,2025-01-17,22:21,Zaitoon,Fish Curry,,1000.0
+11025,2025-01-17,21:55,Zaitoon,Chicken Lollipop (8 Pcs),,1000.0
+11026,2025-01-17,23:33,Zaitoon,Fish Fingers (6 Pcsy,3.0,1500.0
+11027,2025-01-17,11:59,New Chennai Durbar,Punjab Dum Aloo,2.0,700.0
+11028,INVALID_DATE,19:21,Zaitoon,Fattoush Salad,1.0,500.0
+11029,2025-01-17,21:22,Zaitoon,Mango Creaz,1.0,500.0
+11030,2025-01-17,14:12,New Chennai Durbar,Masala Kulcha,3.0,1050.0
+11031,2025-01-17,23:43,Zaitoon,Cauliflower Manchurian (Gravy),,1500.0
+11032,2025-01-17,16:16,New Chennai Durbar,Dragon Prawy,2.0,700.0
+11033,2025-01-17,20:24,Zaitoon,Eastern Olive Salad,1.0,
+11034,2025-01-17,19:27,Zaitoon,Seafood Seekh Kebab,3.0,1500.0
+11035,2025-01-17,19:18,New Chennai Durbar,Egg Biriyanz,2.0,700.0
+11036,2025-01-17,20:06,New Chennai Durbar,Chilli Mushroom Gravy,1.0,350.0
+11037,2025-01-17,12:01,Zaitoon,Aloo Muttez,2.0,1000.0
+11038,2025-01-17,23:39,New Chennai Durbar,Schezwan Egg Fried Rice,2.0,700.0
+11039,2025-01-17,13:37,New Chennai Durbar,Paneer Noodles,6.0,
+11040,2025-01-17,14:59,Zaitoon,Mutton Kizhi Parathz,2.0,1000.0
+11041,2025-01-17,23:39,Zaitoon,Squid Pepper Fry,3.0,1500.0
+11042,INVALID_DATE,21:43,New Chennai Durbar,Paneer Labadar,1.0,350.0
+11043,2025-01-17,19:25,New Chennai Durbar,Schezwan Mutton Fried Ricz,2.0,700.0
+11044,2025-01-17,16:03,Zaitoon,Chicken Egyptian Barbeque (Half)(4 Pcsz,,
+11045,2025-01-17,23:51,New Chennai Durbar,Garlic Chicken,,350.0
+11046,2025-01-17,19:19,Zaitoon,Veg Fried Rice,2.0,1000.0
+11047,2025-01-18,16:12,Zaitoon,Special Tawa Platter (Full),2.0,1000.0
+11048,2025-01-18,12:07,New Chennai Durbar,Chicken Manchurian Gravz,3.0,1050.0
+11049,2025-01-18,23:48,New Chennai Durbar,Bbq Chicken (Halfz,2.0,700.0
+11050,2025-01-18,11:45,Zaitoon,Dragon Prawns (Dry),2.0,
+11051,2025-01-18,23:56,Zaitoon,Papaya Juice,,1000.0
+11052,2025-01-18,16:23,Zaitoon,Pomegranate Juice,3.0,1500.0
+11053,INVALID_DATE,22:43,Zaitoon,Chocolate Ice cream,1.0,500.0
+11054,2025-01-18,21:11,New Chennai Durbar,Fish Masala,1.0,350.0
+11055,INVALID_DATE,16:45,New Chennai Durbar,Mushroom Fry,2.0,
+11056,2025-01-18,12:00,New Chennai Durbar,Veg Kadai,2.0,
+11057,2025-01-18,16:44,Zaitoon,Veg Cheese Ball (8 Pcs),2.0,1000.0
+11058,2025-01-18,21:05,New Chennai Durbar,Garlic Fish Gravy,3.0,1050.0
+11059,2025-01-18,21:58,New Chennai Durbar,Mutton Pepper Masala,1.0,350.0
+11060,2025-01-18,23:23,New Chennai Durbar,Cream Of Veg Soup,3.0,1050.0
+11061,INVALID_DATE,11:55,New Chennai Durbar,Bengali Fish Masala,2.0,700.0
+11062,2025-01-18,21:58,Zaitoon,Chicken Pudina Tikka (8pcs),2.0,1000.0
+11063,2025-01-18,23:16,New Chennai Durbar,Steam Rice,1.0,350.0
+11064,2025-01-18,11:15,Zaitoon,Prawns Kozi Rubiyan,1.0,500.0
+11065,2025-01-18,14:26,Zaitoon,Cream of Chicken Soup,1.0,500.0
+11066,2025-01-18,19:18,Zaitoon,Prawns Salt & Pepper (Dry),1.0,500.0
+11067,2025-01-18,11:37,New Chennai Durbar,Chilli Potatz,2.0,700.0
+11068,2025-01-18,13:31,New Chennai Durbar,Gobi 65,2.0,700.0
+11069,2025-01-18,21:32,Zaitoon,Mutton Laham Tawas Roll,1.0,500.0
+11070,2025-01-18,15:35,Zaitoon,Crispy Baby corn,1.0,500.0
+11071,2025-01-18,20:10,Zaitoon,Mixed Schezwan Noodles,3.0,1500.0
+11072,INVALID_DATE,14:35,Zaitoon,Mushroom Lucknowi,2.0,1000.0
+11073,2025-01-18,11:15,New Chennai Durbar,Veg Chinese Chopesy,,
+11074,2025-01-18,13:15,Zaitoon,Green Salad (Halfx,1.0,500.0
+11075,2025-01-18,20:27,New Chennai Durbar,Mutton Mughalai,1.0,
+11076,INVALID_DATE,21:10,Zaitoon,Naan,2.0,1000.0
+11077,2025-01-18,15:19,Zaitoon,Bucket Biryani-Chicken (Medium),3.0,1500.0
+11078,2025-01-18,14:48,New Chennai Durbar,Pepper Lamp,1.0,350.0
+11079,2025-01-18,19:39,Zaitoon,Dal Frx,2.0,
+11080,2025-01-18,11:47,New Chennai Durbar,Chicken Mughal Biriyani,1.0,
+11081,2025-01-18,11:35,Zaitoon,Mutton Kadai,2.0,1000.0
+11082,2025-01-18,19:28,Zaitoon,Masala Kulcha,1.0,500.0
+11083,2025-01-18,21:01,New Chennai Durbar,Chicken Pepper Fry,1.0,350.0
+11084,2025-01-18,15:41,Zaitoon,Mutton Schezwan Noodle,,500.0
+11085,2025-01-18,23:22,Zaitoon,Chicken Masala,,500.0
+11086,2025-01-18,23:52,Zaitoon,Chicken Kadax,,1500.0
+11087,2025-01-18,23:07,Zaitoon,Mushroom Masala,3.0,1500.0
+11088,2025-01-18,11:04,New Chennai Durbar,Schezwan Fish Fried Rice,1.0,350.0
+11089,2025-01-18,13:31,Zaitoon,Prawns Manchurian (Gravy),1.0,500.0
+11090,2025-01-18,19:01,Zaitoon,Zaitoon Special Bbq Chicken (Full)(4 Leg Pcsy,2.0,1000.0
+11091,2025-01-18,15:16,New Chennai Durbar,Chicken Masala,2.0,700.0
+11092,2025-01-18,15:37,New Chennai Durbar,Hyderabadi Chicken,2.0,700.0
+11093,2025-01-18,21:51,Zaitoon,Egg Masala,1.0,500.0
+11094,2025-01-18,11:45,New Chennai Durbar,Veg Fried Rice,16.0,700.0
+11095,2025-01-18,14:24,Zaitoon,Chicken Kozi Dajaj,,1500.0
+11096,2025-01-18,19:38,Zaitoon,Olive Chicken Fried Rice,1.0,500.0
+11097,2025-01-18,23:46,Zaitoon,Tandoori Roti,3.0,
+11098,2025-01-18,14:56,New Chennai Durbar,Paneer Fried Rice,3.0,1050.0
+11099,INVALID_DATE,23:52,Zaitoon,Crab Soup,1.0,
+11100,2025-01-18,21:07,Zaitoon,Chicken 65 (With Bone) (8 pcs),3.0,1500.0
+11101,2025-01-18,20:44,New Chennai Durbar,Punjabi Chicken Masala,,350.0
+11102,2025-01-18,19:30,Zaitoon,Hummus (Large),1.0,500.0
+11103,2025-01-18,21:52,Zaitoon,Chicken Kozi Dajaj,1.0,500.0
+11104,2025-01-18,12:10,Zaitoon,Hummus Falafel,1.0,500.0
+11105,2025-01-19,23:40,Zaitoon,Baby corn Chilli (Gravy),8.0,1000.0
+11106,2025-01-19,22:35,New Chennai Durbar,Schezwan Chicken Gravz,3.0,1050.0
+11107,2025-01-19,11:11,New Chennai Durbar,Prawn Chettinadu,,
+11108,2025-01-19,12:51,Zaitoon,Peach Mojito,1.0,
+11109,INVALID_DATE,22:19,New Chennai Durbar,Afghani Paneer Tikka,2.0,700.0
+11110,2025-01-19,12:53,New Chennai Durbar,Fish Biriyani,1.0,350.0
+11111,2025-01-19,12:55,New Chennai Durbar,Steam Rice,1.0,350.0
+11112,2025-01-19,22:29,New Chennai Durbar,Schezwan Chicken,1.0,350.0
+11113,2025-01-19,20:50,Zaitoon,Omelette,2.0,
+11114,2025-01-19,15:28,Zaitoon,Veg Biryanz,1.0,500.0
+11115,2025-01-19,19:25,Zaitoon,Aloo Jeerx,2.0,1000.0
+11116,2025-01-19,23:49,Zaitoon,Spanish Delight Ice creax,,1000.0
+11117,2025-01-19,19:23,Zaitoon,Butter Chicken Masala,2.0,1000.0
+11118,INVALID_DATE,19:11,New Chennai Durbar,Tandoori Poratta,2.0,700.0
+11119,2025-01-19,21:18,Zaitoon,Zaitoon Special Milkshake,2.0,
+11120,2025-01-19,21:10,Zaitoon,Egg Schezwan Noodles,1.0,500.0
+11121,2025-01-19,11:14,New Chennai Durbar,Dharbar Spl Mutton Masala,2.0,700.0
+11122,2025-01-19,13:32,Zaitoon,Veg Fried Rice,2.0,1000.0
+11123,2025-01-19,19:35,Zaitoon,Strawberry Mango Smoothie,,1000.0
+11124,2025-01-19,20:04,Zaitoon,Chicken Mexican Dejaj meshwy (),4.0,500.0
+11125,2025-01-19,23:36,Zaitoon,Baby corn Chilli (Gravy),2.0,1000.0
+11126,2025-01-19,11:54,New Chennai Durbar,Shani Paneez,,350.0
+11127,2025-01-19,19:08,New Chennai Durbar,Prawn Manchurian Gravy,1.0,350.0
+11128,2025-01-19,22:26,New Chennai Durbar,Pepper Lamp,3.0,1050.0
+11129,2025-01-19,21:45,New Chennai Durbar,Egg Chilli Gravy,1.0,350.0
+11130,2025-01-19,19:59,New Chennai Durbar,Dal Tadka,1.0,350.0
+11131,2025-01-19,13:11,Zaitoon,Prawns Schezwan Noodle,3.0,
+11132,2025-01-19,19:59,New Chennai Durbar,Prawn Masala,1.0,
+11133,2025-01-19,19:27,Zaitoon,Falafel Roll,1.0,500.0
+11134,2025-01-19,16:12,Zaitoon,Chicken Green Pepper Kasab,10.0,1000.0
+11135,2025-01-19,16:32,New Chennai Durbar,Chicken Tikka Masaly,2.0,700.0
+11136,2025-01-19,20:28,New Chennai Durbar,Chilli Chicken,2.0,700.0
+11137,2025-01-19,14:34,New Chennai Durbar,Prawn Fried Rice,,350.0
+11138,2025-01-19,19:35,Zaitoon,Chicken Tikka Platter,1.0,
+11139,2025-01-19,23:39,Zaitoon,Prawns Chilli (Gravy),3.0,1500.0
+11140,2025-01-19,11:58,Zaitoon,Dragon Chicken (Dry),1.0,
+11141,2025-01-19,16:23,New Chennai Durbar,Spl Shar Plate,1.0,350.0
+11142,2025-01-19,16:16,New Chennai Durbar,Veg Kadai,2.0,700.0
+11143,2025-01-19,19:01,New Chennai Durbar,Mutton Keema Kulcha,,350.0
+11144,2025-01-19,19:02,Zaitoon,Chicken Tikka Platter,1.0,500.0
+11145,2025-01-19,15:28,New Chennai Durbar,Kerala Fish Masaly,3.0,
+11146,2025-01-19,21:04,New Chennai Durbar,Babycorn Chilli,1.0,350.0
+11147,2025-01-19,19:26,Zaitoon,Dry Fruit Cream,3.0,
+11148,2025-01-19,13:58,New Chennai Durbar,Kerala Coconut Chicken Masala,2.0,700.0
+11149,2025-01-19,12:29,New Chennai Durbar,Egg Manchurian Gravy,1.0,
+11150,INVALID_DATE,19:03,New Chennai Durbar,Chilli Mushroom,2.0,700.0
+11151,2025-01-19,14:48,New Chennai Durbar,Veg Masala,1.0,350.0
+11152,2025-01-19,19:54,Zaitoon,Fattoush Salad,2.0,1000.0
+11153,2025-01-19,21:56,Zaitoon,Mutton Kizhi Parathz,3.0,1500.0
+11154,2025-01-20,15:44,New Chennai Durbar,Schezwan Gobi Fried Rice,3.0,1050.0
+11155,2025-01-20,14:25,New Chennai Durbar,Naan,2.0,700.0
+11156,2025-01-20,12:29,Zaitoon,Fish Chilli (Dry),,500.0
+11157,2025-01-20,13:41,Zaitoon,Steamed Rice (Basmati),,1000.0
+11158,INVALID_DATE,14:05,New Chennai Durbar,Prawnpepper Fry,2.0,700.0
+11159,2025-01-20,19:13,Zaitoon,Aloo Paratha,1.0,
+11160,2025-01-20,22:28,New Chennai Durbar,Fish Manchurian Gravz,1.0,350.0
+11161,2025-01-20,22:08,Zaitoon,Dal Palak,1.0,500.0
+11162,2025-01-20,16:45,New Chennai Durbar,Fish Chettinadu,1.0,350.0
+11163,INVALID_DATE,22:10,Zaitoon,Veg Fried Rice,2.0,1000.0
+11164,2025-01-20,21:32,Zaitoon,Kerala Paratha,1.0,500.0
+11165,2025-01-20,21:42,Zaitoon,Salted Lime Soda,3.0,
+11166,2025-01-20,14:10,New Chennai Durbar,Babycorn Chilli Gravy,3.0,1050.0
+11167,2025-01-20,15:19,Zaitoon,Chicken Pepper Masala,3.0,1500.0
+11168,2025-01-20,20:48,New Chennai Durbar,Mushroom Chettinadu,1.0,350.0
+11169,2025-01-20,23:23,New Chennai Durbar,Sesame Chicken,2.0,700.0
+11170,2025-01-20,11:27,Zaitoon,Mushroom Lucknowi,2.0,1000.0
+11171,2025-01-20,20:45,New Chennai Durbar,Aloogobi Masala,1.0,350.0
+11172,2025-01-20,14:31,Zaitoon,Mushroom Manchurian (Gravyx,8.0,500.0
+11173,2025-01-20,19:27,Zaitoon,Veg Fried Rice,1.0,500.0
+11174,2025-01-20,23:15,New Chennai Durbar,Paneer Kulcha,8.0,700.0
+11175,2025-01-20,12:12,New Chennai Durbar,Fish Chettinadu,1.0,
+11176,INVALID_DATE,23:37,New Chennai Durbar,Aloo Jeerz,21.0,1050.0
+11177,2025-01-20,22:06,Zaitoon,Afghani Barbeque Chicken (Half)(4 Pcs),2.0,1000.0
+11178,INVALID_DATE,23:30,New Chennai Durbar,Prawnpepper Fry,1.0,350.0
+11179,2025-01-20,19:55,New Chennai Durbar,Cream Of Veg Soup,1.0,350.0
+11180,2025-01-20,20:31,Zaitoon,Chicken Manchurian (Gravy),,500.0
+11181,2025-01-20,23:32,Zaitoon,Fish Chilli (Gravy),2.0,1000.0
+11182,2025-01-20,11:15,Zaitoon,Mango Cream,2.0,1000.0
+11183,2025-01-20,23:37,New Chennai Durbar,Gobi 65,,
+11184,2025-01-20,23:27,Zaitoon,Chicken Tikka Platter,3.0,1500.0
+11185,2025-01-20,12:29,New Chennai Durbar,Schezwan Veg Mix Fried Ricy,2.0,700.0
+11186,2025-01-20,12:51,Zaitoon,Dry Fruit Cream,2.0,1000.0
+11187,2025-01-20,20:21,New Chennai Durbar,Butter Naax,,350.0
+11188,2025-01-20,21:48,Zaitoon,Chicken Dejaj Honey Kebab,16.0,1000.0
+11189,2025-01-20,20:50,New Chennai Durbar,Fish Biriyani,2.0,700.0
+11190,2025-01-20,11:01,Zaitoon,Tandoori Non Veg Platter (Fullx,1.0,500.0
+11191,2025-01-20,14:41,Zaitoon,Chicken Malai Kebab (8 pcsz,2.0,1000.0
+11192,2025-01-20,23:10,Zaitoon,Lime Mint Soda,1.0,500.0
+11193,2025-01-20,21:09,Zaitoon,Chilli Potato (Dry),1.0,500.0
+11194,2025-01-20,20:49,Zaitoon,Royal Falooda (350 ml),3.0,1500.0
+11195,2025-01-20,11:36,New Chennai Durbar,Paneer Chettinadx,2.0,700.0
+11196,2025-01-20,23:35,Zaitoon,Butter Roti,2.0,1000.0
+11197,2025-01-20,16:03,New Chennai Durbar,Egg Manchurian Gravz,2.0,700.0
+11198,2025-01-20,20:50,Zaitoon,Chicken Kozi Dajaj,1.0,
+11199,2025-01-20,22:43,New Chennai Durbar,Fulka,3.0,1050.0
+11200,2025-01-20,23:08,Zaitoon,Grilled Chicken (Full)(8 Pcs),1.0,500.0
+11201,2025-01-20,20:52,New Chennai Durbar,Schezwan Chicken,1.0,350.0
+11202,2025-01-20,21:32,New Chennai Durbar,Spl Shar Roll,1.0,350.0
+11203,2025-01-20,19:03,New Chennai Durbar,Chicken Pepper Masala,3.0,1050.0
+11204,2025-01-20,20:46,New Chennai Durbar,Shanghai Veg Rice,1.0,350.0
+11205,2025-01-20,19:54,Zaitoon,Mutton Raan,4.0,500.0
+11206,2025-01-20,15:27,Zaitoon,Seafood Platter (Halfz,1.0,500.0
+11207,2025-01-20,21:33,Zaitoon,Falafel Roll,1.0,500.0
+11208,2025-01-20,21:56,New Chennai Durbar,Schezwan Gobi Fried Rice,2.0,
+11209,2025-01-20,19:16,Zaitoon,Fish Biryanz,2.0,1000.0
+11210,2025-01-20,12:17,New Chennai Durbar,Mushroom Noodles,3.0,1050.0
+11211,2025-01-20,20:20,New Chennai Durbar,Chicken Winglets Dry (8 Pcs),1.0,350.0
+11212,2025-01-20,12:00,New Chennai Durbar,Schezwan Egg Noodles,,1050.0
+11213,2025-01-20,23:52,Zaitoon,Falafel Roll,3.0,1500.0
+11214,2025-01-20,16:03,Zaitoon,Mutton Laham Tawas Roll,1.0,
+11215,2025-01-20,12:23,Zaitoon,Fish Tikka (8pcs),,1000.0
+11216,2025-01-20,14:01,Zaitoon,Chicken Kadai,,500.0
+11217,2025-01-20,23:03,New Chennai Durbar,Spl Shar Plate,1.0,350.0
+11218,2025-01-20,20:34,Zaitoon,Zaitoon Special Falooda,2.0,1000.0
+11219,2025-01-20,12:11,Zaitoon,Veg Noodles,,500.0
+11220,2025-01-21,13:32,New Chennai Durbar,Ghee Rice,2.0,700.0
+11221,2025-01-21,23:00,New Chennai Durbar,Kadai Paneer,,
+11222,2025-01-21,14:54,New Chennai Durbar,Veg Kadai,2.0,700.0
+11223,2025-01-21,22:08,New Chennai Durbar,Chilli Porotta,1.0,350.0
+11224,2025-01-21,22:24,Zaitoon,Mutton Laham Tawas Rolx,3.0,1500.0
+11225,INVALID_DATE,21:53,New Chennai Durbar,Chicken Clear Soup,2.0,700.0
+11226,2025-01-21,21:44,New Chennai Durbar,Babycorn Chilli,1.0,350.0
+11227,2025-01-21,12:06,Zaitoon,Blackcurrant Ice cream Milkshakz,1.0,500.0
+11228,2025-01-21,15:48,New Chennai Durbar,Paneer Kulcha,,700.0
+11229,2025-01-21,21:03,Zaitoon,Chicken Moroccan Dejaj Meshwy,2.0,1000.0
+11230,INVALID_DATE,16:54,New Chennai Durbar,Kadai Paneer,,1050.0
+11231,2025-01-21,16:14,Zaitoon,Mutton Laham Tawas Roll,2.0,
+11232,2025-01-21,20:15,New Chennai Durbar,Chilli Paneer Gravy,,350.0
+11233,2025-01-21,16:18,New Chennai Durbar,Chicken Hakka Noodlex,1.0,350.0
+11234,2025-01-21,11:37,Zaitoon,Caltex Special,,500.0
+11235,2025-01-21,15:50,New Chennai Durbar,Babycorn Manchurian,1.0,
+11236,INVALID_DATE,21:25,New Chennai Durbar,Egg Kothu Porottz,,700.0
+11237,2025-01-21,23:29,Zaitoon,Baby corn Chilli (Dryx,,
+11238,2025-01-21,12:30,New Chennai Durbar,Manchow Veg Soup,3.0,
+11239,2025-01-21,16:28,New Chennai Durbar,Chicken Biriyani Spl,2.0,700.0
+11240,2025-01-21,19:21,New Chennai Durbar,Cream Of Mushroom Soup,2.0,700.0
+11241,2025-01-21,15:08,Zaitoon,Honey Chilli Potato,1.0,
+11242,2025-01-21,20:08,Zaitoon,Fish Chilli (Dry),3.0,
+11243,2025-01-21,20:10,New Chennai Durbar,Mutton Chukka,1.0,350.0
+11244,2025-01-21,23:36,Zaitoon,Arabian Falooda,2.0,1000.0
+11245,2025-01-21,11:20,New Chennai Durbar,Mushroom Fried Rice,2.0,700.0
+11246,2025-01-21,13:17,Zaitoon,Grill Chicken Mayonnaise Salad,2.0,1000.0
+11247,2025-01-21,12:51,New Chennai Durbar,Paneer Butter Masala,1.0,350.0
+11248,2025-01-21,22:46,Zaitoon,Veg Manchow Soup,,1000.0
+11249,2025-01-21,22:38,Zaitoon,Mutton Keema Paratha,1.0,500.0
+11250,2025-01-21,20:08,New Chennai Durbar,Prawn Chettinadu,3.0,1050.0
+11251,2025-01-21,22:43,Zaitoon,Chicken Lebanese Dajaj Meshwi,3.0,1500.0
+11252,2025-01-21,12:51,Zaitoon,Egg Schezwan Noodles,2.0,1000.0
+11253,2025-01-21,19:58,Zaitoon,Jeera Rice,,
+11254,2025-01-21,12:53,Zaitoon,Chicken Pepper Masala,1.0,500.0
+11255,2025-01-21,20:47,Zaitoon,Chicken Dejaj Faa (6 Pcs),1.0,500.0
+11256,2025-01-21,11:07,Zaitoon,Fish Tawa Masaly,1.0,
+11257,2025-01-21,21:11,New Chennai Durbar,Mix Veg Masala,2.0,700.0
+11258,2025-01-21,20:34,New Chennai Durbar,Chicken Sheekebab,1.0,350.0
+11259,2025-01-21,20:22,New Chennai Durbar,Masala Kulcha,,700.0
+11260,2025-01-21,13:47,New Chennai Durbar,Dal Tadky,1.0,350.0
+11261,INVALID_DATE,12:49,Zaitoon,Chilli Chicken (Dry),2.0,1000.0
+11262,2025-01-21,22:24,Zaitoon,Chicken Hot & Sour Soup,,1000.0
+11263,2025-01-21,23:24,Zaitoon,Veg Fried Rice,2.0,1000.0
+11264,2025-01-21,16:51,Zaitoon,Veg Schezwan Noodles,1.0,500.0
+11265,2025-01-21,21:48,Zaitoon,Veg Sweet corn Souy,1.0,500.0
+11266,2025-01-21,14:20,New Chennai Durbar,Egg Manchurian Gravy,1.0,350.0
+11267,2025-01-21,20:19,New Chennai Durbar,Mutton Rogan Josh,2.0,700.0
+11268,2025-01-21,16:53,New Chennai Durbar,Mushroom Do Pyaz,1.0,
+11269,2025-01-21,22:37,New Chennai Durbar,Paneer Tikka Masala,1.0,350.0
+11270,2025-01-21,23:32,New Chennai Durbar,Schezwan Prawn Noodles,2.0,700.0
+11271,2025-01-21,14:35,New Chennai Durbar,Veg.Pepper Souz,2.0,700.0
+11272,2025-01-21,19:24,New Chennai Durbar,Schezwan Veg Mix Noodles,2.0,700.0
+11273,2025-01-21,23:54,New Chennai Durbar,Bbq Chicken (Half),3.0,1050.0
+11274,2025-01-21,22:23,New Chennai Durbar,Mushroom Manchurian Gravy,1.0,350.0
+11275,2025-01-21,12:55,New Chennai Durbar,Chicken Mughalal,3.0,1050.0
+11276,2025-01-21,21:20,Zaitoon,Blue Curacao Mojito,3.0,1500.0
+11277,2025-01-21,15:08,Zaitoon,Veg Pulao,1.0,
+11278,2025-01-21,13:20,New Chennai Durbar,Gobi 6x,3.0,1050.0
+11279,2025-01-21,20:57,Zaitoon,Fish Biryani,2.0,1000.0
+11280,2025-01-21,11:45,Zaitoon,Squid Pepper Fry,1.0,500.0
+11281,2025-01-21,12:17,New Chennai Durbar,Prawn Manchurian,1.0,350.0
+11282,2025-01-21,13:13,New Chennai Durbar,Egg Fried Rice,2.0,700.0
+11283,2025-01-21,20:05,Zaitoon,Mutton Kozi Laham,,500.0
+11284,2025-01-21,20:40,New Chennai Durbar,Chilli Paneer,1.0,350.0
+11285,2025-01-21,15:40,New Chennai Durbar,Bengali Mutton Curry,,350.0
+11286,2025-01-21,14:36,Zaitoon,Crispy Baby corn,2.0,1000.0
+11287,INVALID_DATE,14:07,New Chennai Durbar,Paneer Pulao,2.0,700.0
+11288,2025-01-21,11:28,New Chennai Durbar,Hot&Sour Chicken Soup,1.0,350.0
+11289,2025-01-21,22:44,Zaitoon,Mixed Noodles,3.0,1500.0
+11290,INVALID_DATE,16:19,New Chennai Durbar,Salt & Pepper Chicken,1.0,350.0
+11291,2025-01-22,22:14,Zaitoon,Veg Tomato Ginger Soup,1.0,500.0
+11292,2025-01-22,11:15,New Chennai Durbar,Mushroom Noodles,1.0,350.0
+11293,2025-01-22,22:01,New Chennai Durbar,Aloomattar,1.0,350.0
+11294,2025-01-22,15:30,New Chennai Durbar,Paneer Baby Corn Chilli,2.0,700.0
+11295,2025-01-22,19:19,New Chennai Durbar,Chicken 65 Bone (8 Pcsz,2.0,700.0
+11296,2025-01-22,22:55,New Chennai Durbar,Masala Omelette,3.0,
+11297,2025-01-22,21:12,Zaitoon,Squid Pepper Fry,2.0,1000.0
+11298,INVALID_DATE,12:30,New Chennai Durbar,Paneer 65,1.0,350.0
+11299,2025-01-22,22:09,New Chennai Durbar,Schezwan Prawn Noodles,,700.0
+11300,2025-01-22,23:06,New Chennai Durbar,Gobi Noodles,2.0,700.0
+11301,INVALID_DATE,20:21,New Chennai Durbar,Dragon Prawn,,
+11302,2025-01-22,19:14,New Chennai Durbar,Paneer Masala,2.0,700.0
+11303,2025-01-22,13:00,Zaitoon,Gobi Paratha,1.0,
+11304,2025-01-22,14:48,Zaitoon,Chicken Moroccan Dejaj Meshwy,1.0,500.0
+11305,2025-01-22,22:15,Zaitoon,Kushkx,1.0,500.0
+11306,2025-01-22,21:08,New Chennai Durbar,Malabar Prawn Curry,2.0,700.0
+11307,2025-01-22,23:33,New Chennai Durbar,Bengali Mutton Curry,,350.0
+11308,2025-01-22,20:33,Zaitoon,Squid Roast,8.0,1000.0
+11309,2025-01-22,20:52,Zaitoon,Chicken Methi,1.0,500.0
+11310,2025-01-22,20:01,Zaitoon,Moroccan Chicken Bbq (Full)(8 Pcs),1.0,500.0
+11311,2025-01-22,19:20,Zaitoon,Thoum Garlic Paste (Largey,2.0,1000.0
+11312,2025-01-22,13:34,New Chennai Durbar,Manchow Chicken Soup,3.0,1050.0
+11313,2025-01-22,14:47,Zaitoon,Chicken Masala,2.0,1000.0
+11314,2025-01-22,23:11,New Chennai Durbar,Hot&Sour Veg. Soup,1.0,350.0
+11315,2025-01-22,20:44,New Chennai Durbar,Chicken Pepper Fry,1.0,350.0
+11316,2025-01-22,23:35,New Chennai Durbar,Aloomattar,2.0,700.0
+11317,2025-01-22,23:36,Zaitoon,Chicken Hot & Sour Soup,1.0,500.0
+11318,2025-01-22,23:40,Zaitoon,Cauliflower Chilli (Dry),1.0,500.0
+11319,2025-01-22,15:38,New Chennai Durbar,Paneer Baby Corn Masala,1.0,350.0
+11320,2025-01-22,13:30,Zaitoon,Lime Mint Soda,2.0,1000.0
+11321,2025-01-22,11:54,Zaitoon,Tandoori Non Veg Platter (Full),1.0,500.0
+11322,INVALID_DATE,15:38,Zaitoon,Watermelon Juice,,1000.0
+11323,2025-01-22,19:07,Zaitoon,Watermelon Juice,1.0,500.0
+11324,2025-01-22,15:06,Zaitoon,Chicken Hummus Bill Dejaj,1.0,500.0
+11325,2025-01-22,22:52,Zaitoon,Chicken Dejaj Irani Tikki (7 pcs),1.0,500.0
+11326,2025-01-22,13:33,New Chennai Durbar,Dharbar Spl Mutton Masala,1.0,
+11327,2025-01-22,16:27,New Chennai Durbar,Chicken Manchurian,1.0,350.0
+11328,2025-01-22,14:57,New Chennai Durbar,Chicken Kothu Porotta,1.0,350.0
+11329,2025-01-22,21:59,New Chennai Durbar,Tandoori Chicken Halx,3.0,1050.0
+11330,2025-01-22,15:51,Zaitoon,Chicken Egyptian Barbeque (Quarter Piecex,1.0,500.0
+11331,2025-01-22,22:21,New Chennai Durbar,Mutton Do Pyaza,3.0,1050.0
+11332,2025-01-22,21:39,New Chennai Durbar,Schezwan Prawn Noodles,3.0,1050.0
+11333,2025-01-22,14:18,New Chennai Durbar,Shani Paneer,,350.0
+11334,2025-01-22,19:05,New Chennai Durbar,Mushroom Fry,2.0,700.0
+11335,INVALID_DATE,20:16,New Chennai Durbar,Mutton Hyderbadi,3.0,1050.0
+11336,2025-01-22,22:48,New Chennai Durbar,Chicken 65 Boneless (8 Pcsy,2.0,700.0
+11337,2025-01-22,23:51,Zaitoon,Dry Fruit Creax,1.0,500.0
+11338,2025-01-22,13:04,Zaitoon,Dragon Fish (Dry),6.0,500.0
+11339,2025-01-22,23:23,Zaitoon,Prawns Noodles,1.0,500.0
+11340,2025-01-22,12:19,Zaitoon,Prawns Biryani,2.0,1000.0
+11341,2025-01-22,12:42,New Chennai Durbar,Fish Masaly,1.0,350.0
+11342,2025-01-22,13:46,Zaitoon,Chicken Mexican Dejaj Kebab,2.0,1000.0
+11343,2025-01-22,16:37,Zaitoon,Chicken Arabian Lollipop (8 PCS),2.0,1000.0
+11344,2025-01-22,22:50,Zaitoon,Mutton Laham Tawas Roll,,1000.0
+11345,2025-01-22,12:22,New Chennai Durbar,Paneer Baby Corn Masala,2.0,700.0
+11346,2025-01-22,20:40,New Chennai Durbar,Schezwan Paneer Noodles,2.0,700.0
+11347,2025-01-22,23:05,New Chennai Durbar,Aloo Poratta,,350.0
+11348,2025-01-22,23:13,New Chennai Durbar,Mutton Noodles,1.0,350.0
+11349,2025-01-22,23:24,Zaitoon,Kozi Rice,1.0,500.0
+11350,2025-01-23,12:28,New Chennai Durbar,Veg Kadai,1.0,350.0
+11351,2025-01-23,21:35,New Chennai Durbar,Egg Chilli Gravy,1.0,
+11352,2025-01-23,13:53,New Chennai Durbar,Shanghai Chicken Fried Rice,,350.0
+11353,2025-01-23,22:55,Zaitoon,Strawberry Ice cream,,500.0
+11354,2025-01-23,23:23,Zaitoon,Fattoush Salay,1.0,500.0
+11355,2025-01-23,21:08,New Chennai Durbar,Schezwan Egg Fried Rice,1.0,350.0
+11356,2025-01-23,14:45,Zaitoon,Mushroom Chilli (Gravy),,1000.0
+11357,2025-01-23,11:24,Zaitoon,Aloo Gobi Tandoori,,500.0
+11358,INVALID_DATE,14:35,Zaitoon,Chapati,1.0,500.0
+11359,2025-01-23,11:29,Zaitoon,Afghani Barbeque Chicken (Half)(4 Pcs),,1000.0
+11360,INVALID_DATE,12:32,New Chennai Durbar,Egg Omelettz,1.0,350.0
+11361,2025-01-23,19:54,New Chennai Durbar,Chicken Manchurian Gravx,2.0,
+11362,2025-01-23,22:28,Zaitoon,Veg Kadai,1.0,500.0
+11363,2025-01-23,13:53,Zaitoon,Bucket Biryani-Mutton (Mediumy,1.0,500.0
+11364,2025-01-23,21:58,Zaitoon,Jughead Special Milkshake,,1000.0
+11365,2025-01-23,16:09,Zaitoon,Mixed Veg Curry,3.0,1500.0
+11366,2025-01-23,22:15,Zaitoon,Prawns Rubiyan Faa,10.0,1000.0
+11367,2025-01-23,22:29,New Chennai Durbar,Veg Maharajx,,700.0
+11368,2025-01-23,16:50,Zaitoon,Blue Curacao Mojito,3.0,1500.0
+11369,2025-01-23,13:41,New Chennai Durbar,Crispy Fried Winglest,3.0,1050.0
+11370,2025-01-23,14:40,New Chennai Durbar,Schezwan Chicken Fried Ricx,5.0,350.0
+11371,2025-01-23,14:08,New Chennai Durbar,Egg Noodles,1.0,350.0
+11372,2025-01-23,13:20,Zaitoon,Prawns Fried Rice,1.0,
+11373,2025-01-23,22:48,Zaitoon,Pepper Chicken Stick,,500.0
+11374,INVALID_DATE,14:26,Zaitoon,Fish Manchurian (Dry),1.0,500.0
+11375,2025-01-23,23:42,New Chennai Durbar,Paneer Babycorn Chilli Gravy,1.0,350.0
+11376,2025-01-23,19:53,Zaitoon,Orange Juicz,1.0,500.0
+11377,2025-01-23,19:43,New Chennai Durbar,Paneer Tikka,2.0,700.0
+11378,2025-01-23,14:57,Zaitoon,Mutton Kizhi Paratha,1.0,500.0
+11379,2025-01-23,20:49,Zaitoon,Prawn Schezwan Fried Rice,1.0,500.0
+11380,2025-01-23,22:57,New Chennai Durbar,Dhaniya Chicken Masala,1.0,350.0
+11381,2025-01-23,23:55,Zaitoon,Chicken Mughlai,,1500.0
+11382,2025-01-23,23:22,New Chennai Durbar,Chilli Gobx,3.0,1050.0
+11383,2025-01-23,12:55,Zaitoon,Veg Green Mint Soux,3.0,1500.0
+11384,2025-01-23,14:08,New Chennai Durbar,Garlic Prawn Gravy,1.0,350.0
+11385,2025-01-23,22:42,Zaitoon,Paneer Kadai Masala,1.0,500.0
+11386,2025-01-23,13:38,New Chennai Durbar,Gobi 65,1.0,350.0
+11387,2025-01-23,16:59,New Chennai Durbar,Egg Omelette,2.0,700.0
+11388,2025-01-23,14:41,Zaitoon,Chicken Green Pepper Barbeque(Full)(8 Pcs),2.0,1000.0
+11389,INVALID_DATE,22:06,Zaitoon,Black Pepper Chicken (Gravy),,500.0
+11390,2025-01-23,14:01,Zaitoon,Mushroom Lucknowi,1.0,
+11391,2025-01-23,15:54,New Chennai Durbar,Veg Jalfrezi,2.0,
+11392,2025-01-23,20:18,New Chennai Durbar,Schezwan Egg Noodles,2.0,700.0
+11393,2025-01-23,19:52,New Chennai Durbar,Kadai Mushroom,2.0,700.0
+11394,2025-01-23,16:07,Zaitoon,Chicken Dejaj Escalopx,1.0,
+11395,INVALID_DATE,22:39,New Chennai Durbar,Butter Kulcha,1.0,350.0
+11396,2025-01-23,13:32,New Chennai Durbar,Paneer Do Pyaza,1.0,350.0
+11397,2025-01-23,23:15,New Chennai Durbar,Aloo Jeerx,2.0,700.0
+11398,2025-01-23,19:28,Zaitoon,Prawns Kozi Rubiyan,1.0,500.0
+11399,2025-01-23,23:10,Zaitoon,Pepper Chilli Prawns (Dry),,1000.0
+11400,2025-01-23,21:39,New Chennai Durbar,Manchow Veg Soup,2.0,
+11401,2025-01-23,22:43,Zaitoon,Royal Falooda (350 ml),1.0,
+11402,2025-01-23,15:30,Zaitoon,Chicken BBQ Biryani (Full),2.0,1000.0
+11403,2025-01-23,12:41,Zaitoon,Chicken Lollipop (8 Pcs),1.0,500.0
+11404,INVALID_DATE,20:51,Zaitoon,Sweet Lime Sodx,3.0,
+11405,2025-01-23,12:04,New Chennai Durbar,Mutton Mughalai,12.0,
+11406,2025-01-23,19:25,Zaitoon,Chicken BBQ Biryani (Full),3.0,1500.0
+11407,2025-01-23,19:20,Zaitoon,Special Tawa Platter (Full),3.0,1500.0
+11408,2025-01-23,22:07,New Chennai Durbar,Veg Hakka Noodles,1.0,350.0
+11409,2025-01-23,22:51,New Chennai Durbar,Paneer Babycorn Chilli Gravy,2.0,700.0
+11410,2025-01-23,23:11,New Chennai Durbar,Shani Paneer,,1050.0
+11411,INVALID_DATE,13:51,Zaitoon,Fish Chilli (Dry),1.0,500.0
+11412,2025-01-23,19:53,New Chennai Durbar,Schezwan Gobi Fried Rice,,700.0
+11413,2025-01-23,16:48,New Chennai Durbar,Dragon Veg,24.0,1050.0
+11414,2025-01-23,19:46,New Chennai Durbar,Schezwan Veg Mix Noodles,1.0,350.0
+11415,2025-01-23,13:46,New Chennai Durbar,Kerala Fish Masalx,2.0,700.0
+11416,INVALID_DATE,12:10,Zaitoon,Chicken Reshmi Kebab (8pcs),,
+11417,2025-01-24,22:25,New Chennai Durbar,Murugu Dam Handx,1.0,
+11418,2025-01-24,19:01,New Chennai Durbar,Kuboos,1.0,350.0
+11419,2025-01-24,11:11,Zaitoon,Chicken Pudina Tikka (8pcsx,1.0,500.0
+11420,2025-01-24,12:38,New Chennai Durbar,Kaju Masala,2.0,700.0
+11421,2025-01-24,21:28,Zaitoon,Curd Rice,1.0,500.0
+11422,2025-01-24,15:49,Zaitoon,Masala Kulchy,1.0,500.0
+11423,2025-01-24,13:18,Zaitoon,Cauliflower Manchurian (Dry),1.0,500.0
+11424,2025-01-24,21:42,Zaitoon,Mixed Schezwan Fried Rice,2.0,1000.0
+11425,2025-01-24,23:17,Zaitoon,Chicken Mexican Dejaj Makli,3.0,1500.0
+11426,2025-01-24,23:12,New Chennai Durbar,Kadai Paneer,2.0,700.0
+11427,2025-01-24,22:42,Zaitoon,Afghani Barbeque Chicken (Quarter Piece),1.0,500.0
+11428,2025-01-24,22:01,New Chennai Durbar,Paneer Mushroom Masala,3.0,1050.0
+11429,2025-01-24,14:08,Zaitoon,Fish Curry,,1000.0
+11430,2025-01-24,16:51,Zaitoon,Bucket Biryani-Chicken (Large),1.0,500.0
+11431,2025-01-24,19:22,New Chennai Durbar,Schezwan Chicken,8.0,350.0
+11432,2025-01-24,13:14,New Chennai Durbar,Dal Fry,2.0,700.0
+11433,INVALID_DATE,23:34,New Chennai Durbar,Egg Fry,1.0,
+11434,2025-01-24,23:13,New Chennai Durbar,Schezwan Paneer Noodles,3.0,1050.0
+11435,2025-01-24,20:19,Zaitoon,Lime Mint Cooler,1.0,500.0
+11436,2025-01-24,20:51,New Chennai Durbar,Paneer Fried Ricy,1.0,350.0
+11437,2025-01-24,19:21,Zaitoon,Mutton Rara,2.0,1000.0
+11438,2025-01-24,20:12,Zaitoon,Cheese Naan,,1000.0
+11439,2025-01-24,11:54,Zaitoon,Veg Lahori,1.0,
+11440,2025-01-24,13:37,Zaitoon,Mushroom Manchurian (Dry),,500.0
+11441,2025-01-24,14:37,Zaitoon,Chicken Mughlai,3.0,1500.0
+11442,2025-01-24,15:10,New Chennai Durbar,Kulcha,,
+11443,2025-01-24,19:28,Zaitoon,Tawa Prawns,,500.0
+11444,2025-01-24,21:28,Zaitoon,Dragon Prawns (Dry),3.0,1500.0
+11445,2025-01-24,15:35,Zaitoon,Barbeque Chicken (Full)(8 Pcs),1.0,500.0
+11446,2025-01-24,19:39,Zaitoon,Butterscotch Ice cream Milkshake,2.0,1000.0
+11447,INVALID_DATE,16:06,New Chennai Durbar,Ghee Rice,1.0,
+11448,2025-01-24,20:06,Zaitoon,Love 20 Ice cream,,
+11449,2025-01-24,19:24,Zaitoon,Chicken Xacuty,1.0,500.0
+11450,INVALID_DATE,13:22,New Chennai Durbar,Shanghai Chicken Fried Rice,1.0,350.0
+11451,2025-01-24,12:27,New Chennai Durbar,Mutton Pepper Masala,2.0,700.0
+11452,2025-01-24,16:03,New Chennai Durbar,Mutton Masala,2.0,
+11453,2025-01-24,12:57,New Chennai Durbar,Coriander Spicy Potato,2.0,
+11454,2025-01-24,12:15,New Chennai Durbar,Chicken Hakka Noodles,2.0,700.0
+11455,2025-01-24,13:16,Zaitoon,Chicken Tikka Paratha Roll,1.0,500.0
+11456,2025-01-24,11:54,Zaitoon,Baby corn Salt & Pepper (Dry),,1000.0
+11457,2025-01-24,22:19,Zaitoon,Mushroom Salt & Pepper (Dry),2.0,1000.0
+11458,2025-01-24,22:26,New Chennai Durbar,Chilli Mushroom Gravy,1.0,350.0
+11459,2025-01-24,12:58,Zaitoon,Watermelon Juicx,1.0,500.0
+11460,2025-01-24,21:27,New Chennai Durbar,Prawn Fried Rice,1.0,
+11461,2025-01-24,22:52,New Chennai Durbar,Murugu Dam Handi,3.0,1050.0
+11462,2025-01-24,12:50,New Chennai Durbar,Egg Omelette,2.0,700.0
+11463,2025-01-24,13:36,Zaitoon,Chicken Moroccan Dejaj Meshwz,2.0,1000.0
+11464,2025-01-24,20:36,Zaitoon,Chicken Arabian Lollipop (8 PCS),3.0,1500.0
+11465,2025-01-24,16:00,Zaitoon,Dejaj Tikki Platter,1.0,
+11466,2025-01-24,14:11,Zaitoon,Prawns Chilli (Gravy),1.0,500.0
+11467,2025-01-24,19:22,New Chennai Durbar,Schezwan Paneer Noodles,1.0,350.0
+11468,2025-01-24,11:37,Zaitoon,Fish Chilli (Dry),1.0,500.0
+11469,INVALID_DATE,22:00,Zaitoon,Pepper Chilli Prawns (Dry),1.0,500.0
+11470,2025-01-24,13:53,Zaitoon,Dragon Fish (Dry),3.0,1500.0
+11471,2025-01-24,22:45,Zaitoon,Masala Papad,1.0,500.0
+11472,2025-01-24,13:39,New Chennai Durbar,Bengali Mutton Curry,2.0,700.0
+11473,2025-01-24,14:16,Zaitoon,Eid Special Chicken Biryani Combo,,1000.0
+11474,2025-01-24,13:45,Zaitoon,Mutton Mexican Laham  Kebax,2.0,1000.0
+11475,INVALID_DATE,14:32,Zaitoon,Tandoori Roti,6.0,500.0
+11476,INVALID_DATE,14:37,New Chennai Durbar,Schezwan Egg Noodles,1.0,
+11477,2025-01-24,16:22,New Chennai Durbar,Prawn Masala,2.0,700.0
+11478,2025-01-24,23:08,New Chennai Durbar,Mushroom Fry,,350.0
+11479,2025-01-25,16:44,New Chennai Durbar,Lacha Poratta,1.0,350.0
+11480,2025-01-25,22:16,New Chennai Durbar,Paneer Pulao,1.0,350.0
+11481,2025-01-25,23:31,New Chennai Durbar,Chilli Coriander Veg Souy,2.0,
+11482,2025-01-25,21:55,New Chennai Durbar,Schezwan Veg Mix Fried Rice,1.0,350.0
+11483,2025-01-25,20:12,Zaitoon,Paneer Butter Masala,,1500.0
+11484,2025-01-25,16:56,New Chennai Durbar,Mixed Fried Rice,3.0,
+11485,2025-01-25,19:18,New Chennai Durbar,Shawarma Rooll,1.0,350.0
+11486,2025-01-25,15:38,Zaitoon,Chicken Manchurian (Gravy),8.0,1000.0
+11487,2025-01-25,14:07,Zaitoon,Crab Masala,1.0,500.0
+11488,2025-01-25,13:57,Zaitoon,Zaitoon Special Tandoori Chicken (Full),,500.0
+11489,2025-01-25,12:40,Zaitoon,Apple Cream,1.0,500.0
+11490,INVALID_DATE,13:11,Zaitoon,Mutton Kadai,2.0,1000.0
+11491,2025-01-25,14:17,New Chennai Durbar,Gobi Noodles,3.0,1050.0
+11492,2025-01-25,12:14,Zaitoon,Fish Samak Clope Makli,1.0,
+11493,2025-01-25,11:53,Zaitoon,Paneer Chilli (Gravy),1.0,
+11494,2025-01-25,22:40,Zaitoon,Masala Kulcha,1.0,500.0
+11495,2025-01-25,23:07,Zaitoon,Thoum Garlic Paste (Medium),18.0,1500.0
+11496,2025-01-25,19:42,Zaitoon,Tandoori Veg Platter (Half),1.0,500.0
+11497,2025-01-25,22:37,New Chennai Durbar,Tandoori Chicken Full,,350.0
+11498,2025-01-25,22:33,New Chennai Durbar,Schezwan Mixed Fried Rice,1.0,
+11499,2025-01-25,13:35,Zaitoon,Chilli Chicken Roasted (Dry),1.0,500.0
+11500,2025-01-25,14:23,New Chennai Durbar,Ghee Ricx,1.0,350.0
+11501,2025-01-25,16:44,Zaitoon,Paneer Chilli (Dry),,500.0
+11502,INVALID_DATE,19:55,Zaitoon,Prawns Noodles,3.0,
+11503,2025-01-25,22:02,New Chennai Durbar,Chicken Keema Kulcha,2.0,
+11504,2025-01-25,22:04,Zaitoon,Chicken Salt & Pepper (Dry),,1000.0
+11505,2025-01-25,15:36,New Chennai Durbar,Veg Fried Rice,,
+11506,2025-01-25,14:41,New Chennai Durbar,Schezwan Prawn Fried Rice,2.0,700.0
+11507,INVALID_DATE,21:53,Zaitoon,Veg Noodlez,2.0,
+11508,2025-01-25,14:55,New Chennai Durbar,Gobi 65,1.0,
+11509,2025-01-25,21:55,Zaitoon,Chicken Noodles,,500.0
+11510,2025-01-25,12:04,New Chennai Durbar,Kaju Masala,,350.0
+11511,2025-01-25,14:52,Zaitoon,Peach Mojity,2.0,1000.0
+11512,2025-01-25,11:48,Zaitoon,Fresh Lime Juice,1.0,500.0
+11513,2025-01-25,23:41,New Chennai Durbar,Shanghai Chicken Fried Rice,,350.0
+11514,2025-01-25,23:11,Zaitoon,Chicken Effa Dajaj (z,1.0,
+11515,2025-01-25,14:48,New Chennai Durbar,Egg Kothu Porotta,3.0,1050.0
+11516,2025-01-25,16:24,Zaitoon,Egg Schezwan Fried Ricz,1.0,500.0
+11517,2025-01-25,23:16,Zaitoon,Butterscotch Ice cream Milkshakx,,500.0
+11518,2025-01-25,11:48,New Chennai Durbar,Mushroom Fry,,350.0
+11519,2025-01-25,21:52,Zaitoon,Mushroom Masala,3.0,1500.0
+11520,2025-01-25,13:52,New Chennai Durbar,Prawn Do Pyazz,1.0,350.0
+11521,2025-01-25,11:26,Zaitoon,Bucket Biryani-Mutton (Medium),3.0,1500.0
+11522,2025-01-25,20:17,Zaitoon,Royal Falooda (350 ml),3.0,1500.0
+11523,2025-01-25,22:48,New Chennai Durbar,Paneer Tikka,1.0,350.0
+11524,2025-01-25,20:11,New Chennai Durbar,Veg Kadai,3.0,1050.0
+11525,2025-01-25,23:50,Zaitoon,Prawn Rainbow Rubian,3.0,1500.0
+11526,2025-01-25,19:21,Zaitoon,Chicken BBQ Biryani (Fullz,1.0,500.0
+11527,2025-01-25,20:36,Zaitoon,Coleslaw Salad,2.0,1000.0
+11528,2025-01-25,20:13,Zaitoon,Paneer Paratha Roll,1.0,500.0
+11529,2025-01-25,19:02,New Chennai Durbar,Ghee Rice,1.0,350.0
+11530,2025-01-25,19:46,Zaitoon,Aloo Jeera,3.0,1500.0
+11531,2025-01-25,21:30,New Chennai Durbar,Paneer Pulao,6.0,350.0
+11532,INVALID_DATE,22:48,New Chennai Durbar,Egg Biriyani,1.0,350.0
+11533,2025-01-25,20:45,Zaitoon,Mutton Laham Tawas Roll,,500.0
+11534,2025-01-25,14:16,New Chennai Durbar,Crispy Fried Winglets Sauce,2.0,700.0
+11535,2025-01-25,11:08,New Chennai Durbar,Schezwan Fish Noodles,3.0,1050.0
+11536,2025-01-25,11:44,Zaitoon,Veg Schezwan Fried Rice,2.0,1000.0
+11537,2025-01-25,19:26,New Chennai Durbar,Chilli Gobz,3.0,
+11538,2025-01-25,20:16,New Chennai Durbar,Babycorn Mushroom Masala,18.0,1050.0
+11539,2025-01-25,15:02,New Chennai Durbar,Chicken 65 Bone (8 Pcs),,700.0
+11540,2025-01-26,23:20,New Chennai Durbar,Fish Manchurian Gravy,2.0,700.0
+11541,2025-01-26,14:50,Zaitoon,Sweet Lime Soda,14.0,1000.0
+11542,2025-01-26,16:09,New Chennai Durbar,Chicken Winglets Sauce,1.0,350.0
+11543,2025-01-26,12:57,Zaitoon,Lamb Dry Fry Chilli (Dry),2.0,1000.0
+11544,2025-01-26,22:26,Zaitoon,Cauliflower Manchurian (Gravy),2.0,1000.0
+11545,2025-01-26,15:18,Zaitoon,Grilled Babycorn,2.0,
+11546,2025-01-26,11:46,Zaitoon,Paneer Kadai Masalz,2.0,1000.0
+11547,2025-01-26,20:11,New Chennai Durbar,Gralic Saucz,2.0,700.0
+11548,2025-01-26,14:30,New Chennai Durbar,Shanghai Chicken Fried Ricx,2.0,700.0
+11549,INVALID_DATE,14:22,Zaitoon,Chicken Hummus Bill Dejaj,1.0,
+11550,2025-01-26,20:36,Zaitoon,Chicken Kalimirchi Kebay,2.0,1000.0
+11551,2025-01-26,11:28,Zaitoon,Pomegranate Milkshake,2.0,1000.0
+11552,2025-01-26,23:04,Zaitoon,Mutton Kadai,1.0,500.0
+11553,2025-01-26,19:28,New Chennai Durbar,Gobi Fried Rice,,350.0
+11554,2025-01-26,19:09,New Chennai Durbar,Gobi Manchurian Gravy,,350.0
+11555,2025-01-26,13:46,New Chennai Durbar,Dhaniya Chicken Masala,,700.0
+11556,2025-01-26,19:00,New Chennai Durbar,Chicken Chinese Chopesy,,
+11557,2025-01-26,16:50,New Chennai Durbar,Chilli Paneer,2.0,700.0
+11558,2025-01-26,14:03,Zaitoon,Chicken Kadai,2.0,
+11559,2025-01-26,13:40,New Chennai Durbar,Lacha Poratta,2.0,700.0
+11560,INVALID_DATE,23:47,New Chennai Durbar,Hot&Sour Veg. Soup,1.0,350.0
+11561,2025-01-26,13:30,Zaitoon,Paneer Tikka (8pcs),,1000.0
+11562,2025-01-26,14:48,New Chennai Durbar,Schezwan Fish Fried Rice,1.0,350.0
+11563,2025-01-26,14:44,Zaitoon,Hummus Falafey,1.0,
+11564,2025-01-26,20:26,Zaitoon,Palak Paneer,2.0,1000.0
+11565,2025-01-26,14:36,New Chennai Durbar,Mushroom Soux,1.0,350.0
+11566,2025-01-26,23:13,Zaitoon,Chicken Methi,1.0,
+11567,2025-01-26,20:04,New Chennai Durbar,Schezwan Veg Noodles,1.0,350.0
+11568,2025-01-26,12:59,Zaitoon,Dragon Chicken (Dry),2.0,
+11569,2025-01-26,19:28,Zaitoon,Tandoori Non Veg Platter (Full),1.0,500.0
+11570,2025-01-26,11:44,New Chennai Durbar,Chicken Pulao,,
+11571,2025-01-26,21:26,New Chennai Durbar,Chilli Prawn Gravz,,
+11572,2025-01-26,19:19,New Chennai Durbar,Mushroom 65,3.0,1050.0
+11573,2025-01-26,12:03,New Chennai Durbar,Fulka,7.0,350.0
+11574,INVALID_DATE,16:30,Zaitoon,Paneer Paratha Roll,,1500.0
+11575,2025-01-26,21:56,Zaitoon,Special Tawa Platter (Half),1.0,500.0
+11576,2025-01-26,13:16,Zaitoon,Aloo Gobi Tandoori,8.0,500.0
+11577,2025-01-26,12:32,New Chennai Durbar,Shawarma Rooll,1.0,350.0
+11578,2025-01-26,22:51,Zaitoon,Fish Tawa Masala,1.0,500.0
+11579,INVALID_DATE,21:27,New Chennai Durbar,Pudhin Paneer Tikkz,1.0,350.0
+11580,2025-01-26,13:31,Zaitoon,Cheesy Kunafz,,
+11581,2025-01-26,23:56,New Chennai Durbar,Boiled Egg (2 Pcs),3.0,1050.0
+11582,2025-01-26,15:18,Zaitoon,Tandoori Rotx,2.0,
+11583,2025-01-26,20:16,Zaitoon,Chicken Salt & Pepper (Dry),2.0,1000.0
+11584,2025-01-26,19:01,Zaitoon,Masala Papad,2.0,1000.0
+11585,2025-01-26,12:44,New Chennai Durbar,Pudhin Paneer Tikka,7.0,350.0
+11586,2025-01-26,23:55,Zaitoon,Black Lad Ice cream,,500.0
+11587,2025-01-26,14:47,Zaitoon,Mutton Pepper Masala,2.0,1000.0
+11588,2025-01-26,13:22,Zaitoon,Gobi Parathx,1.0,500.0
+11589,2025-01-26,19:02,New Chennai Durbar,Fish Chettinadu,1.0,350.0
+11590,2025-01-26,21:27,Zaitoon,Chicken Hot & Sour Souy,,1500.0
+11591,INVALID_DATE,21:22,New Chennai Durbar,Chicken Winglets Dry (8 Pcs),2.0,700.0
+11592,2025-01-26,22:07,New Chennai Durbar,Schezwan Veg Mix Fried Ricx,1.0,350.0
+11593,2025-01-26,19:32,Zaitoon,Tandoori Chicken (Half)-4 pcs,2.0,1000.0
+11594,2025-01-26,23:09,New Chennai Durbar,Grill Chicken Half,1.0,350.0
+11595,2025-01-26,23:22,New Chennai Durbar,Schezwan Veg Fried Rice,2.0,700.0
+11596,2025-01-26,19:57,New Chennai Durbar,Prawn Chettinadu,2.0,700.0
+11597,INVALID_DATE,13:14,New Chennai Durbar,Chilli Fish Gravy,1.0,350.0
+11598,2025-01-26,13:30,Zaitoon,Chicken Fried Ricx,1.0,500.0
+11599,2025-01-26,11:10,Zaitoon,Afghani Barbeque Chicken (Half)(4 Pcs),2.0,1000.0
+11600,2025-01-26,14:13,New Chennai Durbar,Schezwan Fish Fried Rice,1.0,350.0
+11601,2025-01-26,11:11,New Chennai Durbar,Schezwan Chicken Gravz,,350.0
+11602,2025-01-26,14:47,New Chennai Durbar,Garlic Fish Gravy,3.0,1050.0
+11603,2025-01-26,13:35,New Chennai Durbar,Black Winglet Sauce,3.0,1050.0
+11604,INVALID_DATE,12:23,Zaitoon,Strawberry Juicz,1.0,500.0
+11605,2025-01-26,14:39,New Chennai Durbar,Paneer Baby Corn Masaly,1.0,350.0
+11606,2025-01-26,23:24,New Chennai Durbar,Veg Noodlex,6.0,350.0
+11607,2025-01-26,11:59,New Chennai Durbar,Hyderabadi Chicken,3.0,1050.0
+11608,2025-01-26,11:04,Zaitoon,Egg Biryani,1.0,
+11609,2025-01-26,20:52,New Chennai Durbar,Chettinad Chicken,2.0,700.0
+11610,2025-01-26,15:31,Zaitoon,Hummus Falafel,,1000.0
+11611,2025-01-26,14:05,Zaitoon,Chicken Reshmi Kebab (8pcsz,,1000.0
+11612,2025-01-26,19:54,Zaitoon,Aloo Gobi Tandoori,,
+11613,2025-01-26,13:05,Zaitoon,Caltex Speciax,5.0,500.0
+11614,2025-01-26,15:05,New Chennai Durbar,Babycorn Manchurian,2.0,
+11615,INVALID_DATE,22:14,Zaitoon,Paneer Manchurian (Gravy),1.0,500.0
+11616,2025-01-26,21:54,Zaitoon,Aloo Palax,2.0,1000.0
+11617,INVALID_DATE,22:11,New Chennai Durbar,Schezwan Veg Noodles,1.0,350.0
+11618,2025-01-26,20:32,Zaitoon,Veg Noodles,10.0,1000.0
+11619,2025-01-26,19:35,Zaitoon,Chicken Methx,1.0,500.0
+11620,2025-01-27,22:17,Zaitoon,Zaitoon Special Non Veg Soup,1.0,500.0
+11621,2025-01-27,12:23,Zaitoon,Fish Salt & Pepper (Dry),4.0,500.0
+11622,INVALID_DATE,19:33,Zaitoon,Veg Sweet corn Soup,1.0,500.0
+11623,2025-01-27,22:45,Zaitoon,Fish Samak Meshwi,1.0,500.0
+11624,2025-01-27,20:56,Zaitoon,Veg Cream Of Spinach Souz,2.0,1000.0
+11625,2025-01-27,16:23,New Chennai Durbar,Schezwan Veg Mix Noodles,3.0,
+11626,2025-01-27,11:32,New Chennai Durbar,Prawnpepper Fry,,700.0
+11627,2025-01-27,21:45,New Chennai Durbar,Mushroom Noodles,3.0,1050.0
+11628,2025-01-27,16:20,New Chennai Durbar,Chilli Porotta,1.0,350.0
+11629,2025-01-27,15:22,New Chennai Durbar,Kashmiri Naan,1.0,350.0
+11630,2025-01-27,15:17,New Chennai Durbar,Shawarma Rooll,3.0,1050.0
+11631,2025-01-27,11:34,Zaitoon,Tawa Wheat Paratha,2.0,1000.0
+11632,2025-01-27,23:16,Zaitoon,Pepper Chicken Stick,2.0,1000.0
+11633,2025-01-27,21:26,New Chennai Durbar,Chilli Chickex,5.0,350.0
+11634,2025-01-27,14:23,New Chennai Durbar,Mushroom Babycorn,,350.0
+11635,2025-01-27,23:55,New Chennai Durbar,Dragon Veg,,350.0
+11636,2025-01-27,15:54,New Chennai Durbar,Dal Fry,1.0,350.0
+11637,2025-01-27,16:50,Zaitoon,Paneer Chilli (Dry),,1000.0
+11638,INVALID_DATE,16:50,Zaitoon,Green Salad (Fullx,1.0,500.0
+11639,INVALID_DATE,21:07,Zaitoon,Chicken Salt & Pepper (Dry),1.0,500.0
+11640,2025-01-27,19:43,Zaitoon,Omelette,,1000.0
+11641,2025-01-27,21:46,Zaitoon,Mutton Kadai,2.0,1000.0
+11642,2025-01-27,12:25,Zaitoon,Gobi Paratha,,1000.0
+11643,2025-01-27,14:04,Zaitoon,Chicken 65 (Boneless) (8 pcs),,500.0
+11644,2025-01-27,20:06,Zaitoon,Kushka,2.0,
+11645,2025-01-27,19:48,Zaitoon,Boiled Egg (2pcs),3.0,1500.0
+11646,2025-01-27,19:14,Zaitoon,Tawas Fish Fry,1.0,500.0
+11647,2025-01-27,14:55,Zaitoon,Chicken Hot & Sour Souz,2.0,1000.0
+11648,2025-01-27,21:51,Zaitoon,Chicken Malai Kebab (8 pcs),1.0,500.0
+11649,2025-01-27,21:03,New Chennai Durbar,Kashmiri Dum Aloz,3.0,1050.0
+11650,2025-01-27,22:40,Zaitoon,Vanilla Ice cream Milkshake,1.0,500.0
+11651,2025-01-27,14:33,Zaitoon,Chicken Clope Meshwi,,
+11652,2025-01-27,11:40,New Chennai Durbar,Mutton Chukkx,2.0,700.0
+11653,INVALID_DATE,21:28,New Chennai Durbar,Mushroom 65,1.0,350.0
+11654,2025-01-27,20:25,New Chennai Durbar,Masala Kulchx,1.0,
+11655,2025-01-27,21:30,Zaitoon,Kozi Ricx,,1000.0
+11656,2025-01-27,12:51,New Chennai Durbar,Paneer Mushroom Masala,1.0,350.0
+11657,2025-01-27,16:48,Zaitoon,Chocolate Ice creaz,1.0,
+11658,2025-01-27,11:23,New Chennai Durbar,Chicken Pepper Fry,2.0,700.0
+11659,2025-01-27,20:18,Zaitoon,Prawn Pepper Masala,1.0,500.0
+11660,2025-01-27,23:41,Zaitoon,Veg Fried Ricx,2.0,1000.0
+11661,INVALID_DATE,23:30,Zaitoon,Cheesy Kunafa,2.0,1000.0
+11662,2025-01-27,22:13,New Chennai Durbar,Mushroom 65,1.0,350.0
+11663,INVALID_DATE,20:28,Zaitoon,Chicken Alfaham Dajaj (Quarter Piece),1.0,500.0
+11664,2025-01-27,22:48,Zaitoon,Chicken Tikka Platter,2.0,1000.0
+11665,2025-01-27,21:20,New Chennai Durbar,Mushroom 65,1.0,350.0
+11666,2025-01-27,23:04,New Chennai Durbar,Egg Manchurian Gravy,3.0,1050.0
+11667,2025-01-27,16:15,New Chennai Durbar,Chicken Tikka (6 Psz,2.0,700.0
+11668,2025-01-28,11:54,New Chennai Durbar,Bengali Mutton Currz,2.0,700.0
+11669,2025-01-28,14:31,Zaitoon,Aloo Palak,1.0,500.0
+11670,2025-01-28,21:08,Zaitoon,Aloo Jeera,1.0,500.0
+11671,2025-01-28,22:30,New Chennai Durbar,Kashmiri Dum Aloo,2.0,700.0
+11672,2025-01-28,23:15,New Chennai Durbar,Paneer Babycorn Chilli Gravx,1.0,350.0
+11673,2025-01-28,15:06,Zaitoon,Prawns Fried Ricx,1.0,500.0
+11674,2025-01-28,22:13,New Chennai Durbar,Gralic Sauce,1.0,350.0
+11675,2025-01-28,22:04,Zaitoon,Chicken Dejaj Tawas Roll,,500.0
+11676,2025-01-28,14:13,New Chennai Durbar,Babycorn Masala,2.0,
+11677,2025-01-28,16:06,New Chennai Durbar,Paneer Pulao,2.0,700.0
+11678,INVALID_DATE,20:48,Zaitoon,Strawberry Mango Smoothie,2.0,1000.0
+11679,2025-01-28,20:01,Zaitoon,Chocolate Ice creax,2.0,1000.0
+11680,2025-01-28,22:23,New Chennai Durbar,Mutton Fried Rice,1.0,350.0
+11681,2025-01-28,21:40,Zaitoon,Chicken Alfaham Dajaj (Quarter Piecex,1.0,500.0
+11682,2025-01-28,20:54,Zaitoon,Prawns Salt & Pepper (Dry),1.0,
+11683,2025-01-28,20:01,Zaitoon,Veg Noodles,1.0,500.0
+11684,2025-01-28,15:47,New Chennai Durbar,Prawn Salt & Pepper,1.0,350.0
+11685,2025-01-28,19:00,New Chennai Durbar,Coriander Spicy Gobi,2.0,700.0
+11686,2025-01-28,22:03,New Chennai Durbar,Egg Bhurji,1.0,350.0
+11687,2025-01-28,14:25,New Chennai Durbar,Paneer Mushroom Masala,2.0,700.0
+11688,2025-01-28,23:19,Zaitoon,Chicken Alfaham Dajaj (Quarter Piecey,2.0,
+11689,2025-01-28,23:58,New Chennai Durbar,Mushroom Masala,2.0,
+11690,INVALID_DATE,13:47,Zaitoon,Chicken Reshmi Kebab (8pcsx,,1000.0
+11691,2025-01-28,12:24,New Chennai Durbar,Grill Chicken Full,3.0,1050.0
+11692,2025-01-28,20:03,Zaitoon,Crispy Paneer (Dry),1.0,500.0
+11693,2025-01-28,13:16,New Chennai Durbar,Tandoori Chicken Full,1.0,350.0
+11694,2025-01-28,13:45,New Chennai Durbar,Tomato Soup,2.0,700.0
+11695,2025-01-28,21:52,New Chennai Durbar,Garlic Chicken,1.0,350.0
+11696,2025-01-28,22:47,New Chennai Durbar,Roti,2.0,700.0
+11697,2025-01-28,21:07,Zaitoon,Veg Sweet corn Soup,1.0,500.0
+11698,2025-01-28,21:39,Zaitoon,Fish Chilli (Dry),1.0,
+11699,2025-01-28,13:00,Zaitoon,Watermelon Juicy,2.0,1000.0
+11700,2025-01-28,21:45,Zaitoon,Ghee Ricx,,500.0
+11701,2025-01-28,20:11,Zaitoon,Honey Chilli Potatz,1.0,500.0
+11702,2025-01-28,15:22,Zaitoon,Egg Schezwan Noodlez,1.0,500.0
+11703,2025-01-28,22:12,New Chennai Durbar,Babycorn Manchurian Gravz,1.0,350.0
+11704,2025-01-28,15:21,Zaitoon,Fish Biryani,2.0,1000.0
+11705,2025-01-28,23:40,New Chennai Durbar,Egg Masala,3.0,1050.0
+11706,2025-01-28,22:15,New Chennai Durbar,Kerala Coconut Chicken Masala,1.0,350.0
+11707,2025-01-28,14:26,Zaitoon,Tomato Green Peas Masala,,1500.0
+11708,2025-01-28,20:03,New Chennai Durbar,Chicken Hakka Noodles,1.0,350.0
+11709,2025-01-28,23:08,Zaitoon,Fish Samak Meshwi,,1000.0
+11710,2025-01-28,11:20,New Chennai Durbar,Tandoori Chicken Half,1.0,350.0
+11711,INVALID_DATE,15:26,Zaitoon,Squid Pepper Fry,8.0,500.0
+11712,2025-01-29,16:21,Zaitoon,Mutton Bhuna,3.0,1500.0
+11713,2025-01-29,12:27,New Chennai Durbar,Kuboos,1.0,350.0
+11714,2025-01-29,20:43,Zaitoon,Chapati,1.0,500.0
+11715,2025-01-29,16:24,Zaitoon,Squid Roast,3.0,1500.0
+11716,2025-01-29,23:50,Zaitoon,Mutton Rara,,500.0
+11717,INVALID_DATE,20:15,Zaitoon,Zaitoon Favaco,8.0,1000.0
+11718,2025-01-29,23:39,New Chennai Durbar,Malabar Fish Curry,2.0,700.0
+11719,2025-01-29,22:13,New Chennai Durbar,Veg Noodles,1.0,350.0
+11720,2025-01-29,14:09,New Chennai Durbar,Chicken American Chopesz,2.0,700.0
+11721,2025-01-29,15:50,New Chennai Durbar,Kaju Masala,2.0,700.0
+11722,2025-01-29,13:20,New Chennai Durbar,Tandoori Poratta,,
+11723,2025-01-29,12:05,Zaitoon,Baby corn Manchurian (Gravy),1.0,500.0
+11724,2025-01-29,23:27,New Chennai Durbar,Mutton Pepper Soup,1.0,350.0
+11725,2025-01-29,19:28,New Chennai Durbar,Mushroom Manchurian Gravy,1.0,350.0
+11726,2025-01-29,15:57,Zaitoon,Thoum Garlic Paste (Large),2.0,1000.0
+11727,INVALID_DATE,23:31,New Chennai Durbar,Veg Masala,,700.0
+11728,2025-01-29,16:35,Zaitoon,Seafood Platter (Half),1.0,500.0
+11729,2025-01-29,13:25,New Chennai Durbar,Mushroom Masala,2.0,700.0
+11730,2025-01-29,19:35,Zaitoon,Prawns Chilli (Dry),1.0,500.0
+11731,2025-01-29,16:03,New Chennai Durbar,Egg Chilli Gravy,2.0,700.0
+11732,2025-01-29,22:38,New Chennai Durbar,Naan,7.0,350.0
+11733,2025-01-29,23:55,Zaitoon,Honey Chilli Potato,1.0,500.0
+11734,INVALID_DATE,14:53,New Chennai Durbar,Prawn Noodles,3.0,1050.0
+11735,2025-01-29,14:29,Zaitoon,Egg Biryani,1.0,500.0
+11736,2025-01-29,20:14,New Chennai Durbar,Manchow Veg Soup,1.0,350.0
+11737,2025-01-29,15:36,Zaitoon,Eastern Olive Salay,1.0,500.0
+11738,2025-01-29,13:46,Zaitoon,Turkish Baklava,14.0,
+11739,INVALID_DATE,22:10,Zaitoon,Chicken Triple Schezwan Fried Rice,1.0,500.0
+11740,2025-01-29,21:09,Zaitoon,Chicken Reshmi Kebab (8pcs),2.0,1000.0
+11741,2025-01-29,12:58,New Chennai Durbar,Chicken Noodles,1.0,350.0
+11742,2025-01-29,21:51,New Chennai Durbar,Veg Chinese Chopesz,2.0,700.0
+11743,2025-01-29,23:18,New Chennai Durbar,Kadai Chickex,1.0,350.0
+11744,2025-01-29,19:50,Zaitoon,Chicken Salt & Pepper (Dry),3.0,1500.0
+11745,2025-01-29,13:58,New Chennai Durbar,Paneer Do Pyaza,2.0,700.0
+11746,2025-01-29,12:32,Zaitoon,Chilli Chicken (Dry),1.0,500.0
+11747,2025-01-29,16:28,New Chennai Durbar,Schezwan Egg Noodles,3.0,1050.0
+11748,2025-01-29,23:49,Zaitoon,Paneer Paratha Roll,1.0,500.0
+11749,2025-01-29,16:57,New Chennai Durbar,Chettinad Chickez,2.0,700.0
+11750,INVALID_DATE,22:29,New Chennai Durbar,Chicken Fry,,350.0
+11751,2025-01-29,23:38,Zaitoon,Fish Lahori,16.0,1000.0
+11752,2025-01-29,12:20,Zaitoon,Thoum Garlic Paste (Smallx,2.0,
+11753,2025-01-29,19:46,Zaitoon,Baby corn Manchurian (Gravy),1.0,500.0
+11754,2025-01-29,11:08,Zaitoon,Orange Juice,1.0,500.0
+11755,2025-01-29,23:18,Zaitoon,Mutton Rogan Josh,2.0,1000.0
+11756,2025-01-29,22:26,New Chennai Durbar,Chilli Chicken Gravx,1.0,350.0
+11757,2025-01-30,12:22,New Chennai Durbar,Chilli Fish Gravy,1.0,350.0
+11758,2025-01-30,13:16,Zaitoon,Chicken Dejaj Honey Kebab,2.0,1000.0
+11759,2025-01-30,22:01,Zaitoon,Zaitoon Special Falooda,1.0,500.0
+11760,2025-01-30,20:02,New Chennai Durbar,Mixed Fried Rice,3.0,1050.0
+11761,2025-01-30,15:50,Zaitoon,Zaitoon Chicken Dry fry,2.0,1000.0
+11762,2025-01-30,23:39,New Chennai Durbar,Dhaniya Chicken Masala,3.0,1050.0
+11763,2025-01-30,21:57,New Chennai Durbar,Tandoori Chicken Full,1.0,
+11764,2025-01-30,14:13,Zaitoon,Mixed Schezwan Fried Rice,2.0,
+11765,2025-01-30,20:53,New Chennai Durbar,Chicken Manchurian Gravy,2.0,
+11766,2025-01-30,20:37,Zaitoon,Chicken Dejaj Tawas Roll,3.0,
+11767,2025-01-30,15:14,Zaitoon,Chicken Alfaham Dajaj (Full)(8 Pcs),1.0,500.0
+11768,2025-01-30,22:18,Zaitoon,Lamb Oyster Crispy (Dry),3.0,
+11769,2025-01-30,23:07,Zaitoon,Zaitoon Special Milkshake,1.0,500.0
+11770,2025-01-30,20:55,New Chennai Durbar,Mushroom Babycorn,6.0,350.0
+11771,2025-01-30,22:28,Zaitoon,Aloo Paratha,2.0,1000.0
+11772,2025-01-30,13:29,New Chennai Durbar,Dharbar Spl Mutton Masala,1.0,350.0
+11773,2025-01-30,19:57,Zaitoon,Green Salad (Half),18.0,1500.0
+11774,2025-01-30,23:36,Zaitoon,Prawns Roasy,1.0,500.0
+11775,2025-01-30,20:59,Zaitoon,Mixed  Raita,1.0,500.0
+11776,2025-01-30,20:09,New Chennai Durbar,Butter Kulcha,,350.0
+11777,INVALID_DATE,22:30,Zaitoon,Chicken Queso Stuffing Dejaj (7 pcs),1.0,500.0
+11778,2025-01-30,12:16,Zaitoon,Veg Pulao,1.0,500.0
+11779,2025-01-30,13:42,New Chennai Durbar,Garlic Prawn Gravy,1.0,350.0
+11780,2025-01-30,14:35,Zaitoon,Dal Tadka,,1500.0
+11781,2025-01-30,23:05,Zaitoon,Fresh Lime Juice,1.0,500.0
+11782,2025-01-30,13:45,New Chennai Durbar,Mutton Biriyani Spl,3.0,1050.0
+11783,2025-01-30,11:56,Zaitoon,Steamed Rice (Basmati),1.0,500.0
+11784,INVALID_DATE,15:08,New Chennai Durbar,Salt & Pepper Chicken,2.0,700.0
+11785,2025-01-30,15:37,New Chennai Durbar,Garlic Fish Gravy,3.0,
+11786,2025-01-30,13:03,Zaitoon,Chicken Reshmi Kebab (8pcs),2.0,1000.0
+11787,2025-01-30,16:00,Zaitoon,Rose Falooda,2.0,1000.0
+11788,2025-01-30,11:39,New Chennai Durbar,Salt & Pepper Chicken,2.0,700.0
+11789,2025-01-30,13:00,Zaitoon,Paneer Tikka (8pcs),1.0,500.0
+11790,2025-01-30,14:51,New Chennai Durbar,Fish Masala,1.0,350.0
+11791,2025-01-30,21:04,New Chennai Durbar,Kuboox,1.0,350.0
+11792,2025-01-30,23:19,New Chennai Durbar,Prawn Manchurian Gravy,2.0,700.0
+11793,INVALID_DATE,14:01,New Chennai Durbar,Mexican Shar Roll,,700.0
+11794,INVALID_DATE,13:10,New Chennai Durbar,Jaipuri Veg Masala,1.0,
+11795,INVALID_DATE,16:34,Zaitoon,Mango Ice cream,1.0,500.0
+11796,2025-01-30,23:12,Zaitoon,Chicken Pepper Masala,1.0,500.0
+11797,2025-01-30,21:32,Zaitoon,Paneer Fried Ricy,1.0,
+11798,2025-01-30,12:31,Zaitoon,Chicken Alfaham Dajaj (Full)(8 Pcs),2.0,
+11799,2025-01-30,23:00,New Chennai Durbar,Dharbar Spl Mutton Masala,1.0,
+11800,2025-01-30,21:20,New Chennai Durbar,Babycorn Masala,2.0,700.0
+11801,2025-01-30,11:55,New Chennai Durbar,Garlic Fish Gravz,3.0,1050.0
+11802,2025-01-30,15:23,New Chennai Durbar,Paneer Tikkz,1.0,
+11803,2025-01-30,13:24,New Chennai Durbar,Chicken Pepper Fry,1.0,350.0
+11804,2025-01-30,21:18,New Chennai Durbar,Aloomattar,,1050.0
+11805,2025-01-30,22:42,Zaitoon,Chicken Green Pepper Barbeque(Full)(8 Pcsx,7.0,500.0
+11806,2025-01-30,12:21,Zaitoon,Grilled Mushroom,2.0,
+11807,INVALID_DATE,11:01,New Chennai Durbar,Paneer Baby Corn Chilli,1.0,350.0
+11808,2025-01-30,11:27,New Chennai Durbar,Gobi Manchurian,2.0,
+11809,2025-01-30,23:19,New Chennai Durbar,Garlic Chicken Gravy,2.0,700.0
+11810,2025-01-30,14:31,Zaitoon,Tandoori Chicken (Half)-4 pcs,1.0,
+11811,2025-01-30,14:13,Zaitoon,Baby corn Manchurian (Gravy),,500.0
+11812,2025-01-31,22:46,Zaitoon,Cauliflower Manchurian (Gravyz,1.0,500.0
+11813,2025-01-31,11:20,Zaitoon,Cauliflower Chilli Gravy,2.0,1000.0
+11814,2025-01-31,19:02,New Chennai Durbar,Ginger Chicken Gravy,1.0,
+11815,2025-01-31,15:19,Zaitoon,Prawn Pepper Masalx,3.0,1500.0
+11816,2025-01-31,21:06,New Chennai Durbar,Malabar Prawn Curry,3.0,
+11817,2025-01-31,11:26,Zaitoon,Masala Papad,1.0,500.0
+11818,2025-01-31,11:40,New Chennai Durbar,Schezwan Fish Fried Rice,,
+11819,2025-01-31,12:36,New Chennai Durbar,Schezwan Mutton Noodles,,350.0
+11820,2025-01-31,23:17,New Chennai Durbar,Schezwan Fish Noodles,2.0,700.0
+11821,2025-01-31,15:11,New Chennai Durbar,Chicken Pepper Soup,1.0,350.0
+11822,2025-01-31,11:37,Zaitoon,Prawn Rubian Clope Maklz,3.0,1500.0
+11823,2025-01-31,23:48,New Chennai Durbar,Schezwan Veg Mix Fried Ricz,1.0,350.0
+11824,2025-01-31,13:27,New Chennai Durbar,Shawarma Plate,2.0,700.0
+11825,2025-01-31,22:30,Zaitoon,Strawberry Juicz,1.0,500.0
+11826,2025-01-31,20:48,Zaitoon,Chicken Tikka Platter,2.0,1000.0
+11827,2025-01-31,19:03,Zaitoon,Omelette,1.0,500.0
+11828,2025-01-31,11:58,Zaitoon,Virgin Mojito,18.0,1500.0
+11829,2025-01-31,16:47,New Chennai Durbar,Mushroom Do Pyaz,1.0,350.0
+11830,2025-01-31,22:33,Zaitoon,Tandoori Roti,1.0,500.0
+11831,2025-01-31,12:57,Zaitoon,Fish Chilli (Dry),1.0,500.0
+11832,2025-01-31,21:55,Zaitoon,Aloo Gobi Tandoori,2.0,1000.0
+11833,2025-01-31,21:05,Zaitoon,Thoum Garlic Paste (Small),1.0,
+11834,2025-01-31,23:52,New Chennai Durbar,Egg Manchurian Gravy,8.0,350.0
+11835,2025-01-31,14:07,Zaitoon,Paneer Butter Masala,3.0,
+11836,2025-01-31,23:05,New Chennai Durbar,Veg Fried Rice,2.0,700.0
+11837,2025-01-31,14:41,Zaitoon,Lime Mint Cooler,2.0,1000.0
+11838,2025-01-31,11:40,New Chennai Durbar,Chicken 65 Boneless (8 Pcs),2.0,700.0
+11839,2025-01-31,22:56,New Chennai Durbar,Green Peas Masala,1.0,
+11840,2025-01-31,16:35,Zaitoon,Chicken Masala,2.0,1000.0
+11841,INVALID_DATE,21:28,Zaitoon,Crab Lollipop (6 Pcs),3.0,1500.0
+11842,2025-01-31,21:29,Zaitoon,Apple Cream,2.0,1000.0
+11843,2025-01-31,16:29,Zaitoon,Paneer Kadai Masala,3.0,
+11844,2025-01-31,20:34,Zaitoon,Prawns Salt & Pepper (Dry),1.0,500.0
+11845,2025-01-31,14:23,New Chennai Durbar,Prawn Manchurian Gravy,,350.0
+11846,2025-01-31,20:30,New Chennai Durbar,Mutton Rogan Josh,1.0,350.0
+11847,2025-01-31,22:00,New Chennai Durbar,Garlic Chickey,1.0,350.0
+11848,2025-01-31,16:31,New Chennai Durbar,Kulcha,2.0,
+11849,2025-01-31,11:22,New Chennai Durbar,Egg Omelette,,
+11850,2025-01-31,19:40,Zaitoon,Fish Manchurian (Gravyy,,500.0
+11851,2025-01-31,13:50,New Chennai Durbar,Chicken Sheekebab,1.0,350.0
+11852,2025-01-31,22:39,Zaitoon,Chicken Alfaham Dajaj (Full)(8 Pcs),,1000.0
+11853,2025-01-31,12:55,Zaitoon,Chicken Tikka (8pcsy,2.0,1000.0
+11854,2025-01-31,21:35,New Chennai Durbar,Green Peas Masaly,1.0,350.0
+11855,2025-02-01,12:06,New Chennai Durbar,Paneer Manchurian,1.0,350.0
+11856,2025-02-01,20:47,Zaitoon,Moroccan Chicken Bbq (Quarter Piece),1.0,500.0
+11857,2025-02-01,20:18,New Chennai Durbar,Tandoori Chicken Half,2.0,700.0
+11858,2025-02-01,16:14,Zaitoon,Zaitoon Special Salad,2.0,
+11859,2025-02-01,19:55,Zaitoon,Chicken Tikka (8pcs),,
+11860,2025-02-01,21:24,Zaitoon,Hummus (Largex,2.0,1000.0
+11861,2025-02-01,16:35,Zaitoon,Apple Juice,1.0,500.0
+11862,2025-02-01,22:30,Zaitoon,Mutton Pepper Masalx,1.0,500.0
+11863,2025-02-01,16:38,Zaitoon,Naan,1.0,500.0
+11864,2025-02-01,20:47,New Chennai Durbar,Mutton Pepper Souz,1.0,350.0
+11865,INVALID_DATE,21:49,New Chennai Durbar,Garlic Naan,1.0,350.0
+11866,2025-02-01,19:36,Zaitoon,Pepper Chilli Prawns (Dry),5.0,
+11867,2025-02-01,14:22,New Chennai Durbar,Murugu Dam Handz,2.0,700.0
+11868,2025-02-01,12:36,New Chennai Durbar,Garlic Naan,1.0,350.0
+11869,2025-02-01,22:55,New Chennai Durbar,Paneer Manchurian Gravy,2.0,700.0
+11870,2025-02-01,23:20,New Chennai Durbar,Schezwan Mushroom Noodles,1.0,350.0
+11871,INVALID_DATE,23:09,Zaitoon,Mutton Laham Tawas Roll,,500.0
+11872,2025-02-01,19:11,New Chennai Durbar,Schezwan Veg Noodles,1.0,350.0
+11873,2025-02-01,22:57,New Chennai Durbar,Pudhin Paneer Tikka,1.0,350.0
+11874,2025-02-01,11:39,New Chennai Durbar,Chilli Paneer,,350.0
+11875,2025-02-01,15:18,New Chennai Durbar,Chicken Hakka Noodlex,1.0,
+11876,2025-02-01,13:28,New Chennai Durbar,Punjab Khaju Chicken Masala,2.0,700.0
+11877,2025-02-01,23:05,New Chennai Durbar,Paneer Masala,1.0,350.0
+11878,2025-02-01,20:12,Zaitoon,Prawns 65,2.0,1000.0
+11879,2025-02-01,22:45,New Chennai Durbar,Chicken Mughalal,3.0,1050.0
+11880,2025-02-01,11:43,New Chennai Durbar,Gobi Noodles,1.0,350.0
+11881,2025-02-01,20:33,New Chennai Durbar,Crispy Fried Winglest,2.0,700.0
+11882,2025-02-01,15:31,Zaitoon,Dry Fruit Cream,1.0,500.0
+11883,2025-02-01,21:40,Zaitoon,Tawa Mushakkal,2.0,
+11884,2025-02-01,19:52,Zaitoon,Chicken Tikka (8pcs),1.0,500.0
+11885,2025-02-01,20:23,New Chennai Durbar,Paneer Butter Masala,,350.0
+11886,2025-02-01,13:21,Zaitoon,Black Pepper Chicken (Gravy),,1500.0
+11887,2025-02-01,22:39,New Chennai Durbar,Veg Chinese Chopesx,3.0,1050.0
+11888,2025-02-01,13:02,New Chennai Durbar,Prawn Do Pyaza,2.0,
+11889,2025-02-01,11:52,Zaitoon,Blue Curacao Mojito,2.0,1000.0
+11890,2025-02-01,14:46,Zaitoon,Chicken Green Pepper Barbeque(Full)(8 Pcs),1.0,500.0
+11891,2025-02-01,22:25,New Chennai Durbar,Veg Hakka Noodles,1.0,350.0
+11892,INVALID_DATE,19:23,Zaitoon,Rose Falooda,2.0,1000.0
+11893,2025-02-01,21:10,Zaitoon,Afghani Barbeque Chicken (Quarter Piece),2.0,1000.0
+11894,2025-02-01,23:20,Zaitoon,Aloo Kulcha,,
+11895,2025-02-01,14:56,Zaitoon,Chicken Noodles,3.0,1500.0
+11896,2025-02-01,19:49,Zaitoon,Plain Papad,,
+11897,2025-02-01,13:24,New Chennai Durbar,Aloo Poratta,2.0,
+11898,2025-02-01,23:04,New Chennai Durbar,Chicken Noodles,3.0,1050.0
+11899,2025-02-01,15:53,New Chennai Durbar,Schezwan Egg Fried Rice,,350.0
+11900,2025-02-01,12:07,New Chennai Durbar,Babycorn Manchurian Gravy,2.0,700.0
+11901,2025-02-01,13:35,New Chennai Durbar,Butter Chicken,2.0,700.0
+11902,2025-02-01,13:22,Zaitoon,Caltex Special,1.0,500.0
+11903,2025-02-01,22:18,Zaitoon,Dry Fruits Milkshake,1.0,
+11904,2025-02-01,21:54,New Chennai Durbar,Chicken Patialx,1.0,350.0
+11905,2025-02-01,22:12,Zaitoon,Chicken Rogan Josh,,500.0
+11906,2025-02-01,20:57,Zaitoon,Tandoori Rogan Murgh (8pcs),,
+11907,INVALID_DATE,16:14,New Chennai Durbar,Sesame Chicken,3.0,1050.0
+11908,2025-02-01,22:53,New Chennai Durbar,Chicken Pulao,1.0,350.0
+11909,INVALID_DATE,16:34,Zaitoon,Fish Samak Clope Makli,2.0,1000.0
+11910,2025-02-01,14:45,Zaitoon,Fish Tawa Masala,3.0,1500.0
+11911,2025-02-01,23:54,New Chennai Durbar,Chicken 65 Boneless (8 Pcs),5.0,350.0
+11912,2025-02-01,20:45,New Chennai Durbar,Paneer Labaday,3.0,
+11913,2025-02-01,19:35,Zaitoon,Chicken Kizhi Paratha,3.0,1500.0
+11914,2025-02-01,12:52,Zaitoon,Hummus Falafel,2.0,1000.0
+11915,2025-02-01,22:35,New Chennai Durbar,Andhra Chicken Masala,1.0,350.0
+11916,2025-02-01,11:21,New Chennai Durbar,Egg Bhurji,3.0,1050.0
+11917,2025-02-02,14:25,Zaitoon,Laccha Paratha,1.0,500.0
+11918,2025-02-02,22:37,New Chennai Durbar,Mixed Noodles,21.0,1050.0
+11919,INVALID_DATE,11:34,New Chennai Durbar,Chicken Patiala,3.0,1050.0
+11920,2025-02-02,21:20,Zaitoon,Aloo Gobi,1.0,500.0
+11921,2025-02-02,23:53,Zaitoon,Chicken Aftabi,3.0,1500.0
+11922,2025-02-02,14:49,New Chennai Durbar,Crispy Veg,2.0,700.0
+11923,2025-02-02,20:30,Zaitoon,Mushroom Tikka,2.0,1000.0
+11924,2025-02-02,23:03,New Chennai Durbar,Prawn Chettinadu,3.0,1050.0
+11925,2025-02-02,19:06,Zaitoon,Chicken Clope Meshwi,1.0,500.0
+11926,2025-02-02,12:36,Zaitoon,Naan,3.0,1500.0
+11927,2025-02-02,13:48,New Chennai Durbar,Schezwan Fish Fried Rice,1.0,350.0
+11928,2025-02-02,20:28,Zaitoon,Fish Tikka (8pcs),6.0,500.0
+11929,2025-02-02,20:04,New Chennai Durbar,Prawnpepper Fry,1.0,350.0
+11930,2025-02-02,13:33,New Chennai Durbar,Afghani Paneer Tikka,,
+11931,2025-02-02,23:02,Zaitoon,Afghani Barbeque Chicken (Full)(8 Pcs),1.0,500.0
+11932,2025-02-02,22:41,New Chennai Durbar,Schezwan Veg Mix Fried Rice,,350.0
+11933,2025-02-02,21:23,Zaitoon,Egg Biryanx,,1000.0
+11934,2025-02-02,15:08,New Chennai Durbar,Schezwan Gobi Noodlex,1.0,350.0
+11935,INVALID_DATE,22:17,New Chennai Durbar,Cream Of Veg Soup,7.0,350.0
+11936,2025-02-02,20:51,Zaitoon,Prawn Pepper Masalx,,1000.0
+11937,2025-02-02,22:33,New Chennai Durbar,Mushroom Babycorn Gravy,2.0,700.0
+11938,2025-02-02,15:19,New Chennai Durbar,Prawn Manchurian,,700.0
+11939,2025-02-02,22:07,New Chennai Durbar,Dal Fry,2.0,700.0
+11940,INVALID_DATE,13:29,New Chennai Durbar,Veg Pulao,3.0,1050.0
+11941,2025-02-02,20:16,Zaitoon,Butter Garlic Prawns (Dry),2.0,1000.0
+11942,2025-02-02,23:13,Zaitoon,Chicken Pudina Tikka (8pcs),1.0,500.0
+11943,INVALID_DATE,12:37,Zaitoon,Paneer Paratha Roll,1.0,500.0
+11944,2025-02-02,14:23,New Chennai Durbar,Chicken Pepper Souy,2.0,700.0
+11945,2025-02-02,16:39,New Chennai Durbar,Mushroom Noodles,1.0,350.0
+11946,2025-02-02,21:05,Zaitoon,Chicken Methi,1.0,500.0
+11947,2025-02-02,20:10,New Chennai Durbar,Chicken Pepper Fry,1.0,350.0
+11948,2025-02-02,22:27,Zaitoon,Fish Biryani,1.0,500.0
+11949,2025-02-02,22:16,Zaitoon,Prawns Manchurian (Dry),1.0,500.0
+11950,2025-02-02,23:18,Zaitoon,Kerala Paratha,,1000.0
+11951,2025-02-02,22:35,Zaitoon,Mango Juice,1.0,
+11952,2025-02-02,13:11,Zaitoon,Grill Chicken Mayonnaise Salad,2.0,1000.0
+11953,2025-02-02,16:00,New Chennai Durbar,Egg Noodlez,1.0,350.0
+11954,2025-02-02,15:36,New Chennai Durbar,Kubooy,3.0,
+11955,2025-02-02,19:31,New Chennai Durbar,Paneer Mushroom Masala,1.0,350.0
+11956,INVALID_DATE,22:25,Zaitoon,Mutton Nalli Soup,,1000.0
+11957,2025-02-02,14:27,Zaitoon,Chicken Kalimirchi Kebab,1.0,500.0
+11958,2025-02-02,15:01,New Chennai Durbar,Chicken Winglets Sauce,2.0,
+11959,2025-02-02,13:47,New Chennai Durbar,Egg Kothu Porotta,1.0,
+11960,2025-02-02,15:27,Zaitoon,Green Salad (Full),3.0,1500.0
+11961,2025-02-02,20:24,New Chennai Durbar,Mexican Shar Platx,,350.0
+11962,2025-02-02,11:38,New Chennai Durbar,Mutton Mughalai,1.0,350.0
+11963,2025-02-02,20:11,New Chennai Durbar,Paneer Masala,2.0,700.0
+11964,2025-02-02,13:17,New Chennai Durbar,Dal Tadky,3.0,1050.0
+11965,2025-02-02,11:32,Zaitoon,Prawns Fried Rice,,500.0
+11966,2025-02-02,11:07,New Chennai Durbar,Veg Masala,,
+11967,2025-02-02,16:01,New Chennai Durbar,Shanghai Veg Ricx,2.0,700.0
+11968,2025-02-02,22:48,Zaitoon,Prawns Manchurian (Dry),1.0,
+11969,2025-02-02,11:48,Zaitoon,Thoum Garlic Paste (Small),2.0,1000.0
+11970,2025-02-02,23:40,New Chennai Durbar,Paneer Mushroom Masalx,1.0,350.0
+11971,2025-02-02,22:05,Zaitoon,Prawn Pepper Masala,2.0,1000.0
+11972,2025-02-02,21:37,Zaitoon,Olive Mixed Fired ricz,1.0,
+11973,2025-02-02,22:00,New Chennai Durbar,Egg Chilli Dry,1.0,350.0
+11974,2025-02-02,19:16,New Chennai Durbar,Schezwan Paneer Noodles,12.0,700.0
+11975,2025-02-02,12:24,Zaitoon,Tandoori Veg Platter (Half),1.0,500.0
+11976,2025-02-02,23:09,Zaitoon,Chicken Green Pepper Barbeque(Full)(8 Pcs),1.0,500.0
+11977,2025-02-02,23:48,Zaitoon,Passion Fruit Mojitz,1.0,500.0
+11978,2025-02-02,23:28,Zaitoon,Moroccan Chicken Bbq (Full)(8 Pcs),3.0,1500.0
+11979,2025-02-02,15:19,Zaitoon,Chicken Green Pepper Barbeque(Full)(8 Pcs),1.0,500.0
+11980,2025-02-02,22:51,New Chennai Durbar,Veg Noodles,1.0,350.0
+11981,2025-02-02,20:33,New Chennai Durbar,Fish Masala,2.0,700.0
+11982,2025-02-02,23:23,New Chennai Durbar,Mushroom Frx,2.0,700.0
+11983,2025-02-02,22:37,New Chennai Durbar,Mushroom 6y,1.0,350.0
+11984,2025-02-02,16:18,New Chennai Durbar,Chicken Pepper Masala,1.0,350.0
+11985,INVALID_DATE,23:14,New Chennai Durbar,Egg Chilli Drz,2.0,700.0
+11986,2025-02-02,11:44,Zaitoon,Zaitoon Special Tandoori Chicken (Fullz,1.0,500.0
+11987,2025-02-02,12:26,Zaitoon,Prawns Salt & Pepper (Dry),1.0,500.0
+11988,2025-02-02,14:38,Zaitoon,Chicken Dejaj Irani Tikki (7 pcsx,2.0,
+11989,2025-02-02,13:25,New Chennai Durbar,Mutton Mughalai,,350.0
+11990,2025-02-03,16:03,New Chennai Durbar,Veg Noodlex,2.0,700.0
+11991,2025-02-03,19:07,New Chennai Durbar,Chilli Chicken Gravy,2.0,700.0
+11992,2025-02-03,22:16,New Chennai Durbar,Mushroom Noodles,,350.0
+11993,2025-02-03,14:50,Zaitoon,Water Melon Mojito,1.0,500.0
+11994,INVALID_DATE,15:08,New Chennai Durbar,Paneer Mushroom Masalx,,700.0
+11995,2025-02-03,12:23,Zaitoon,Omelette,,
+11996,2025-02-03,12:34,New Chennai Durbar,Babycorn Mushroom Masala,3.0,1050.0
+11997,2025-02-03,12:16,Zaitoon,Dry Fruits Milkshake,2.0,1000.0
+11998,2025-02-03,16:47,New Chennai Durbar,Tandoori Poratta,1.0,350.0
+11999,2025-02-03,19:09,Zaitoon,Chicken 65 (Boneless) (8 pcs),1.0,
+12000,2025-02-03,13:46,New Chennai Durbar,Bbq Chicken (Halfx,1.0,350.0
+12001,2025-02-03,23:26,Zaitoon,Chicken Manchurian (Gravy),1.0,500.0
+12002,2025-02-03,19:30,New Chennai Durbar,Mutton Fried Rice,1.0,350.0
+12003,2025-02-03,16:32,Zaitoon,Chicken Mexican Dejaj meshwy (),3.0,1500.0
+12004,2025-02-03,20:49,Zaitoon,Fish Tikka (8pcs),1.0,500.0
+12005,2025-02-03,21:19,Zaitoon,Mutton Laham Irani Tikki  (7 pcsz,2.0,1000.0
+12006,2025-02-03,19:04,Zaitoon,Grill Chicken Mayonnaise Salad,1.0,500.0
+12007,2025-02-03,12:11,New Chennai Durbar,Mutton Pepper Masala,3.0,1050.0
+12008,2025-02-03,21:22,New Chennai Durbar,Veg America Chopsey,1.0,350.0
+12009,2025-02-03,13:56,New Chennai Durbar,Schezwan Egg Fried Rice,,350.0
+12010,2025-02-03,19:31,New Chennai Durbar,Chicken Fry,,
+12011,2025-02-03,19:05,Zaitoon,Fattoush Salad,,
+12012,2025-02-03,22:55,Zaitoon,Chicken Sabanekh Dejaj Tikki (7 pcs),2.0,1000.0
+12013,2025-02-03,15:53,New Chennai Durbar,Spl Shar Plate,2.0,700.0
+12014,2025-02-03,23:35,New Chennai Durbar,Singapuri Chicken Gravy,3.0,1050.0
+12015,2025-02-03,11:12,Zaitoon,Falafel Roly,2.0,1000.0
+12016,2025-02-03,23:01,New Chennai Durbar,Mushroom Manchurian,2.0,700.0
+12017,2025-02-03,23:58,New Chennai Durbar,Kashmiri Pulao,1.0,350.0
+12018,2025-02-03,19:52,Zaitoon,Chicken Dum Biryani,,500.0
+12019,2025-02-03,20:54,New Chennai Durbar,Kerala Fish Masala,2.0,
+12020,2025-02-03,20:55,New Chennai Durbar,Aloo Capsicum,,700.0
+12021,INVALID_DATE,20:03,Zaitoon,Prawns Schezwan Noodle,18.0,1500.0
+12022,2025-02-03,14:17,New Chennai Durbar,Babycorn Chilli,1.0,
+12023,2025-02-03,23:57,Zaitoon,Mutton Laham Meshwi,1.0,500.0
+12024,2025-02-03,22:06,Zaitoon,Cheesy Kunafa,2.0,1000.0
+12025,2025-02-03,23:24,New Chennai Durbar,Cream Of Chicken Soup,1.0,350.0
+12026,2025-02-03,11:03,New Chennai Durbar,Mushroom Soup,3.0,1050.0
+12027,INVALID_DATE,20:27,Zaitoon,Butter Chicken Masaly,3.0,1500.0
+12028,2025-02-03,22:42,New Chennai Durbar,Veg Fried Rice,3.0,1050.0
+12029,2025-02-03,16:09,Zaitoon,Chicken Clope Meshwi,1.0,500.0
+12030,2025-02-03,11:08,New Chennai Durbar,Chicken Do Pyaza,1.0,350.0
+12031,2025-02-03,22:13,Zaitoon,Mutton Kadai,2.0,
+12032,INVALID_DATE,19:45,New Chennai Durbar,Chicken Keema Kulcha,3.0,1050.0
+12033,2025-02-03,13:38,New Chennai Durbar,Fish Biriyani,1.0,350.0
+12034,2025-02-03,14:52,New Chennai Durbar,Chicken Mughalal,1.0,
+12035,2025-02-03,14:38,Zaitoon,Veg Schezwan Fried Rice,1.0,500.0
+12036,2025-02-03,19:27,New Chennai Durbar,Chicken Winglets Sauce,1.0,350.0
+12037,2025-02-03,21:13,New Chennai Durbar,Hot&Sour Chicken Soup,1.0,350.0
+12038,INVALID_DATE,13:11,Zaitoon,Cauliflower Chilli (Dry),1.0,500.0
+12039,2025-02-04,23:16,Zaitoon,Chicken Kozi Dajaj,1.0,500.0
+12040,2025-02-04,16:08,New Chennai Durbar,Black Winglet Saucz,1.0,350.0
+12041,2025-02-04,21:17,New Chennai Durbar,Dharbar Spl Chicken,8.0,700.0
+12042,2025-02-04,20:14,Zaitoon,Papaya Juice,1.0,500.0
+12043,INVALID_DATE,19:55,New Chennai Durbar,Chilli Prawn Gravz,5.0,350.0
+12044,2025-02-04,20:35,Zaitoon,Crab Pepper Fry,,
+12045,2025-02-04,12:07,New Chennai Durbar,Butter Chicken,3.0,1050.0
+12046,2025-02-04,23:55,Zaitoon,Chicken Queso Stuffing Dejaj (7 pcsy,1.0,500.0
+12047,INVALID_DATE,22:28,New Chennai Durbar,Fulka,3.0,1050.0
+12048,INVALID_DATE,20:58,New Chennai Durbar,Manchow Chicken Souy,1.0,350.0
+12049,2025-02-04,14:35,New Chennai Durbar,Gobi Masala,1.0,350.0
+12050,2025-02-04,21:48,Zaitoon,Bucket Biryani-Chicken (Medium),1.0,500.0
+12051,2025-02-04,15:54,New Chennai Durbar,Mushroom Fry,1.0,
+12052,2025-02-04,22:34,New Chennai Durbar,Prawn Salt & Peppez,1.0,350.0
+12053,2025-02-04,22:08,Zaitoon,Darjeeling Salay,2.0,1000.0
+12054,2025-02-04,11:03,New Chennai Durbar,Chicken Tikka (6 Ps),3.0,1050.0
+12055,2025-02-04,16:12,Zaitoon,Bucket Biryani-Chicken (Large),1.0,500.0
+12056,2025-02-04,22:24,Zaitoon,Olive Mixed Fired rice,1.0,500.0
+12057,INVALID_DATE,19:18,Zaitoon,Lamb Dry Fry Chilli (Dry),1.0,500.0
+12058,2025-02-04,20:02,New Chennai Durbar,Gobi 65,3.0,1050.0
+12059,2025-02-04,21:32,Zaitoon,Strawberry Fruit Cream,2.0,1000.0
+12060,2025-02-04,20:26,New Chennai Durbar,Chicken Mughal Biriyany,1.0,350.0
+12061,2025-02-04,21:25,Zaitoon,Black Lad Ice creax,1.0,500.0
+12062,2025-02-04,19:12,New Chennai Durbar,Paneer Do Pyaza,2.0,700.0
+12063,2025-02-04,14:46,New Chennai Durbar,Veg America Chopsey,1.0,
+12064,INVALID_DATE,11:29,New Chennai Durbar,Garlic Chicken Gravy,2.0,700.0
+12065,INVALID_DATE,22:27,Zaitoon,Mutton Kizhi Parathz,2.0,1000.0
+12066,2025-02-04,20:24,Zaitoon,BBQ Chicken 4 in 1 Combo,2.0,1000.0
+12067,2025-02-04,23:45,Zaitoon,Mutton Kozi Laham,1.0,500.0
+12068,2025-02-04,15:43,Zaitoon,Cauliflower Manchurian (Gravyz,2.0,1000.0
+12069,2025-02-04,21:13,Zaitoon,Ghee Ricy,1.0,500.0
+12070,2025-02-04,23:55,New Chennai Durbar,Veg Fried Rice,,
+12071,2025-02-04,20:52,New Chennai Durbar,Mushroom Babycorn Gravy,2.0,
+12072,2025-02-04,12:05,New Chennai Durbar,Chilli Coriander Veg Soup,2.0,700.0
+12073,2025-02-04,16:45,New Chennai Durbar,Egg Bhurji,2.0,700.0
+12074,2025-02-04,19:42,Zaitoon,Chicken Egyptian Barbeque (Full)(8 Pcs),,
+12075,2025-02-04,13:06,Zaitoon,Kozi Ricy,,500.0
+12076,2025-02-04,23:26,New Chennai Durbar,Schezwan Chicken Fried Rice,2.0,
+12077,2025-02-04,11:34,New Chennai Durbar,Chicken Mughalal,2.0,
+12078,2025-02-05,21:10,Zaitoon,Kiwi Juice,1.0,500.0
+12079,2025-02-05,23:04,Zaitoon,Paneer Paratha Roll,2.0,1000.0
+12080,2025-02-05,13:56,New Chennai Durbar,Bengali Fish Masalx,2.0,700.0
+12081,2025-02-05,13:48,Zaitoon,Black currant Ice cream,2.0,1000.0
+12082,2025-02-05,21:30,Zaitoon,Special Tawa Platter (Half),2.0,1000.0
+12083,2025-02-05,22:04,Zaitoon,Chicken Seekh Kebab (8pcs),15.0,1500.0
+12084,2025-02-05,20:07,New Chennai Durbar,Mutton Pepper Frx,1.0,
+12085,INVALID_DATE,23:56,New Chennai Durbar,Jaipuri Veg Masala,,1050.0
+12086,INVALID_DATE,20:14,Zaitoon,Chicken Manchurian (Dry),5.0,
+12087,2025-02-05,19:53,New Chennai Durbar,Prawn Manchurian,2.0,700.0
+12088,2025-02-05,11:34,Zaitoon,Chicken Tikka Plattex,2.0,
+12089,2025-02-05,22:39,Zaitoon,Strawberry Milkshake,1.0,500.0
+12090,INVALID_DATE,20:34,Zaitoon,Pista Ice cream,1.0,500.0
+12091,INVALID_DATE,22:41,Zaitoon,Chicken Reshmi Kebab (8pcsy,2.0,1000.0
+12092,2025-02-05,16:50,Zaitoon,Butterscotch Ice cream,2.0,1000.0
+12093,2025-02-05,20:16,Zaitoon,Sweet Lime Juice (Mosambiz,1.0,500.0
+12094,2025-02-05,21:21,Zaitoon,Curd Rice,2.0,1000.0
+12095,2025-02-05,19:25,Zaitoon,Veg Manchow Soup,1.0,500.0
+12096,2025-02-05,19:10,Zaitoon,Assorted Roti Basket,2.0,1000.0
+12097,2025-02-05,23:13,New Chennai Durbar,Chettinad Chicken,1.0,350.0
+12098,2025-02-05,22:54,New Chennai Durbar,Schezwan Chicken Gravy,,1050.0
+12099,2025-02-05,19:55,New Chennai Durbar,Chilli Prawn,,700.0
+12100,2025-02-05,13:37,Zaitoon,Crab Lollipop (6 Pcs),1.0,500.0
+12101,2025-02-05,22:37,New Chennai Durbar,Manchow Veg Soup,,350.0
+12102,2025-02-05,20:22,New Chennai Durbar,Shawarma Roolz,1.0,350.0
+12103,2025-02-05,21:31,Zaitoon,Strawberry Mojito,3.0,1500.0
+12104,2025-02-05,21:50,New Chennai Durbar,Shanghai Chicken Fried Rice,,
+12105,2025-02-05,19:04,Zaitoon,Mutton Seekh Kebab (8pcs),2.0,1000.0
+12106,2025-02-05,20:22,New Chennai Durbar,Mutton Fried Ricx,,350.0
+12107,2025-02-05,23:52,Zaitoon,Mutton Rogan Josh,1.0,
+12108,2025-02-05,16:38,Zaitoon,Mixed Schezwan Noodley,1.0,500.0
+12109,2025-02-05,20:25,New Chennai Durbar,Cream Of Mushroom Soup,1.0,350.0
+12110,2025-02-05,21:21,New Chennai Durbar,Mushroom 65,2.0,
+12111,2025-02-05,16:09,Zaitoon,Chicken Hot & Sour Soup,2.0,1000.0
+12112,2025-02-05,23:38,New Chennai Durbar,Chicken Tikka (6 Psx,2.0,700.0
+12113,2025-02-05,22:42,Zaitoon,Veg Olive Salaz,,500.0
+12114,2025-02-05,19:18,New Chennai Durbar,Schezwan Chicken Fried Rice,1.0,350.0
+12115,2025-02-05,19:28,New Chennai Durbar,Salt & Pepper Chickex,2.0,700.0
+12116,2025-02-05,20:36,New Chennai Durbar,Veg America Chopsex,,
+12117,2025-02-05,20:15,New Chennai Durbar,Schezwan Chicken Gravy,,
+12118,2025-02-05,14:48,New Chennai Durbar,Mushroom Noodles,7.0,
+12119,2025-02-05,22:11,New Chennai Durbar,Punjabi Chicken Masalx,1.0,
+12120,2025-02-05,13:30,Zaitoon,Mutton Bhunx,2.0,1000.0
+12121,2025-02-05,20:17,Zaitoon,Apple Milkshake,1.0,500.0
+12122,2025-02-05,20:12,New Chennai Durbar,Babycorn Chilli Gravy,,350.0
+12123,INVALID_DATE,22:28,New Chennai Durbar,Manchow Veg Soup,,700.0
+12124,2025-02-05,21:25,Zaitoon,Mushroom Chilli (Gravyz,1.0,500.0
+12125,2025-02-05,12:06,Zaitoon,Strawberry Mojito,1.0,500.0
+12126,2025-02-05,22:11,Zaitoon,Chicken Triple Schezwan Fried Rice,3.0,1500.0
+12127,2025-02-05,14:28,Zaitoon,Pudina Naan,2.0,1000.0
+12128,2025-02-05,20:56,New Chennai Durbar,Veg Jalfrezy,2.0,700.0
+12129,2025-02-05,22:24,New Chennai Durbar,Malabar Fish Curry,3.0,
+12130,2025-02-05,22:54,Zaitoon,Grilled Mushroom,1.0,500.0
+12131,2025-02-05,13:38,New Chennai Durbar,Chicken Patiala,1.0,350.0
+12132,2025-02-05,13:07,Zaitoon,Olive Chicken Fried Rice,2.0,1000.0
+12133,2025-02-05,23:44,New Chennai Durbar,Paneer Chettinadu,2.0,700.0
+12134,2025-02-05,21:16,Zaitoon,Mushroom Schezwan Fried Rice,,
+12135,2025-02-05,20:37,New Chennai Durbar,Mutton Fried Ricy,,350.0
+12136,2025-02-05,19:41,Zaitoon,Mutton Nalli Soux,2.0,1000.0
+12137,2025-02-05,14:54,New Chennai Durbar,Chicken 65 Boneless (8 Pcs),,350.0
+12138,2025-02-05,11:08,New Chennai Durbar,Chicken American Chopesy,,700.0
+12139,2025-02-05,11:10,Zaitoon,Boneless BBQ Fisz,3.0,
+12140,2025-02-05,14:36,Zaitoon,Mutton Dum Biryani,,500.0
+12141,2025-02-05,12:44,Zaitoon,Mutton Dum Biryanx,1.0,500.0
+12142,2025-02-05,12:52,Zaitoon,Mushroom Salt & Pepper (Dryx,1.0,500.0
+12143,INVALID_DATE,13:44,Zaitoon,Mutton Pepper Masala,1.0,500.0
+12144,2025-02-05,23:30,New Chennai Durbar,Schezwan Mushroom Fried Ricz,3.0,1050.0
+12145,2025-02-05,14:23,New Chennai Durbar,Chicken Currx,1.0,350.0
+12146,2025-02-05,14:13,New Chennai Durbar,Chicken Tikka (6 Ps),3.0,1050.0
+12147,2025-02-05,21:57,Zaitoon,Crab Soup,1.0,500.0
+12148,2025-02-05,19:03,New Chennai Durbar,Bbq Chicken Full,,700.0
+12149,2025-02-06,23:14,Zaitoon,Cauliflower Chilli (Dry),14.0,
+12150,2025-02-06,20:42,New Chennai Durbar,Steam Rice,,700.0
+12151,2025-02-06,14:00,New Chennai Durbar,Punjab Dum Aloo,3.0,1050.0
+12152,2025-02-06,22:34,Zaitoon,Mushroom Schezwan Fried Rice,1.0,500.0
+12153,2025-02-06,12:11,New Chennai Durbar,Veg Fried Rice,,700.0
+12154,2025-02-06,11:42,Zaitoon,Salted Lime Soda,,1500.0
+12155,2025-02-06,11:38,Zaitoon,Lamb Oyster Crispy (Dry),1.0,500.0
+12156,2025-02-06,14:40,New Chennai Durbar,Tandoori Chicken Half,2.0,700.0
+12157,2025-02-06,22:50,Zaitoon,Crispy Veg (Dry),2.0,1000.0
+12158,2025-02-06,13:47,Zaitoon,Chicken Egyptian Barbeque (Half)(4 Pcs),2.0,
+12159,2025-02-06,20:28,New Chennai Durbar,Schezwan Mutton Noodles,1.0,350.0
+12160,2025-02-06,21:29,Zaitoon,Hummus Falafel,1.0,500.0
+12161,2025-02-06,19:37,New Chennai Durbar,Butter Kulchz,2.0,700.0
+12162,INVALID_DATE,23:56,Zaitoon,Strawberry Mojitz,1.0,500.0
+12163,2025-02-06,20:59,Zaitoon,Veg Schezwan Fried Rice,,1000.0
+12164,2025-02-06,11:51,Zaitoon,Pista Ice cream,,1500.0
+12165,2025-02-06,21:13,Zaitoon,Veg Pulaz,1.0,500.0
+12166,2025-02-06,11:13,New Chennai Durbar,Prawnpepper Fry,2.0,700.0
+12167,2025-02-06,19:42,New Chennai Durbar,Dragon Chicken (8 Pcs),2.0,700.0
+12168,2025-02-06,23:41,New Chennai Durbar,Mutton Pepper Soup,2.0,700.0
+12169,2025-02-06,22:12,Zaitoon,Dragon Prawns (Dry),3.0,1500.0
+12170,2025-02-06,19:21,Zaitoon,Coleslaw Salad,14.0,1000.0
+12171,2025-02-06,15:39,Zaitoon,Prawns Salt & Pepper (Dry),,500.0
+12172,2025-02-06,19:05,New Chennai Durbar,Schezwan Mixed Fried Rice,1.0,350.0
+12173,2025-02-06,21:08,Zaitoon,Chicken Arabian Lollipop (8 PCS),1.0,500.0
+12174,2025-02-06,13:06,New Chennai Durbar,Chilli Gobi Gravy,1.0,350.0
+12175,2025-02-06,19:42,New Chennai Durbar,Veg Hakka Noodles,,1050.0
+12176,2025-02-06,20:43,New Chennai Durbar,Chicken 65 Bone (8 Pcsz,2.0,700.0
+12177,2025-02-06,11:38,Zaitoon,Chicken Methi,2.0,1000.0
+12178,2025-02-06,23:18,New Chennai Durbar,Bbq Chicken Full,2.0,700.0
+12179,2025-02-06,15:16,New Chennai Durbar,Schezwan Veg Fried Rice,1.0,
+12180,2025-02-06,23:32,Zaitoon,Chicken Moroccan Dejaj Meshwy,2.0,1000.0
+12181,2025-02-06,21:23,New Chennai Durbar,Chilli Gobi Gravz,2.0,700.0
+12182,2025-02-06,19:43,New Chennai Durbar,Paneer Mushroom Masala,3.0,1050.0
+12183,2025-02-06,23:59,Zaitoon,Chicken Dejaj Irani Kebab (4 pcs),8.0,500.0
+12184,2025-02-06,20:26,Zaitoon,Grilled Chicken (Full)(8 Pcs),2.0,
+12185,2025-02-06,20:35,New Chennai Durbar,Gobi Manchurian,,
+12186,2025-02-06,21:29,New Chennai Durbar,Mushroom Chettinadu,3.0,1050.0
+12187,2025-02-06,23:36,New Chennai Durbar,Mushroom Masalz,1.0,350.0
+12188,INVALID_DATE,16:34,New Chennai Durbar,Chicken Sheekebay,,350.0
+12189,2025-02-06,15:15,New Chennai Durbar,Garlic Naay,3.0,1050.0
+12190,2025-02-06,19:08,New Chennai Durbar,Shawarma Plate,1.0,350.0
+12191,2025-02-06,15:15,Zaitoon,Zaitoon Special Falooda,1.0,500.0
+12192,2025-02-06,19:08,New Chennai Durbar,Spl Shar Plate,1.0,350.0
+12193,2025-02-06,11:26,Zaitoon,Chicken Hot & Sour Souz,1.0,
+12194,2025-02-06,22:25,Zaitoon,Jughead Special Milkshakz,2.0,1000.0
+12195,2025-02-06,16:12,Zaitoon,Paneer Manchurian (Dry),,500.0
+12196,2025-02-06,12:06,New Chennai Durbar,Kadai Paneex,1.0,350.0
+12197,2025-02-06,16:44,Zaitoon,Bucket Biryani-Mutton (Medium),1.0,500.0
+12198,2025-02-06,19:17,Zaitoon,Chicken Guldasta,,500.0
+12199,2025-02-06,20:47,New Chennai Durbar,Chilli Prawn Gravy,1.0,350.0
+12200,2025-02-06,15:13,Zaitoon,Chicken Dejaj Irani Kebab (4 pcs),1.0,500.0
+12201,2025-02-06,23:37,New Chennai Durbar,Schezwan Egg Noodles,2.0,700.0
+12202,2025-02-06,15:19,Zaitoon,Veg Pulax,2.0,
+12203,2025-02-06,11:56,Zaitoon,Chicken Seekh Kebab (8pcs),3.0,1500.0
+12204,2025-02-06,11:44,New Chennai Durbar,Paneer Butter Masala,4.0,350.0
+12205,2025-02-06,22:50,Zaitoon,Crab Soup,3.0,1500.0
+12206,2025-02-06,20:47,New Chennai Durbar,Chicken Curry,1.0,
+12207,2025-02-06,20:33,New Chennai Durbar,Ginger Chickey,2.0,
+12208,2025-02-06,16:44,New Chennai Durbar,Chilli Mushroom Gravy,,700.0
+12209,2025-02-06,19:45,New Chennai Durbar,Paneer 65,2.0,
+12210,INVALID_DATE,20:59,New Chennai Durbar,Aloomattar,2.0,700.0
+12211,2025-02-06,19:20,New Chennai Durbar,Mutton Rogan Josh,2.0,700.0
+12212,2025-02-06,19:08,New Chennai Durbar,Shawarma Plate,2.0,700.0
+12213,2025-02-06,19:06,Zaitoon,Butter Garlic Prawns (Dry),1.0,500.0
+12214,2025-02-06,15:02,New Chennai Durbar,Aloomattar,1.0,350.0
+12215,2025-02-06,14:12,New Chennai Durbar,Paneer Manchurian,2.0,700.0
+12216,2025-02-06,19:32,Zaitoon,Barbeque Chicken (Quarter Piece),1.0,500.0
+12217,2025-02-06,14:55,New Chennai Durbar,Veg Noodlex,1.0,
+12218,2025-02-07,15:36,Zaitoon,Mushroom Tikkz,1.0,500.0
+12219,2025-02-07,16:25,New Chennai Durbar,Egg Noodles,1.0,350.0
+12220,2025-02-07,12:52,Zaitoon,Chicken Tikka Masala,,500.0
+12221,2025-02-07,19:29,Zaitoon,Veg Green Mint Soup,2.0,1000.0
+12222,2025-02-07,14:35,New Chennai Durbar,Dharbar Spl Mutton Masala,3.0,1050.0
+12223,2025-02-07,13:56,Zaitoon,Paneer Paratha Roll,1.0,500.0
+12224,2025-02-07,11:03,Zaitoon,Orange Juicy,1.0,500.0
+12225,2025-02-07,20:56,Zaitoon,Mutton Keema Paratha,3.0,
+12226,2025-02-07,22:31,Zaitoon,Salted Lime Soda,2.0,1000.0
+12227,2025-02-07,12:32,Zaitoon,Strawberry Juice,3.0,1500.0
+12228,2025-02-07,12:44,Zaitoon,Shanghai Chicken Fried Rice,2.0,1000.0
+12229,2025-02-07,21:12,New Chennai Durbar,Chilli Gobi,2.0,700.0
+12230,2025-02-07,20:34,Zaitoon,Chicken Hawaiian Salad,2.0,1000.0
+12231,2025-02-07,15:04,Zaitoon,Mushroom Manchurian (Gravy),1.0,500.0
+12232,2025-02-07,19:33,New Chennai Durbar,Fish 65,1.0,350.0
+12233,2025-02-07,21:15,New Chennai Durbar,Chicken Maharajy,2.0,700.0
+12234,2025-02-07,20:45,Zaitoon,Chicken Kozi Dajaz,3.0,1500.0
+12235,2025-02-07,16:12,New Chennai Durbar,Chilli Paneer,1.0,350.0
+12236,2025-02-07,13:27,New Chennai Durbar,Mexican Shar Plate,2.0,700.0
+12237,2025-02-07,20:12,Zaitoon,Passion Fruit Mojito,3.0,1500.0
+12238,2025-02-07,21:38,Zaitoon,Darjeeling Salad,3.0,1500.0
+12239,2025-02-07,13:03,New Chennai Durbar,Chilli Coriander Chicken Soup,1.0,350.0
+12240,2025-02-07,14:11,Zaitoon,Turkish Baklavz,1.0,500.0
+12241,2025-02-07,22:33,New Chennai Durbar,Veg Jalfrezi,2.0,
+12242,2025-02-07,19:14,New Chennai Durbar,Afghani Paneer Tikka,1.0,350.0
+12243,2025-02-07,15:09,Zaitoon,Jeera Rice,1.0,500.0
+12244,2025-02-07,11:17,New Chennai Durbar,Chicken Manchurian,2.0,700.0
+12245,2025-02-07,12:45,Zaitoon,Strawberry Ice cream Milkshakz,3.0,1500.0
+12246,2025-02-07,23:56,Zaitoon,Chicken Dum Biryani,1.0,500.0
+12247,2025-02-07,22:42,New Chennai Durbar,Prawn Chettinadu,1.0,350.0
+12248,2025-02-07,21:39,Zaitoon,Apple Cream,3.0,1500.0
+12249,INVALID_DATE,13:19,Zaitoon,Chicken Dejaj Irani Kebab (4 pcs),1.0,
+12250,2025-02-07,14:58,New Chennai Durbar,Kadai Mushrooy,,700.0
+12251,2025-02-07,23:24,Zaitoon,Mixed Veg Curry,2.0,1000.0
+12252,2025-02-07,23:01,New Chennai Durbar,Fish Biriyani,3.0,1050.0
+12253,2025-02-07,20:14,Zaitoon,Mushroom Chilli (Gravy),1.0,500.0
+12254,2025-02-07,23:24,New Chennai Durbar,Kadai Chickez,2.0,
+12255,INVALID_DATE,21:35,New Chennai Durbar,Prawn Chettinadu,2.0,700.0
+12256,2025-02-07,22:27,Zaitoon,Chicken Lollipop (8 Pcs),4.0,500.0
+12257,INVALID_DATE,13:14,Zaitoon,Peach Mojito,2.0,1000.0
+12258,2025-02-07,23:04,Zaitoon,Aloo Gobi Tandoori,2.0,1000.0
+12259,2025-02-07,11:26,Zaitoon,Butter Garlic Prawns (Dryy,1.0,500.0
+12260,2025-02-07,11:00,New Chennai Durbar,Gralic Sauce,,350.0
+12261,2025-02-07,13:26,New Chennai Durbar,Chilli Paneer Gravy,1.0,350.0
+12262,2025-02-07,12:41,Zaitoon,Tawas Fish Fry,2.0,1000.0
+12263,2025-02-07,22:24,Zaitoon,Pepper Barbeque Chicken (Half)(4 Pcs),3.0,1500.0
+12264,2025-02-07,11:27,New Chennai Durbar,Gobi Fried Rice,2.0,700.0
+12265,INVALID_DATE,19:41,New Chennai Durbar,Dharbar Spl Chicken,7.0,350.0
+12266,2025-02-07,20:24,New Chennai Durbar,Chicken Fry,1.0,350.0
+12267,2025-02-07,21:39,Zaitoon,Prawns Biryanx,1.0,500.0
+12268,2025-02-07,22:01,Zaitoon,Tawa Mushakkal,1.0,500.0
+12269,2025-02-07,21:54,Zaitoon,Chicken Dejaj Irani Tikki (7 pcs),1.0,500.0
+12270,2025-02-07,13:32,New Chennai Durbar,Gobi Poratta,2.0,700.0
+12271,2025-02-07,20:32,Zaitoon,Zaitoon Special Faloody,2.0,1000.0
+12272,INVALID_DATE,12:36,New Chennai Durbar,Dharbar Spl Mutton Masala,,350.0
+12273,2025-02-07,15:26,Zaitoon,Egg Biryani,1.0,500.0
+12274,2025-02-07,14:38,New Chennai Durbar,Coriander Spicy Potato,3.0,1050.0
+12275,2025-02-07,23:34,Zaitoon,Chicken Dejaj Kebab Roll,3.0,1500.0
+12276,2025-02-07,21:08,New Chennai Durbar,Egg Fry,2.0,700.0
+12277,2025-02-07,20:14,Zaitoon,Kuboos (Lebanese Bread),2.0,1000.0
+12278,2025-02-07,16:47,Zaitoon,Aloo Gobi,,1500.0
+12279,2025-02-07,21:16,Zaitoon,Paneer Tikka (8pcs),,1000.0
+12280,2025-02-08,13:44,Zaitoon,Chilli Chicken (Gravy),3.0,1500.0
+12281,2025-02-08,19:27,New Chennai Durbar,Schezwan Chickey,,350.0
+12282,2025-02-08,15:40,New Chennai Durbar,Singapuri Chicken,3.0,
+12283,2025-02-08,19:07,Zaitoon,Dragon Chicken (Dryy,,1000.0
+12284,2025-02-08,11:21,New Chennai Durbar,Hot&Sour Chicken Soup,1.0,
+12285,2025-02-08,20:09,New Chennai Durbar,Paneer 65,8.0,350.0
+12286,2025-02-08,19:55,New Chennai Durbar,Babycorn Chilli Gravy,1.0,350.0
+12287,2025-02-08,14:01,New Chennai Durbar,Paneer 65,2.0,700.0
+12288,2025-02-08,12:28,New Chennai Durbar,Egg Manchurian Drz,1.0,350.0
+12289,2025-02-08,12:15,Zaitoon,Crab Pepper Fry,8.0,500.0
+12290,2025-02-08,21:57,New Chennai Durbar,Mutton Fried Rice,,350.0
+12291,2025-02-08,23:50,New Chennai Durbar,Butter Gobi,12.0,700.0
+12292,2025-02-08,12:34,New Chennai Durbar,Gobi 6y,2.0,700.0
+12293,2025-02-08,11:29,Zaitoon,Fish Tikka (8pcsy,,500.0
+12294,2025-02-08,23:18,Zaitoon,Mutton Laham Tawas Roll,1.0,500.0
+12295,2025-02-08,11:39,Zaitoon,Kiwi Juice,1.0,500.0
+12296,INVALID_DATE,14:54,New Chennai Durbar,Dragon Prawn,2.0,700.0
+12297,2025-02-08,21:08,New Chennai Durbar,Grill Chicken Full,1.0,350.0
+12298,2025-02-08,16:48,Zaitoon,Fish Manchurian (Dryz,,1500.0
+12299,2025-02-08,23:20,Zaitoon,Tandoori Roti,1.0,500.0
+12300,2025-02-08,11:14,Zaitoon,Veg Fried Rice,1.0,
+12301,2025-02-08,14:57,New Chennai Durbar,Paneer Tikka,1.0,350.0
+12302,2025-02-08,13:45,Zaitoon,Prawns Biryani,1.0,500.0
+12303,2025-02-08,14:03,Zaitoon,Chicken Egyptian Barbeque (Quarter Piece),1.0,500.0
+12304,2025-02-08,21:28,Zaitoon,Special Tawa Platter (Full),1.0,
+12305,2025-02-08,19:08,New Chennai Durbar,Chilli Gobi,1.0,350.0
+12306,2025-02-08,16:49,Zaitoon,Fish Kozi Samak,1.0,500.0
+12307,2025-02-08,21:13,Zaitoon,Naan,3.0,1500.0
+12308,2025-02-08,22:37,Zaitoon,Green Salad (Half),2.0,1000.0
+12309,2025-02-08,20:44,Zaitoon,Mixed Noodlex,6.0,500.0
+12310,2025-02-08,22:53,New Chennai Durbar,Egg Noodles,2.0,700.0
+12311,2025-02-08,20:24,New Chennai Durbar,Babycorn Manchurian Gravy,,350.0
+12312,2025-02-08,14:43,Zaitoon,Chicken BBQ Biryani (Full),1.0,500.0
+12313,2025-02-08,23:47,Zaitoon,Veg Olive Salay,1.0,500.0
+12314,2025-02-08,14:52,New Chennai Durbar,Coriander Spicy Gobi,2.0,700.0
+12315,2025-02-08,23:35,Zaitoon,Chicken Sabanekh Dejaj Tikki (7 pcs),1.0,500.0
+12316,2025-02-08,11:07,New Chennai Durbar,Grill Chicken Half,1.0,350.0
+12317,2025-02-08,13:53,New Chennai Durbar,Mexican Shar Roll,1.0,
+12318,2025-02-08,13:22,Zaitoon,Prawns Salt & Pepper (Dry),1.0,500.0
+12319,2025-02-08,22:51,New Chennai Durbar,Schezwan Mutton Fried Rice,2.0,700.0
+12320,2025-02-08,20:02,New Chennai Durbar,Prawnpepper Fry,1.0,350.0
+12321,INVALID_DATE,14:07,Zaitoon,Chicken Xacuti,1.0,500.0
+12322,2025-02-08,12:33,Zaitoon,Veg Pulao,1.0,500.0
+12323,2025-02-08,21:52,Zaitoon,Zaitoon Special Chicken Lollipop (8 Pcs),,
+12324,2025-02-08,23:33,New Chennai Durbar,Ginger Chicken Gravy,1.0,350.0
+12325,2025-02-08,19:07,New Chennai Durbar,Chicken Hakka Noodles,2.0,700.0
+12326,2025-02-08,19:07,New Chennai Durbar,Spl Shar Roll,10.0,700.0
+12327,2025-02-08,13:32,Zaitoon,Zaitoon Special Tandoori Chicken (Full),,
+12328,2025-02-08,23:50,New Chennai Durbar,Coriander Spicy Gobi,2.0,700.0
+12329,2025-02-08,20:36,New Chennai Durbar,Veg Clear Soux,1.0,350.0
+12330,INVALID_DATE,11:24,New Chennai Durbar,Chicken Fried Rice,1.0,
+12331,2025-02-08,21:42,Zaitoon,Dragon Fish (Dryy,2.0,1000.0
+12332,2025-02-08,12:10,Zaitoon,Tandoori Non Veg Platter (Half),1.0,500.0
+12333,2025-02-08,21:17,Zaitoon,Chicken Reshmi Kebab (8pcs),,500.0
+12334,2025-02-08,22:07,New Chennai Durbar,Methi Naan,1.0,350.0
+12335,2025-02-08,14:01,New Chennai Durbar,Egg Omelettz,3.0,1050.0
+12336,2025-02-08,13:11,New Chennai Durbar,Mushroom Frz,2.0,700.0
+12337,2025-02-08,14:32,New Chennai Durbar,Chicken Biriyani,1.0,350.0
+12338,2025-02-08,11:22,Zaitoon,Prawn Rainbow Rubian,1.0,500.0
+12339,2025-02-08,14:14,New Chennai Durbar,Schezwan Egg Noodles,1.0,
+12340,2025-02-08,16:13,Zaitoon,Kulcha,,1500.0
+12341,2025-02-08,12:38,New Chennai Durbar,Egg Noodles,1.0,350.0
+12342,2025-02-08,14:59,Zaitoon,Virgin Mojito,16.0,
+12343,2025-02-08,12:50,Zaitoon,Sweet Lime Soda,1.0,500.0
+12344,2025-02-08,14:23,Zaitoon,Fish Tikka (8pcs),1.0,500.0
+12345,2025-02-08,19:29,New Chennai Durbar,Shani Paneer,1.0,350.0
+12346,2025-02-08,12:22,New Chennai Durbar,Schezwan Chicken,1.0,350.0
+12347,2025-02-08,14:43,Zaitoon,Chicken Egyptian Barbeque (Quarter Piece),1.0,500.0
+12348,2025-02-08,11:00,Zaitoon,Mushroom Salt & Pepper (Dryz,3.0,1500.0
+12349,2025-02-08,11:48,New Chennai Durbar,Masala Kulcha,2.0,700.0
+12350,2025-02-08,13:25,New Chennai Durbar,Mushroom Frx,2.0,700.0
+12351,2025-02-08,21:03,New Chennai Durbar,Paneer Manchurian,,700.0
+12352,2025-02-09,22:59,Zaitoon,Mutton Fried Ricz,2.0,1000.0
+12353,2025-02-09,11:51,New Chennai Durbar,Bbq Chicken Full,1.0,350.0
+12354,2025-02-09,19:05,New Chennai Durbar,Schezwan Prawn Fried Rice,,1050.0
+12355,2025-02-09,19:21,Zaitoon,Chicken Lollipop (8 Pcsz,2.0,1000.0
+12356,2025-02-09,22:15,Zaitoon,Green Salad (Half),2.0,1000.0
+12357,2025-02-09,16:40,Zaitoon,Paneer Tikka Platter (12 Pcs),3.0,
+12358,2025-02-09,19:48,New Chennai Durbar,Paneer Labadar,1.0,350.0
+12359,2025-02-09,22:48,New Chennai Durbar,Kerala Coconut Chicken Masala,1.0,350.0
+12360,2025-02-09,14:44,New Chennai Durbar,Chilli Gobi Gravy,2.0,700.0
+12361,2025-02-09,19:42,New Chennai Durbar,Veg Maharaja,1.0,350.0
+12362,2025-02-09,22:07,Zaitoon,Butter Garlic Prawns (Dryy,2.0,1000.0
+12363,2025-02-09,11:52,Zaitoon,Veg Cream of Tomato Souz,,500.0
+12364,INVALID_DATE,16:41,Zaitoon,Prawns Noodles,2.0,1000.0
+12365,2025-02-09,14:55,New Chennai Durbar,Malabar Prawn Curry,3.0,1050.0
+12366,2025-02-09,19:34,New Chennai Durbar,Chilli Prawn Gravy,3.0,1050.0
+12367,2025-02-09,23:47,Zaitoon,Chicken Lebanese Dajaj Meshwi,1.0,500.0
+12368,2025-02-09,11:50,New Chennai Durbar,Chicken Sheekebab,,1050.0
+12369,2025-02-09,21:41,New Chennai Durbar,Egg Manchurian Gravy,1.0,350.0
+12370,2025-02-09,15:40,New Chennai Durbar,Babycorn Manchurian Gravy,2.0,700.0
+12371,2025-02-09,23:37,New Chennai Durbar,Mix Veg Masala,,350.0
+12372,2025-02-09,22:23,Zaitoon,Fish Salt & Pepper (Dry),1.0,500.0
+12373,2025-02-09,21:36,New Chennai Durbar,Tomato Soup,1.0,350.0
+12374,2025-02-09,21:35,Zaitoon,Mango Juice,1.0,500.0
+12375,2025-02-09,20:45,Zaitoon,Rose Falooda,2.0,1000.0
+12376,2025-02-09,21:42,Zaitoon,Tandoori Chicken (Full)-8 pcs,1.0,500.0
+12377,2025-02-09,12:21,New Chennai Durbar,Shani Paneex,,350.0
+12378,2025-02-09,15:45,New Chennai Durbar,Gobi Masala,1.0,350.0
+12379,2025-02-09,13:26,New Chennai Durbar,Mushroom Chettinadu,1.0,350.0
+12380,2025-02-09,19:01,New Chennai Durbar,Babycorn Chilli Gravy,1.0,350.0
+12381,2025-02-09,22:00,Zaitoon,Dragon Chicken (Dryy,3.0,1500.0
+12382,2025-02-09,19:01,Zaitoon,Thoum Garlic Paste (Small),1.0,500.0
+12383,2025-02-09,23:51,Zaitoon,Pepper Barbeque Chicken (Half)(4 Pcs),2.0,1000.0
+12384,2025-02-09,12:19,New Chennai Durbar,Schezwan Chicken Gravy,2.0,
+12385,2025-02-09,13:37,Zaitoon,Hummus (Medium),2.0,1000.0
+12386,INVALID_DATE,20:52,Zaitoon,Baby corn Chilli (Dryy,10.0,
+12387,2025-02-09,20:34,New Chennai Durbar,Veg Mix Fried Rice,,700.0
+12388,2025-02-09,21:15,Zaitoon,Crispy Chicken (Dry),1.0,500.0
+12389,INVALID_DATE,23:21,New Chennai Durbar,Schezwan Chicken Noodles,1.0,350.0
+12390,2025-02-09,19:27,Zaitoon,Fish Lahori,2.0,1000.0
+12391,2025-02-09,21:45,New Chennai Durbar,Chicken American Chopesy,2.0,700.0
+12392,2025-02-09,21:53,Zaitoon,Aloo Jeera,,
+12393,2025-02-09,20:57,New Chennai Durbar,Paneer Noodles,1.0,350.0
+12394,2025-02-09,21:21,Zaitoon,Afghani Barbeque Chicken (Full)(8 Pcs),2.0,1000.0
+12395,2025-02-09,19:22,New Chennai Durbar,Chicken American Chopesy,1.0,350.0
+12396,2025-02-09,13:14,New Chennai Durbar,Spl Shar Rolz,1.0,
+12397,2025-02-09,20:21,New Chennai Durbar,Kashmiri Naan,3.0,1050.0
+12398,2025-02-09,13:06,New Chennai Durbar,Schezwan Paneer Noodles,,350.0
+12399,2025-02-09,15:26,New Chennai Durbar,Veg Masala,3.0,1050.0
+12400,2025-02-09,15:22,New Chennai Durbar,Ginger Chicken Gravy,2.0,
+12401,INVALID_DATE,23:29,Zaitoon,Dal Palay,1.0,500.0
+12402,2025-02-09,21:42,Zaitoon,Zaitoon Special Tandoori Chicken (Half),3.0,1500.0
+12403,2025-02-09,11:57,New Chennai Durbar,Veg America Chopsey,3.0,
+12404,2025-02-09,23:13,New Chennai Durbar,Gobi Fried Rice,6.0,350.0
+12405,2025-02-09,12:26,New Chennai Durbar,Fulka,1.0,350.0
+12406,2025-02-09,13:00,New Chennai Durbar,Dal Fry,,350.0
+12407,2025-02-09,21:48,Zaitoon,Veg Fried Ricz,1.0,500.0
+12408,2025-02-09,13:13,Zaitoon,Mixed Fried Rice,,500.0
+12409,2025-02-09,20:21,Zaitoon,Blackcurrant Ice cream Milkshake,2.0,1000.0
+12410,2025-02-09,21:42,New Chennai Durbar,Afghani Paneer Tikka,2.0,700.0
+12411,2025-02-09,12:09,New Chennai Durbar,Dhaniya Chicken Masalz,1.0,350.0
+12412,2025-02-09,23:36,New Chennai Durbar,Veg Fried Ricz,1.0,350.0
+12413,2025-02-09,13:54,Zaitoon,Mutton Kozi Laham,1.0,500.0
+12414,2025-02-09,23:39,Zaitoon,Darjeeling Salad,,500.0
+12415,INVALID_DATE,12:49,Zaitoon,Mutton Kadai,1.0,500.0
+12416,2025-02-09,15:04,Zaitoon,Veg Olive Salay,,
+12417,2025-02-09,23:53,Zaitoon,Butter Naan,,1500.0
+12418,2025-02-09,13:06,New Chennai Durbar,Egg Manchurian Gravy,2.0,
+12419,2025-02-09,11:11,Zaitoon,Black Lad Ice cream,1.0,500.0
+12420,INVALID_DATE,23:21,Zaitoon,Papaya Juice,2.0,1000.0
+12421,2025-02-10,14:48,New Chennai Durbar,Chicken Noodles,2.0,700.0
+12422,2025-02-10,19:57,Zaitoon,Salted Lime Sodz,2.0,1000.0
+12423,2025-02-10,21:12,New Chennai Durbar,Schezwan Prawn Fried Rice,2.0,700.0
+12424,2025-02-10,11:09,New Chennai Durbar,Paneer Tikka,,350.0
+12425,2025-02-10,11:06,New Chennai Durbar,Grill Chicken Fulz,2.0,
+12426,2025-02-10,20:45,Zaitoon,BBQ Chicken 4 in 1 Combo,,
+12427,2025-02-10,21:30,Zaitoon,Hummus (Small),2.0,1000.0
+12428,2025-02-10,14:17,Zaitoon,Paneer Manchurian (Dryy,2.0,1000.0
+12429,2025-02-10,16:53,Zaitoon,Dal Fry,3.0,1500.0
+12430,INVALID_DATE,22:12,New Chennai Durbar,Jaipuri Veg Masala,2.0,700.0
+12431,2025-02-10,14:08,New Chennai Durbar,Schezwan Gobi Noodles,,
+12432,INVALID_DATE,20:48,Zaitoon,Mutton Rara,1.0,500.0
+12433,2025-02-10,23:16,Zaitoon,Dal Tadka,3.0,1500.0
+12434,2025-02-10,20:09,Zaitoon,Chicken Mexican Dejaj Makli,1.0,500.0
+12435,2025-02-10,13:21,New Chennai Durbar,Mutton Fried Rice,2.0,700.0
+12436,INVALID_DATE,22:08,Zaitoon,Pudina Naan,1.0,
+12437,2025-02-10,22:43,New Chennai Durbar,Jaipuri Veg Masala,2.0,700.0
+12438,2025-02-10,21:32,Zaitoon,Chicken Methi,3.0,1500.0
+12439,INVALID_DATE,19:19,Zaitoon,Mixed Fried Ricy,2.0,1000.0
+12440,2025-02-10,12:08,New Chennai Durbar,Paneer Burji,1.0,350.0
+12441,2025-02-10,15:14,New Chennai Durbar,Mutton Pulao,1.0,350.0
+12442,2025-02-10,22:45,Zaitoon,Cauliflower Chilli (Dry),2.0,1000.0
+12443,2025-02-10,19:34,Zaitoon,Fish Samak Clope Makli,2.0,1000.0
+12444,2025-02-10,20:56,Zaitoon,Plain Papad,,
+12445,2025-02-10,22:29,Zaitoon,Mutton Bhunz,,
+12446,2025-02-10,15:52,Zaitoon,Barbeque Chicken (Quarter Piece),1.0,
+12447,2025-02-10,23:29,New Chennai Durbar,Mutton Do Pyaza,1.0,350.0
+12448,2025-02-10,19:40,Zaitoon,Chicken Seekh Kebab (8pcs),1.0,500.0
+12449,2025-02-10,13:01,New Chennai Durbar,Chicken Sheekebay,,350.0
+12450,2025-02-10,19:53,Zaitoon,Masala Papad,1.0,500.0
+12451,2025-02-10,15:17,Zaitoon,Crispy Paneer (Dry),1.0,500.0
+12452,2025-02-10,19:55,Zaitoon,Chilli Potato (Dry),1.0,500.0
+12453,2025-02-10,20:23,Zaitoon,Chilli Chicken (Gravy),1.0,500.0
+12454,2025-02-10,19:13,New Chennai Durbar,Chilli Paneer Gravy,2.0,700.0
+12455,INVALID_DATE,12:48,Zaitoon,Mutton Nalli Soup,3.0,1500.0
+12456,2025-02-10,22:01,Zaitoon,Aloo Jeera,2.0,
+12457,2025-02-10,23:58,New Chennai Durbar,Babycorn Fry,1.0,350.0
+12458,2025-02-10,22:32,New Chennai Durbar,Chicken Noodles,2.0,700.0
+12459,INVALID_DATE,12:36,New Chennai Durbar,Crispy Fried Winglesy,1.0,350.0
+12460,2025-02-10,15:07,Zaitoon,Strawberry Milkshake,2.0,1000.0
+12461,2025-02-10,23:14,New Chennai Durbar,Tandoori Chicken Full,3.0,1050.0
+12462,2025-02-10,15:18,New Chennai Durbar,Chicken 65 Bone (8 Pcs),1.0,350.0
+12463,2025-02-10,16:09,New Chennai Durbar,Prawn Do Pyaza,1.0,350.0
+12464,2025-02-10,14:23,Zaitoon,Arabian Faloodz,1.0,500.0
+12465,INVALID_DATE,23:25,New Chennai Durbar,Paneer Butter Masala,2.0,700.0
+12466,2025-02-10,11:15,Zaitoon,Veg Fried Rice,2.0,1000.0
+12467,2025-02-10,23:56,New Chennai Durbar,Methi Naay,,350.0
+12468,2025-02-10,19:49,New Chennai Durbar,Prawnpepper Fry,1.0,350.0
+12469,2025-02-10,11:57,New Chennai Durbar,Jeera Rice,1.0,350.0
+12470,2025-02-10,15:53,New Chennai Durbar,Egg Kothu Porotta,1.0,350.0
+12471,2025-02-10,20:08,Zaitoon,Mutton Kizhi Paratha,1.0,500.0
+12472,2025-02-10,11:52,Zaitoon,Chicken Clope Meshwi,1.0,500.0
+12473,2025-02-10,21:27,New Chennai Durbar,Schezwan Fish Noodles,1.0,350.0
+12474,2025-02-10,13:30,Zaitoon,Honey Chilli Chicken (Dry),2.0,1000.0
+12475,2025-02-10,21:57,New Chennai Durbar,Butter Rotz,3.0,1050.0
+12476,2025-02-10,14:37,Zaitoon,Fish Tikka (8pcs),2.0,1000.0
+12477,2025-02-10,22:11,New Chennai Durbar,Schezwan Gobi Fried Rice,1.0,
+12478,2025-02-10,21:42,Zaitoon,Chicken Alfaham Dajaj (Half)(4 Pcs),2.0,
+12479,2025-02-10,21:39,Zaitoon,Mutton Laham Irani Tikki  (7 pcs),1.0,500.0
+12480,2025-02-10,22:15,New Chennai Durbar,Fulka,,1050.0
+12481,2025-02-10,22:13,New Chennai Durbar,Prawn Chettinady,1.0,350.0
+12482,2025-02-10,22:46,New Chennai Durbar,Paneer Burji,2.0,700.0
+12483,2025-02-10,16:24,New Chennai Durbar,Masala Kulcha,1.0,350.0
+12484,2025-02-10,20:59,Zaitoon,Mutton Kadai,3.0,
+12485,INVALID_DATE,20:10,New Chennai Durbar,Schezwan Mushroom Noodles,1.0,350.0
+12486,2025-02-10,12:58,Zaitoon,Queso Stuffing Mushroom,7.0,500.0
+12487,2025-02-10,21:18,Zaitoon,Chicken Alfaham Dajaj (Full)(8 Pcsy,1.0,500.0
+12488,2025-02-10,15:12,New Chennai Durbar,Kadai Muttox,2.0,700.0
+12489,2025-02-10,22:54,Zaitoon,Paneer Paratha Roll,3.0,1500.0
+12490,2025-02-11,21:42,Zaitoon,Fresh Lime Juice,2.0,1000.0
+12491,2025-02-11,12:01,New Chennai Durbar,Butter Naan,3.0,1050.0
+12492,2025-02-11,11:22,New Chennai Durbar,Mushroom Noodles,16.0,700.0
+12493,2025-02-11,16:45,Zaitoon,Fish Biryani,2.0,1000.0
+12494,2025-02-11,22:09,Zaitoon,Fish Manchurian (Gravyz,2.0,
+12495,INVALID_DATE,11:33,New Chennai Durbar,Veg Mix Noodles,,1050.0
+12496,2025-02-11,22:57,New Chennai Durbar,Crispy Fried Winglets Saucy,2.0,
+12497,2025-02-11,16:45,New Chennai Durbar,Schezwan Mutton Fried Rice,,700.0
+12498,2025-02-11,21:23,New Chennai Durbar,Mushroom Babycorx,1.0,350.0
+12499,2025-02-11,23:29,Zaitoon,Prawn Rubian Clope Makli,2.0,1000.0
+12500,2025-02-11,11:45,Zaitoon,Crab Soup,2.0,1000.0
+12501,2025-02-11,11:06,Zaitoon,Mushroom Manchurian (Dry),2.0,1000.0
+12502,INVALID_DATE,14:06,New Chennai Durbar,Lacha Poratta,2.0,700.0
+12503,2025-02-11,11:22,New Chennai Durbar,Masala Kulcha,,1050.0
+12504,2025-02-11,19:19,Zaitoon,Dragon Chicken (Dryx,1.0,500.0
+12505,2025-02-11,19:22,Zaitoon,Chicken Mexican Dejaj Kebab,1.0,500.0
+12506,2025-02-11,21:07,New Chennai Durbar,Mutton Biriyani Spl,4.0,350.0
+12507,2025-02-11,20:21,Zaitoon,Mushroom Chilli (Gravyx,1.0,500.0
+12508,2025-02-11,21:27,New Chennai Durbar,Chicken Biriyani,3.0,1050.0
+12509,INVALID_DATE,11:55,Zaitoon,Prawns Chilli (Gravy),2.0,
+12510,2025-02-11,22:54,Zaitoon,Aloo Gobi,2.0,1000.0
+12511,2025-02-11,11:53,Zaitoon,Assorted Roti Basket,2.0,1000.0
+12512,2025-02-11,19:29,New Chennai Durbar,Butter Kulcha,1.0,
+12513,2025-02-11,11:54,Zaitoon,Chicken Kizhi Parathz,3.0,1500.0
+12514,2025-02-11,12:23,Zaitoon,Fish Samak Clope Makli,,500.0
+12515,2025-02-11,14:25,New Chennai Durbar,Chicken Tikka (6 Ps),1.0,350.0
+12516,2025-02-11,19:19,Zaitoon,Chicken Sweet corn Soup,,1000.0
+12517,2025-02-11,16:14,Zaitoon,Fish Samak Meshwi,3.0,1500.0
+12518,2025-02-11,20:32,Zaitoon,Chicken Kozi Dajaj,1.0,500.0
+12519,2025-02-11,15:45,Zaitoon,Mango Milkshake,2.0,
+12520,2025-02-11,16:48,Zaitoon,Zaitoon Special Salad,1.0,500.0
+12521,2025-02-11,20:46,New Chennai Durbar,Fish Biriyani,1.0,350.0
+12522,2025-02-11,11:07,Zaitoon,Paneer Paratha Roll,2.0,1000.0
+12523,2025-02-11,21:08,Zaitoon,Paneer Butter Masalx,2.0,
+12524,2025-02-11,23:49,New Chennai Durbar,Chilli Fish Gravy,1.0,350.0
+12525,2025-02-11,21:46,New Chennai Durbar,Butter Kulcha,3.0,1050.0
+12526,2025-02-11,20:43,Zaitoon,Paneer Kadai Masalz,3.0,1500.0
+12527,2025-02-11,20:18,New Chennai Durbar,Mutton Biriyani,1.0,350.0
+12528,2025-02-11,12:28,New Chennai Durbar,Egg Noodles,2.0,
+12529,INVALID_DATE,12:16,New Chennai Durbar,Boiled Egg (2 Pcs),2.0,700.0
+12530,2025-02-12,12:52,New Chennai Durbar,Chicken Noodles,1.0,350.0
+12531,INVALID_DATE,22:36,New Chennai Durbar,Chicken American Chopesx,1.0,350.0
+12532,2025-02-12,22:50,New Chennai Durbar,Dal Tadka,1.0,350.0
+12533,2025-02-12,15:59,Zaitoon,Falafel Roll,1.0,500.0
+12534,2025-02-12,11:12,Zaitoon,Veg Hot & Sour Soup,3.0,1500.0
+12535,INVALID_DATE,14:36,New Chennai Durbar,Paneer Burjx,1.0,350.0
+12536,2025-02-12,20:48,Zaitoon,Kerala Paratha,1.0,500.0
+12537,2025-02-12,14:27,New Chennai Durbar,Gobi Manchurian Gravy,1.0,
+12538,2025-02-12,20:04,Zaitoon,Apple Milkshake,1.0,500.0
+12539,2025-02-12,20:08,New Chennai Durbar,Kadai Chicken,2.0,700.0
+12540,2025-02-12,22:31,New Chennai Durbar,Mix Veg Masala,4.0,350.0
+12541,2025-02-12,19:35,New Chennai Durbar,Schezwan Paneer Noodles,1.0,350.0
+12542,2025-02-12,12:49,New Chennai Durbar,Egg Fried Rice,1.0,350.0
+12543,2025-02-12,13:38,Zaitoon,Fish Tawa Masala,1.0,500.0
+12544,INVALID_DATE,14:40,New Chennai Durbar,Punjab Dum Aloo,,700.0
+12545,2025-02-12,20:05,Zaitoon,Mushroom Fried Rice,2.0,1000.0
+12546,2025-02-12,19:03,Zaitoon,Mutton Kozi Laham,,1500.0
+12547,2025-02-12,20:02,New Chennai Durbar,Singapuri Chicken Gravy,,700.0
+12548,2025-02-12,23:05,Zaitoon,Mutton Rara,2.0,1000.0
+12549,2025-02-12,20:47,Zaitoon,Tomato Green Peas Masaly,1.0,500.0
+12550,INVALID_DATE,11:32,Zaitoon,Pomegranate Milkshake,3.0,1500.0
+12551,2025-02-12,13:28,New Chennai Durbar,Paneer Baby Corn Chillz,2.0,700.0
+12552,2025-02-12,20:28,Zaitoon,Mutton Kizhi Paratha,2.0,1000.0
+12553,2025-02-12,20:45,New Chennai Durbar,Veg Mix Noodles,10.0,700.0
+12554,2025-02-12,16:46,New Chennai Durbar,Singapuri Chicken Gravy,3.0,1050.0
+12555,2025-02-12,12:28,New Chennai Durbar,Aloo Porattz,2.0,700.0
+12556,2025-02-12,20:51,Zaitoon,Paneer Kadai Masala,2.0,1000.0
+12557,2025-02-12,13:53,New Chennai Durbar,Mutton Hyderbadi,1.0,
+12558,2025-02-12,22:53,New Chennai Durbar,Gobi Poratta,12.0,1050.0
+12559,2025-02-12,23:53,New Chennai Durbar,Kashmiri Pulao,3.0,1050.0
+12560,2025-02-12,22:28,Zaitoon,Crab Soup,2.0,
+12561,2025-02-12,19:20,Zaitoon,Zaitoon Special Milkshake,,500.0
+12562,INVALID_DATE,13:06,New Chennai Durbar,Prawn Biriyanz,2.0,
+12563,2025-02-12,20:55,New Chennai Durbar,Aloo Capsicum,1.0,350.0
+12564,2025-02-12,20:24,New Chennai Durbar,Cream Of Veg Soup,3.0,1050.0
+12565,2025-02-12,20:01,New Chennai Durbar,Mushroom 65,1.0,350.0
+12566,2025-02-12,12:26,Zaitoon,Queso Dejaj Makli Chicken,2.0,1000.0
+12567,2025-02-12,19:31,New Chennai Durbar,Chilli Paneer Gravz,1.0,350.0
+12568,2025-02-12,11:03,New Chennai Durbar,Mexican Shar Plate,3.0,1050.0
+12569,2025-02-12,21:28,New Chennai Durbar,Mushroom Babycorn Gravy,2.0,700.0
+12570,2025-02-12,21:14,Zaitoon,Chicken BBQ Biryani (Fully,2.0,1000.0
+12571,2025-02-12,19:56,Zaitoon,Cauliflower Chilli (Dryz,1.0,500.0
+12572,2025-02-12,12:54,New Chennai Durbar,Egg Fried Rice,,
+12573,INVALID_DATE,11:19,New Chennai Durbar,Jaipuri Veg Masala,2.0,700.0
+12574,INVALID_DATE,13:33,New Chennai Durbar,Mutton Masala,2.0,700.0
+12575,2025-02-12,23:39,Zaitoon,Bucket Biryani-Chicken (Medium),1.0,500.0
+12576,2025-02-12,11:19,New Chennai Durbar,Garlic Chicken Gravy,1.0,350.0
+12577,2025-02-12,14:08,New Chennai Durbar,Paneer Fried Ricz,,350.0
+12578,2025-02-12,15:34,Zaitoon,Sweet Lime Soda,1.0,500.0
+12579,2025-02-12,22:07,New Chennai Durbar,Veg Noodles,1.0,350.0
+12580,2025-02-12,13:46,New Chennai Durbar,Chicken Sheekebab,2.0,700.0
+12581,2025-02-12,23:34,Zaitoon,Mixed  Raita,2.0,1000.0
+12582,2025-02-12,11:18,New Chennai Durbar,Mixed Fried Rice,1.0,350.0
+12583,2025-02-12,19:38,New Chennai Durbar,Garlic Naay,3.0,1050.0
+12584,2025-02-12,22:44,Zaitoon,Mutton Fried Rice,,1000.0
+12585,2025-02-12,23:13,Zaitoon,Paneer Tikka Masala,1.0,500.0
+12586,2025-02-12,11:58,Zaitoon,Mushroom Fried Rice,3.0,1500.0
+12587,2025-02-12,13:56,Zaitoon,Crispy Baby corz,1.0,500.0
+12588,2025-02-12,16:33,New Chennai Durbar,Mushroom Chettinadu,3.0,1050.0
+12589,2025-02-12,16:46,Zaitoon,Prawn Schezwan Fried Rice,1.0,
+12590,2025-02-12,20:06,Zaitoon,Cheesy Kunafa,2.0,1000.0
+12591,2025-02-12,11:38,Zaitoon,Pepper Barbeque Chicken (Full)(8 Pcs),1.0,
+12592,2025-02-12,16:21,Zaitoon,Strawberry Fruit Cream,2.0,1000.0
+12593,2025-02-12,19:18,Zaitoon,Strawberry Fruit Cream,2.0,1000.0
+12594,2025-02-12,22:02,Zaitoon,Squid Roasx,,500.0
+12595,2025-02-12,21:33,New Chennai Durbar,Paneer Manchurian,1.0,350.0
+12596,2025-02-12,12:20,Zaitoon,Mutton Kadai,1.0,500.0
+12597,2025-02-12,19:38,New Chennai Durbar,Mutton Hyderbadi,1.0,
+12598,2025-02-12,14:32,New Chennai Durbar,Mushroom Chettinadu,2.0,700.0
+12599,2025-02-12,23:41,Zaitoon,Cheese Naan,1.0,500.0
+12600,2025-02-12,20:59,Zaitoon,Veg Cheese Ball (8 Pcs),1.0,500.0
+12601,2025-02-12,23:34,Zaitoon,Cauliflower Chilli Gravy,2.0,1000.0
+12602,2025-02-12,21:22,New Chennai Durbar,Mutton Pulao,1.0,350.0
+12603,2025-02-12,11:05,New Chennai Durbar,Fish Pepper Masala,2.0,700.0
+12604,2025-02-13,22:12,Zaitoon,Chicken Reshmi Kebab (8pcs),,1000.0
+12605,2025-02-13,13:42,Zaitoon,Grilled Mushroom,1.0,500.0
+12606,2025-02-13,13:26,New Chennai Durbar,Mutton Rogan Josh,,
+12607,2025-02-13,22:14,Zaitoon,Bucket Biryani-Chicken (Largey,2.0,1000.0
+12608,2025-02-13,22:40,New Chennai Durbar,Dragon Vey,2.0,700.0
+12609,2025-02-13,23:51,Zaitoon,Mushroom Lucknowy,1.0,500.0
+12610,2025-02-13,16:48,New Chennai Durbar,Chicken Curry,1.0,350.0
+12611,2025-02-13,13:49,Zaitoon,Black Lad Ice creax,2.0,1000.0
+12612,2025-02-13,15:29,New Chennai Durbar,Gobi 6x,1.0,350.0
+12613,2025-02-13,12:07,Zaitoon,Tandoori Chicken (Half)-4 pcs,1.0,500.0
+12614,2025-02-13,22:01,Zaitoon,Barbeque Chicken (Full)(8 Pcsy,1.0,
+12615,2025-02-13,22:05,New Chennai Durbar,Schezwan Mixed Fried Rice,1.0,350.0
+12616,INVALID_DATE,15:45,New Chennai Durbar,Paneer Labadar,,700.0
+12617,2025-02-13,23:24,Zaitoon,Gobi Paratha,1.0,500.0
+12618,2025-02-13,20:44,Zaitoon,Chicken Dejaj Honey Kebab,3.0,1500.0
+12619,2025-02-13,22:30,New Chennai Durbar,Gobi 65,2.0,700.0
+12620,INVALID_DATE,13:57,Zaitoon,Veg Kadax,,1000.0
+12621,2025-02-13,13:39,New Chennai Durbar,Egg Chilli Gravy,2.0,
+12622,2025-02-13,21:12,Zaitoon,Pepper Chilli Prawns (Dry),2.0,1000.0
+12623,INVALID_DATE,15:47,New Chennai Durbar,Veg Pulao,2.0,700.0
+12624,2025-02-13,20:32,New Chennai Durbar,Kadai Chicken,3.0,1050.0
+12625,2025-02-13,22:48,New Chennai Durbar,Garlic Chicken Gravy,1.0,350.0
+12626,2025-02-13,19:14,Zaitoon,Chicken Alfaham Dajaj (Half)(4 Pcs),1.0,500.0
+12627,2025-02-13,16:10,New Chennai Durbar,Paneer Mushroom Masaly,1.0,350.0
+12628,2025-02-13,15:52,Zaitoon,Chicken BBQ Biryani (Full),2.0,
+12629,2025-02-13,19:26,Zaitoon,Fish Manchurian (Gravy),1.0,500.0
+12630,2025-02-13,20:34,Zaitoon,Chicken Dum Biryanz,1.0,500.0
+12631,2025-02-13,12:32,Zaitoon,Chicken Triple Schezwan Fried Rice,1.0,500.0
+12632,2025-02-13,14:56,New Chennai Durbar,Chilli Chicken Gravy,1.0,350.0
+12633,2025-02-13,21:38,Zaitoon,Chicken Arabian Lollipop (8 PCS),1.0,500.0
+12634,2025-02-13,11:48,Zaitoon,Butter Chicken Masala,1.0,500.0
+12635,2025-02-13,14:29,New Chennai Durbar,Kaju Masalz,16.0,700.0
+12636,2025-02-13,19:25,New Chennai Durbar,Schezwan Fish Fried Rice,,700.0
+12637,2025-02-13,13:04,New Chennai Durbar,Chilli Porotty,2.0,
+12638,INVALID_DATE,20:25,Zaitoon,Prawn Rubian Clope Makli,1.0,500.0
+12639,2025-02-13,21:10,Zaitoon,Mushroom Chilli (Dry),2.0,1000.0
+12640,2025-02-13,19:33,New Chennai Durbar,Chicken Winglets Saucz,1.0,350.0
+12641,2025-02-13,12:12,New Chennai Durbar,Paneer Labadaz,2.0,700.0
+12642,2025-02-13,14:17,Zaitoon,Chicken Green Pepper Barbeque (Quarter Piecez,1.0,
+12643,INVALID_DATE,22:59,New Chennai Durbar,Prawn Pepper Masala,3.0,
+12644,2025-02-13,19:39,Zaitoon,Paneer Tikka (8pcs),1.0,500.0
+12645,2025-02-13,20:32,Zaitoon,Paneer Salt & Pepper (Dry),1.0,500.0
+12646,2025-02-13,15:56,Zaitoon,Strawberry Ice cream Milkshakz,,1000.0
+12647,2025-02-13,16:59,Zaitoon,Mango Milkshake,2.0,1000.0
+12648,2025-02-13,22:35,Zaitoon,Dragon Prawns (Dry),1.0,500.0
+12649,2025-02-13,15:54,Zaitoon,Paneer Manchurian (Gravyz,1.0,500.0
+12650,2025-02-13,13:49,New Chennai Durbar,Prawn Pepper Masala,1.0,350.0
+12651,2025-02-13,22:33,New Chennai Durbar,Schezwan Mixed Fried Rice,2.0,700.0
+12652,2025-02-13,23:49,Zaitoon,Prawns Manchurian (Dry),,1000.0
+12653,2025-02-13,13:38,New Chennai Durbar,Paneer Butter Masala,1.0,350.0
+12654,2025-02-13,15:06,Zaitoon,Crispy Cauliflower (Dry),1.0,
+12655,2025-02-13,16:07,New Chennai Durbar,Gralic Sauce,,700.0
+12656,2025-02-13,12:14,New Chennai Durbar,Chilli Chicken Gravy,,350.0
+12657,2025-02-13,21:05,Zaitoon,Carrot Juice,2.0,1000.0
+12658,2025-02-13,22:30,New Chennai Durbar,Egg Bhurjx,2.0,700.0
+12659,2025-02-13,22:06,New Chennai Durbar,Gralic Sauce,2.0,700.0
+12660,2025-02-13,19:54,New Chennai Durbar,Mutton Masala,3.0,1050.0
+12661,2025-02-13,22:17,New Chennai Durbar,Mutton Pepper Fry,16.0,700.0
+12662,2025-02-13,20:07,New Chennai Durbar,Chilli Paneer Gravy,2.0,700.0
+12663,2025-02-14,15:14,Zaitoon,Pudina Naay,2.0,
+12664,2025-02-14,14:07,Zaitoon,Moroccan Chicken Bbq (Full)(8 Pcs),2.0,1000.0
+12665,2025-02-14,12:48,Zaitoon,Tawa Prawns,1.0,500.0
+12666,2025-02-14,21:36,New Chennai Durbar,Babycorn Chilli,2.0,700.0
+12667,2025-02-14,14:05,New Chennai Durbar,Manchow Veg Soux,2.0,700.0
+12668,2025-02-14,23:38,Zaitoon,Fish Manchurian (Dry),2.0,1000.0
+12669,2025-02-14,14:20,Zaitoon,Paneer Hariyali Tikka (8pcs),,500.0
+12670,2025-02-14,11:41,Zaitoon,Mutton Bhuna,2.0,1000.0
+12671,2025-02-14,23:33,Zaitoon,Aloo Jeera,1.0,500.0
+12672,2025-02-14,20:39,Zaitoon,Chicken Kalimirchi Kebax,2.0,1000.0
+12673,2025-02-14,14:13,Zaitoon,Dry Fruit Cream,2.0,1000.0
+12674,2025-02-14,19:34,New Chennai Durbar,Kashmiri Pulao,1.0,350.0
+12675,2025-02-14,16:00,New Chennai Durbar,Manchow Chicken Soup,6.0,
+12676,2025-02-14,23:29,New Chennai Durbar,Chettinad Chicken,2.0,700.0
+12677,INVALID_DATE,12:10,New Chennai Durbar,Kashmiri Dum Aloo,,350.0
+12678,2025-02-14,11:26,Zaitoon,Paneer Manchurian (Gravy),2.0,1000.0
+12679,2025-02-14,13:42,Zaitoon,Onion Kulcha,2.0,1000.0
+12680,INVALID_DATE,22:12,New Chennai Durbar,Veg.Pepper Soup,1.0,350.0
+12681,2025-02-14,23:03,New Chennai Durbar,Schezwan Paneer Fried Rice,3.0,
+12682,2025-02-14,21:39,Zaitoon,Fish Salt & Pepper (Dryx,2.0,
+12683,2025-02-14,22:23,New Chennai Durbar,Paneer Tikka,1.0,350.0
+12684,2025-02-14,14:11,Zaitoon,Dragon Prawns (Dryx,,500.0
+12685,2025-02-14,16:01,New Chennai Durbar,Mushroom Chettinady,1.0,350.0
+12686,2025-02-14,21:04,Zaitoon,Cheese Naan,3.0,1500.0
+12687,INVALID_DATE,22:44,New Chennai Durbar,Chicken Do Pyaza,1.0,
+12688,2025-02-14,11:32,New Chennai Durbar,Gobi Manchurian Gravy,1.0,350.0
+12689,2025-02-14,19:55,Zaitoon,Egg Fried Rice,1.0,500.0
+12690,2025-02-14,16:43,Zaitoon,Salted Lime Soda,,500.0
+12691,2025-02-14,19:24,New Chennai Durbar,Mushroom Do Pyaz,4.0,350.0
+12692,2025-02-14,15:25,New Chennai Durbar,Egg Masala,1.0,350.0
+12693,2025-02-14,13:30,Zaitoon,Chicken BBQ Biryani (Full),2.0,1000.0
+12694,2025-02-14,16:42,Zaitoon,Mutton Keema Hyderabadi,1.0,500.0
+12695,2025-02-14,14:53,New Chennai Durbar,Mutton Mughalai,1.0,350.0
+12696,2025-02-14,22:32,Zaitoon,Mutton Kadai,1.0,500.0
+12697,2025-02-14,19:16,New Chennai Durbar,Mushroom Babycorn Gravy,2.0,
+12698,2025-02-14,22:48,New Chennai Durbar,Spl Shar Plate,1.0,350.0
+12699,2025-02-14,19:14,New Chennai Durbar,Mutton Pulao,,1050.0
+12700,2025-02-14,21:21,New Chennai Durbar,Babycorn Mushroom Masala,1.0,350.0
+12701,2025-02-14,21:18,New Chennai Durbar,Chilli Coriander Veg Soup,3.0,1050.0
+12702,2025-02-14,11:48,Zaitoon,Prawns Biryani,,1000.0
+12703,INVALID_DATE,20:27,Zaitoon,Mixed Schezwan Fried Ricz,3.0,1500.0
+12704,INVALID_DATE,14:26,Zaitoon,Mutton Bhuna,,500.0
+12705,2025-02-14,16:17,Zaitoon,Prawns Noodlez,3.0,
+12706,2025-02-14,20:16,New Chennai Durbar,Mutton Chukky,1.0,350.0
+12707,2025-02-14,16:55,Zaitoon,Papaya Juice,1.0,500.0
+12708,INVALID_DATE,21:11,New Chennai Durbar,Chicken Noodles,,350.0
+12709,2025-02-14,19:23,New Chennai Durbar,Mushroom 6z,2.0,700.0
+12710,2025-02-14,23:57,New Chennai Durbar,Bengali Fish Masala,1.0,350.0
+12711,INVALID_DATE,19:28,New Chennai Durbar,Gobi Manchurian,2.0,700.0
+12712,2025-02-14,19:38,Zaitoon,Assorted Roti Basket,,
+12713,2025-02-14,21:15,Zaitoon,Chicken Sweet corn Souy,1.0,
+12714,2025-02-14,13:32,New Chennai Durbar,Chicken Mughalal,2.0,700.0
+12715,2025-02-14,15:42,Zaitoon,Boiled Egg (2pcs),1.0,
+12716,2025-02-14,21:00,New Chennai Durbar,Kashmiri Dum Aloo,3.0,1050.0
+12717,2025-02-14,19:44,Zaitoon,Egg Roast,1.0,500.0
+12718,2025-02-14,14:31,New Chennai Durbar,Tandoori Chicken Quarter,3.0,1050.0
+12719,2025-02-14,14:00,New Chennai Durbar,Mutton Pepper Soup,2.0,
+12720,2025-02-14,13:41,Zaitoon,Boneless BBQ Fish,3.0,1500.0
+12721,2025-02-14,19:27,Zaitoon,Paneer Manchurian (Gravyx,2.0,1000.0
+12722,2025-02-14,20:07,New Chennai Durbar,Punjabi Chicken Masala,2.0,700.0
+12723,2025-02-14,11:33,New Chennai Durbar,Prawn Chettinady,,350.0
+12724,2025-02-14,15:55,Zaitoon,Aloo Palak,2.0,1000.0
+12725,2025-02-14,19:26,Zaitoon,Chicken Dejaj Escalope,1.0,500.0
+12726,2025-02-14,20:09,Zaitoon,Barbeque Chicken (Quarter Piece),,
+12727,2025-02-14,22:33,Zaitoon,Fish Kozi Samak,1.0,
+12728,INVALID_DATE,21:36,Zaitoon,Paneer Tikka Masaly,1.0,500.0
+12729,2025-02-14,14:53,Zaitoon,Arabian Falooda,1.0,500.0
+12730,2025-02-14,11:36,Zaitoon,BBQ Chicken 4 in 1 Combo,2.0,1000.0
+12731,2025-02-14,13:16,Zaitoon,Veg Noodles,2.0,1000.0
+12732,INVALID_DATE,20:36,Zaitoon,Black Pepper Chicken (Gravy),3.0,1500.0
+12733,2025-02-14,11:32,Zaitoon,Mutton Kadai,1.0,500.0
+12734,2025-02-14,14:04,Zaitoon,Pepper Chicken Barbeque (Quarter Piecey,3.0,1500.0
+12735,2025-02-14,23:23,Zaitoon,Thoum Garlic Paste (Small),2.0,1000.0
+12736,2025-02-14,15:45,Zaitoon,Water Melon Mojito,1.0,500.0
+12737,2025-02-14,20:41,New Chennai Durbar,Green Peas Masala,1.0,350.0
+12738,2025-02-14,23:02,New Chennai Durbar,Mushroom Frx,2.0,700.0
+12739,2025-02-14,20:59,New Chennai Durbar,Grill Chicken Half,2.0,700.0
+12740,2025-02-14,21:42,Zaitoon,Pepper Barbeque Chicken (Full)(8 Pcs),1.0,
+12741,2025-02-14,11:09,New Chennai Durbar,Shanghai Chicken Fried Rice,3.0,1050.0
+12742,2025-02-15,20:56,Zaitoon,Bucket Biryani-Mutton (Medium),1.0,500.0
+12743,2025-02-15,23:37,New Chennai Durbar,Chilli Coriander Veg Souy,1.0,350.0
+12744,2025-02-15,15:15,Zaitoon,Apple Juice,2.0,1000.0
+12745,2025-02-15,21:05,Zaitoon,Mushroom Chilli (Dry),3.0,1500.0
+12746,INVALID_DATE,22:06,New Chennai Durbar,Schezwan Mixed Fried Ricy,1.0,
+12747,2025-02-15,22:29,New Chennai Durbar,Paneer Manchurian,1.0,
+12748,2025-02-15,16:44,Zaitoon,Aloo Palak,3.0,1500.0
+12749,2025-02-15,22:44,Zaitoon,Fish Manchurian (Dry),3.0,1500.0
+12750,2025-02-15,12:42,Zaitoon,Fruit Salad with Vannila Ice cream,2.0,1000.0
+12751,2025-02-15,23:05,New Chennai Durbar,Prawn Do Pyaza,,
+12752,2025-02-15,21:38,New Chennai Durbar,Veg Mix Fried Rice,1.0,350.0
+12753,2025-02-15,19:18,New Chennai Durbar,Paneer Pulax,1.0,
+12754,INVALID_DATE,16:29,New Chennai Durbar,Mix Veg Masala,1.0,350.0
+12755,2025-02-15,15:47,Zaitoon,Tandoori Chicken (Half)-4 pcs,21.0,
+12756,2025-02-15,23:31,Zaitoon,Chicken Dejaj Faa (6 Pcs),,500.0
+12757,2025-02-15,21:16,New Chennai Durbar,Schezwan Fish Noodles,3.0,1050.0
+12758,2025-02-15,23:13,New Chennai Durbar,Jaipuri Veg Masala,,350.0
+12759,2025-02-15,11:23,Zaitoon,Mushroom Manchurian (Gravy),1.0,500.0
+12760,INVALID_DATE,12:53,Zaitoon,Crispy Lamb Honey (Dry),2.0,1000.0
+12761,2025-02-15,16:52,Zaitoon,Egg Masala,2.0,
+12762,INVALID_DATE,14:12,Zaitoon,Crispy Chicken (Dry),1.0,
+12763,2025-02-15,14:22,New Chennai Durbar,Mutton Pepper Fry,2.0,
+12764,INVALID_DATE,12:51,New Chennai Durbar,Prawn Masalz,2.0,
+12765,2025-02-15,20:02,Zaitoon,Orange Juicz,1.0,500.0
+12766,INVALID_DATE,12:55,Zaitoon,Prawn Rainbow Rubian,,1000.0
+12767,2025-02-15,20:45,New Chennai Durbar,Egg Fried Rice,2.0,700.0
+12768,2025-02-15,22:27,Zaitoon,Crispy Chicken (Dry),1.0,500.0
+12769,2025-02-15,23:28,Zaitoon,Kuboos (Lebanese Bread),3.0,1500.0
+12770,INVALID_DATE,13:25,Zaitoon,Fattoush Salaz,2.0,1000.0
+12771,2025-02-15,11:19,Zaitoon,Cauliflower Manchurian (Dryy,1.0,500.0
+12772,2025-02-15,21:29,New Chennai Durbar,Singapuri Chickey,,700.0
+12773,INVALID_DATE,11:39,New Chennai Durbar,Kadai Paneer,1.0,350.0
+12774,2025-02-15,16:56,Zaitoon,Paneer Tikka Platter (12 Pcsx,1.0,500.0
+12775,2025-02-15,14:18,New Chennai Durbar,Bengali Fish Masala,3.0,1050.0
+12776,2025-02-15,23:22,Zaitoon,Mango Ice creay,1.0,500.0
+12777,2025-02-15,16:42,Zaitoon,Green Salad (Full),3.0,1500.0
+12778,2025-02-15,13:35,Zaitoon,Veg Green Mint Soux,2.0,1000.0
+12779,2025-02-15,20:32,New Chennai Durbar,Shanghai Veg Rice,1.0,350.0
+12780,INVALID_DATE,13:48,Zaitoon,Chicken Mexican Dejaj Kebab,,500.0
+12781,2025-02-15,22:33,Zaitoon,Mushroom Manchurian (Gravy),1.0,500.0
+12782,2025-02-15,19:50,Zaitoon,Mutton Bhuna,2.0,1000.0
